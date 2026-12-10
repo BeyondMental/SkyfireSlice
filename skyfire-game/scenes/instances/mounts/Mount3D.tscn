@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bydwibnx7p3sq"]
+
+[ext_resource type="Script" uid="uid://g04qmgxxctq2" path="res://scripts/player/mount/mount_3d.gd" id="1_3b7cp"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_s7m1a"]
+
+[node name="Mount3d" type="Node3D"]
+script = ExtResource("1_3b7cp")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1.2, 0, 0, 0, -6.556708e-08, -1.285, 0, 1.5, -5.616913e-08, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_s7m1a")
+
+[node name="RiderSeat" type="Marker3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6588255, -0.156959)

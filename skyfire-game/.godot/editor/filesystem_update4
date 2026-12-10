@@ -1,0 +1,17 @@
+res://scenes/instances/characters/party_character.tscn
+res://materials/shaders/player/sprite_3d_normal.gdshader
+res://scenes/maps/test_map.tscn
+res://addons/island_generator/groups/village/group.tres
+res://addons/island_generator/groups/ruins/group.tres
+res://addons/island_generator/groups/outpost/group.tres
+res://scripts/player/character/party_character.gd
+res://scenes/instances/mounts/Mount3D.tscn
+res://scripts/player/character/states/mounting_state.gd
+res://scripts/player/character/states/auto_landing_state.gd
+res://scripts/player/rpg/stat_block.gd
+res://scripts/player/rpg/equipment_item.gd
+res://scripts/player/rpg/spell.gd
+res://scripts/player/rpg/spells/spell_container.gd
+res://scripts/player/rpg/spells/combat_attributes.gd
+res://scenes/instances/world/LandingZone.tscn
+res://scripts/player/rpg/stats/stat_block.gd

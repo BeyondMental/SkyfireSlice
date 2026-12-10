@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="StatBlock" load_steps=2 format=3 uid="uid://dj5nrlx8oic15"]
+
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="1_etrwi"]
+
+[resource]
+script = ExtResource("1_etrwi")
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IslandConstructionGroup" load_steps=3 format=3 uid="uid://boapvpl2mypb0"]
+
+[ext_resource type="Script" uid="uid://b1avaitjybi1p" path="res://addons/island_generator/island_prop_entry.gd" id="1_pdrbt"]
+[ext_resource type="Script" uid="uid://l5x43gbihvfr" path="res://addons/island_generator/island_contruction_group.gd" id="2_l58vd"]
+
+[resource]
+script = ExtResource("2_l58vd")
+group_label = "outpost"
+folder_path = "res://addons/island_generator/groups/outpost/"
+recommended_topology = 2
+max_total_structures = 12
