@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://rsp4fi41c07r"]
+
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="1_e3f3g"]
+[ext_resource type="Texture2D" uid="uid://25e73br1bvqk" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_Albedo.png" id="2_27iy2"]
+[ext_resource type="Texture2D" uid="uid://bd5cdtop48dcl" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_AO.png" id="3_upmgq"]
+[ext_resource type="Texture2D" uid="uid://b2f7bde4a0wbx" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_Normal.png" id="4_c01o6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_e3f3g")
+shader_parameter/color = Color(0.94261503, 0.8602472, 0.80842865, 1)
+shader_parameter/base_texture = ExtResource("2_27iy2")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 1.0
+shader_parameter/normal_texture = ExtResource("4_c01o6")
+shader_parameter/normal_scale = 1.0000001899999995
+shader_parameter/specular = Color(0.1148968, 0.11489681, 0.11489678, 0.5019608)
+shader_parameter/specular_smoothness = 0.01
+shader_parameter/Fresnel_Scale = 5.14
+shader_parameter/Fresnel_MapIntensity = 2.28
+shader_parameter/fresnel = Color(0.49483138, 0.18231782, 0.079052724, 0.3019608)
+shader_parameter/fresnel_texture = ExtResource("3_upmgq")
+shader_parameter/fresnel_smoothness = 0.7350000349125
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

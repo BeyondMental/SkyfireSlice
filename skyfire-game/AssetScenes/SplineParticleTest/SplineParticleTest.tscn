@@ -1,0 +1,80 @@
+[gd_scene load_steps=7 format=3 uid="uid://bww3f0yw80eas"]
+
+[ext_resource type="ArrayMesh" uid="uid://58ej5wcnbxhq" path="res://AssetScenes/SplineParticleTest/LightningArchTest.obj" id="1_3i7gx"]
+[ext_resource type="Shader" uid="uid://d1jsndcpgm1vx" path="res://AssetScenes/SplineParticleTest/SplineParticleTest.tres" id="2_xeofo"]
+
+[sub_resource type="Curve3D" id="Curve3D_gyyqv"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0.9025735, 0, -1.1747895, 0.49790895, 0, -0.5946338, -0.49790895, 0, 0.5946338, -0.0058386326, 0.7769817, 0.028636575, 0, 0, 0, 0, 0, 0, -0.8701816, 0, 0.87578565),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[sub_resource type="BoxMesh" id="BoxMesh_3i7gx"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jk5t4"]
+render_priority = 0
+shader = ExtResource("2_xeofo")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dwv1m"]
+render_priority = 0
+shader = ExtResource("2_xeofo")
+
+[node name="SplineParticleTest" type="Node3D"]
+
+[node name="Path3D" type="Path3D" parent="."]
+curve = SubResource("Curve3D_gyyqv")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Path3D"]
+transform = Transform3D(-0.6517004, -0.60805595, 0.45336917, 0.040923845, 0.56867623, 0.8215351, -0.75736725, 0.5539488, -0.34572452, -0.8226315, 0.09011142, 0.8404659)
+progress = 3.1281183
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Path3D/PathFollow3D"]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_3i7gx")
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.7100773)
+visible = false
+mesh = ExtResource("1_3i7gx")
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="."]
+visible = false
+material_override = SubResource("ShaderMaterial_jk5t4")
+polygon = PackedVector2Array(0, 0, 0.001959622, 0.039600182, 0.40176377, 0.04206051, 0.40422413, 0.00023488002)
+mode = 2
+path_node = NodePath("../Path3D")
+path_interval_type = 0
+path_interval = 0.7
+path_simplify_angle = 0.0
+path_rotation = 2
+path_rotation_accurate = false
+path_local = false
+path_continuous_u = true
+path_u_distance = 1.0
+path_joined = false
+
+[node name="PathMesh3D" type="PathMesh3D" parent="." node_paths=PackedStringArray("path_3d")]
+path_3d = NodePath("../Path3D")
+mesh = ExtResource("1_3i7gx")
+surface_0/tile_rotation = Vector3(0, 0, 0)
+surface_0/tile_rotation_order = 2
+surface_0/distribution = 0
+surface_0/alignment = 0
+surface_0/warp_along_curve = true
+surface_0/mesh_length_offset = 0.0
+surface_0/sample_cubic = false
+surface_0/tilt = true
+surface_0/offset = Vector2(0, 0)
+surface_0/triangle_count = 138
+surface_1/tile_rotation = Vector3(0, 0, 0)
+surface_1/tile_rotation_order = 2
+surface_1/distribution = 0
+surface_1/alignment = 0
+surface_1/warp_along_curve = true
+surface_1/mesh_length_offset = 0.0
+surface_1/sample_cubic = false
+surface_1/tilt = true
+surface_1/offset = Vector2(0, 0)
+surface_1/triangle_count = 138
+material_override = SubResource("ShaderMaterial_dwv1m")

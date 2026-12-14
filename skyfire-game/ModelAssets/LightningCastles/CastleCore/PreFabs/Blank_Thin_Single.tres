@@ -1,0 +1,66 @@
+[gd_resource type="ArrayMesh" load_steps=4 format=4 uid="uid://bqct54j1t74k1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h6w13"]
+resource_name = "Glass"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+emission_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ors5j"]
+resource_name = "TestUV.232"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8ewi4"]
+_surfaces = [{
+"aabb": AABB(-4.735901, 0, -4.735915, 0.3782215, 6, 0.3782215),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "Glass",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("HHKLwAAAwECejJfAgIyXwAAAwEA6covAgIyXwAAAAAA6covAHHKLwAAAAACejJfA")
+}, {
+"aabb": AABB(-4.735901, 0, -4.3576937, 1e-05, 6, 8.715388),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "TestUV.232",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("gIyXwAAAwEA6covAgIyXwAAAwEA8cotAgIyXwAAAAAA8cotAgIyXwAAAAAA6covA")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Cube_507"
+_surfaces = [{
+"aabb": AABB(-4.735901, 0, -4.735915, 0.3782215, 6, 0.3782215),
+"attribute_data": PackedByteArray("P/1uPwAKnDropXg/AAycOmioeD8AAPA+i/9uPwAA8D4="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_h6w13"),
+"name": "Glass",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("HHKLwAAAwECejJfAgIyXwAAAwEA6covAgIyXwAAAAAA6covAHHKLwAAAAACejJfAAAD/v/8//78AAP+//z//vwAA/7//P/+/AAD/v/8//78=")
+}, {
+"aabb": AABB(-4.735901, 0, -4.3576937, 1e-05, 6, 8.715388),
+"attribute_data": PackedByteArray("/1yDPQAMnDpB/W4/AAqcOo//bj8AAPA+nkqDPf7/7z4="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_ors5j"),
+"name": "TestUV.232",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("gIyXwAAAwEA6covAgIyXwAAAwEA8cotAgIyXwAAAAAA8cotAgIyXwAAAAAA6covAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_8ewi4")

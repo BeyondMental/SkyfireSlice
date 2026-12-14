@@ -1,0 +1,78 @@
+[gd_scene load_steps=7 format=3 uid="uid://cik4kg6v3v7hq"]
+
+[ext_resource type="Texture2D" uid="uid://dyccsx1rvawdh" path="res://ModelAssets/HDRI/farmland_overcast_4k.exr" id="1_f6gjo"]
+[ext_resource type="PackedScene" uid="uid://g4cr3aohmikp" path="res://ModelAssets/RandomEarlyTests/Medieval/modular_lowpoly_medieval_environment.glb" id="2_fad2i"]
+[ext_resource type="LightmapGIData" uid="uid://gmkejthpwi7g" path="res://AssetScenes/LightBAkes/Medieval.lmbake" id="3_fad2i"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_gk31f"]
+panorama = ExtResource("1_f6gjo")
+energy_multiplier = 0.5
+
+[sub_resource type="Sky" id="Sky_b4h0a"]
+sky_material = SubResource("PanoramaSkyMaterial_gk31f")
+
+[sub_resource type="Environment" id="Environment_on0id"]
+background_mode = 2
+background_energy_multiplier = 0.6
+sky = SubResource("Sky_b4h0a")
+ambient_light_energy = 0.0
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="Medieval" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_on0id")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("2_fad2i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12710309, 9.536743e-07, 0.65930796)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.9986648, -0.015389783, -0.049313363, 0.0050062225, -0.921269, 0.38889396, -0.051415853, -0.38862154, -0.91996175, 12.019397, 3.5611448, 0)
+light_color = Color(1.4056662, 0.7545913, 0.4202555, 1)
+shadow_enabled = true
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.7516434, 0.25303498, 0.6091023, 0.0050062197, -0.921269, 0.3888939, 0.6595508, 0.29535878, 0.6911988, 12.019397, 3.5611448, 4.944515)
+light_color = Color(0.05278516, 1.0546333, 1.3207135, 1)
+light_energy = 0.066
+shadow_enabled = true
+
+[node name="Lights" type="Node3D" parent="."]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.06889, 1.2182639, -1.309047)
+light_color = Color(0.6627451, 1, 1, 1)
+light_size = 0.278
+shadow_enabled = true
+omni_range = 3.691
+omni_attenuation = 1.73
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.34299, 1.2182639, 4.376538)
+light_color = Color(0.6627451, 1, 1, 1)
+light_size = 0.278
+shadow_enabled = true
+omni_range = 3.691
+omni_attenuation = 1.73
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.859694, 1.1529434, 5.303396)
+light_color = Color(0.6627451, 1, 1, 1)
+light_size = 1.0
+shadow_enabled = true
+omni_range = 3.691
+omni_attenuation = 1.73
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.787033, 1.2133737, -1.6595784)
+light_color = Color(0.6627451, 1, 1, 1)
+light_size = 1.0
+shadow_enabled = true
+omni_range = 3.691
+omni_attenuation = 1.73
+
+[node name="LightmapGI" type="LightmapGI" parent="."]
+supersampling = true
+supersampling_factor = 4.0
+light_data = ExtResource("3_fad2i")

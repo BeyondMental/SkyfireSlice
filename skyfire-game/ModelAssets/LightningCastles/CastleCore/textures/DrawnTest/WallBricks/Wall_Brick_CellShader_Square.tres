@@ -1,0 +1,46 @@
+[gd_resource type="ShaderMaterial" load_steps=9 format=3 uid="uid://cpgj7v6kcndk1"]
+
+[ext_resource type="Shader" uid="uid://3l4w3edqdyv8" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/OutlineShaderAlpha.gdshader" id="1_jir3a"]
+[ext_resource type="Shader" uid="uid://baib3rdu7rubm" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Triplanar.gdshader" id="2_eek34"]
+[ext_resource type="Texture2D" uid="uid://cagwa2jkg3n76" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_basecolor.png" id="3_i5tw1"]
+[ext_resource type="Texture2D" uid="uid://duxbgdjr57ctg" path="res://ModelAssets/ShaderTests/CelShaderTests/SpireWalls.tres" id="4_quuxc"]
+[ext_resource type="Texture2D" uid="uid://cpycetl0foil7" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_normal.png" id="5_rv1o6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jir3a"]
+render_priority = 0
+shader = ExtResource("1_jir3a")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 1.615
+shader_parameter/min_dist = 5.0
+shader_parameter/max_dist = 25.0
+shader_parameter/noise_scale = 1.525
+shader_parameter/noise_strength = -0.1
+
+[sub_resource type="Gradient" id="Gradient_b3odk"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.99999994, 0.9281127, 0.8268744, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_sglld"]
+gradient = SubResource("Gradient_b3odk")
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_jir3a")
+shader = ExtResource("2_eek34")
+shader_parameter/color = Color(0.9684723, 0.7789046, 0.6413169, 1)
+shader_parameter/Main_tex = ExtResource("3_i5tw1")
+shader_parameter/Second_tex = SubResource("GradientTexture1D_sglld")
+shader_parameter/base_texture_blend = 0.16400000779
+shader_parameter/diffuse_curve = ExtResource("4_quuxc")
+shader_parameter/drawn_scale = Vector3(0.155, -0.25, 0.155)
+shader_parameter/normal_map = ExtResource("5_rv1o6")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0, 0, 0, 0.5019608)
+shader_parameter/specular_smoothness = 0.4450000211375
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.2, 0.2, 0.2, 0.3)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

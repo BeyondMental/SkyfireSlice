@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://ba8wc5vlpt48o"]
+
+[ext_resource type="PackedScene" uid="uid://v3ubnggib43d" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/LightningCastles3.tscn" id="1_7bv17"]
+[ext_resource type="LightmapGIData" uid="uid://byl02tw30ftkt" path="res://ModelAssets/ShaderTests/LightingBakeTests.lmbake" id="2_s5lvc"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_canpm"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_nognu"]
+sky_material = SubResource("ProceduralSkyMaterial_canpm")
+
+[sub_resource type="Environment" id="Environment_oddmv"]
+background_mode = 2
+sky = SubResource("Sky_nognu")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="LightingBakeTests" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_oddmv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.40965238, -0.8104218, -0.41880956, 0, -0.45909935, 0.888385, -0.9122417, -0.363929, -0.18807115, -42.050636, 0, 0)
+
+[node name="LightningCastles" parent="." instance=ExtResource("1_7bv17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2518954, 26.696938, -44.051323)
+
+[node name="LightmapGI" type="LightmapGI" parent="LightningCastles"]
+light_data = ExtResource("2_s5lvc")

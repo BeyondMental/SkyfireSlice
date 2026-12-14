@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://cyptnhx664oc6"]
+
+[ext_resource type="Texture2D" uid="uid://dnodehl7a3lt6" path="res://ModelAssets/RandomEarlyTests/InnGLB/fantasy_game_inn_0.png" id="1_mi7f3"]
+[ext_resource type="Texture2D" uid="uid://cljhk5dythav5" path="res://ModelAssets/RandomEarlyTests/InnGLB/fantasy_game_inn_1.png" id="2_4ht8y"]
+
+[resource]
+resource_name = "bakeInn"
+cull_mode = 2
+albedo_texture = ExtResource("1_mi7f3")
+emission_enabled = true
+emission_texture = ExtResource("2_4ht8y")

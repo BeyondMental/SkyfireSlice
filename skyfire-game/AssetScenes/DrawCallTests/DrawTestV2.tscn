@@ -1,0 +1,45 @@
+[gd_scene load_steps=10 format=3 uid="uid://bs1oompfa1pkw"]
+
+[ext_resource type="ArrayMesh" uid="uid://dmn0x4u4anac5" path="res://AssetScenes/DrawCallTests/Cone.tres" id="1_ju7i5"]
+[ext_resource type="Material" uid="uid://caei2xqflv380" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/DrawnTest_Ver2.tres" id="2_rult1"]
+[ext_resource type="ArrayMesh" uid="uid://bod13uxlkujd2" path="res://AssetScenes/DrawCallTests/Sphere.tres" id="3_68e54"]
+[ext_resource type="Texture2D" uid="uid://dc473wbtu6twq" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/UVTest/CastleTest_TestUV.png" id="4_ju7i5"]
+[ext_resource type="ArrayMesh" uid="uid://bivetkrh8gcta" path="res://AssetScenes/DrawCallTests/Torus.tres" id="5_6d0nf"]
+[ext_resource type="ArrayMesh" uid="uid://cf5n3j888256q" path="res://AssetScenes/DrawCallTests/Square.tres" id="7_22art"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5iqlh"]
+albedo_texture = ExtResource("4_ju7i5")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xq7ka"]
+albedo_texture = ExtResource("4_ju7i5")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uo1ia"]
+albedo_texture = ExtResource("4_ju7i5")
+
+[node name="DrawTestV1" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -1.4812388, 0, -11.366417)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.56879157, 0, -0.82248175, 0.79118747, -0.2732206, 0.5471499, -0.22471891, -0.96195143, -0.15540554, -7.930243, 5.6037416, 0)
+
+[node name="Cone" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9802914, 0, -3.644413)
+mesh = ExtResource("1_ju7i5")
+surface_material_override/0 = ExtResource("2_rult1")
+
+[node name="Sphere" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66637623, 0, -3.6635885)
+mesh = ExtResource("3_68e54")
+surface_material_override/0 = SubResource("StandardMaterial3D_5iqlh")
+
+[node name="Torus" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2148185, 0, -4.3977423)
+mesh = ExtResource("5_6d0nf")
+surface_material_override/0 = SubResource("StandardMaterial3D_xq7ka")
+
+[node name="Square" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1331012, 0, -3.7532663)
+mesh = ExtResource("7_22art")
+surface_material_override/0 = SubResource("StandardMaterial3D_uo1ia")

@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://w35pxw13oora"]
+
+[ext_resource type="Texture2D" uid="uid://dsjwfh73t2mgb" path="res://ModelAssets/props/Textures/SignLables/Things/SignsStanding2_Glass_Albedo.png" id="1_n8rw4"]
+[ext_resource type="Texture2D" uid="uid://c57ay3baia4en" path="res://ModelAssets/props/Textures/SignLables/Things/SignsStanding2_Glass_AO.png" id="2_j6ax0"]
+[ext_resource type="Texture2D" uid="uid://doy4pdkh1p15t" path="res://ModelAssets/props/Textures/SignLables/Things/SignsStanding2_Glass_Metal.png" id="3_rcyud"]
+[ext_resource type="Texture2D" uid="uid://dbriowg7rok0h" path="res://ModelAssets/props/Textures/SignLables/Things/SignsStanding2_Glass_Normal.png" id="4_21dbo"]
+[ext_resource type="Texture2D" uid="uid://cq2i3w5hqjiau" path="res://ModelAssets/props/Textures/SignLables/Things/SignsStanding2_Glass_Rough.png" id="5_kcxxu"]
+
+[resource]
+albedo_color = Color(1.1638972, 1.1638972, 1.1638972, 1)
+albedo_texture = ExtResource("1_n8rw4")
+metallic = 1.0
+metallic_texture = ExtResource("3_rcyud")
+roughness_texture = ExtResource("5_kcxxu")
+normal_enabled = true
+normal_texture = ExtResource("4_21dbo")
+ao_enabled = true
+ao_light_affect = 0.63
+ao_texture = ExtResource("2_j6ax0")

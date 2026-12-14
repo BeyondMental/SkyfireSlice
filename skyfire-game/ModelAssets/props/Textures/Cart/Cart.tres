@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://clv2n2k1jn55k"]
+
+[ext_resource type="Texture2D" uid="uid://p8debes1xpqr" path="res://ModelAssets/props/Textures/Cart/Checkers.002_Base_color.png" id="1_u3itk"]
+[ext_resource type="Texture2D" uid="uid://taej5prwfae6" path="res://ModelAssets/props/Textures/Cart/Checkers.002_Mixed_AO.png" id="2_a1vg6"]
+[ext_resource type="Texture2D" uid="uid://brjbpnnkyhvx5" path="res://ModelAssets/props/Textures/Cart/Checkers.002_Metallic.png" id="3_27m28"]
+[ext_resource type="Texture2D" uid="uid://c8t6eugnujulq" path="res://ModelAssets/props/Textures/Cart/Checkers.002_Normal.png" id="5_g84c0"]
+[ext_resource type="Texture2D" uid="uid://d2v54h5yiggo0" path="res://ModelAssets/props/Textures/Cart/Checkers.002_Roughness.png" id="6_f8juj"]
+
+[resource]
+albedo_texture = ExtResource("1_u3itk")
+metallic = 1.0
+metallic_texture = ExtResource("3_27m28")
+roughness_texture = ExtResource("6_f8juj")
+normal_enabled = true
+normal_texture = ExtResource("5_g84c0")
+ao_enabled = true
+ao_texture = ExtResource("2_a1vg6")

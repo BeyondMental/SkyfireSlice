@@ -1,0 +1,45 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3 uid="uid://bmcb2pmr3h32v"]
+
+[ext_resource type="Shader" uid="uid://3l4w3edqdyv8" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/OutlineShaderAlpha.gdshader" id="1_wamp7"]
+[ext_resource type="Shader" uid="uid://baib3rdu7rubm" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Triplanar.gdshader" id="2_jxvy6"]
+[ext_resource type="Texture2D" uid="uid://cyegije13xk0n" path="res://ModelAssets/LightningCastles/CastleCore/textures/GoldTests/Gold_basecolor.png" id="3_ep843"]
+[ext_resource type="Texture2D" uid="uid://lh1f5r5woplf" path="res://ModelAssets/LightningCastles/CastleCore/textures/GoldTests/Gold_normal.png" id="4_pcsoo"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nuosf"]
+render_priority = 0
+shader = ExtResource("1_wamp7")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 3.94
+shader_parameter/min_dist = 3.945
+shader_parameter/max_dist = 51.62
+shader_parameter/noise_scale = 12.125
+shader_parameter/noise_strength = 0.2
+
+[sub_resource type="Gradient" id="Gradient_alyhx"]
+offsets = PackedFloat32Array(0.008474576, 0.18432203, 0.27754238, 0.3834746, 0.55508476, 0.5995763, 0.83474576, 1)
+colors = PackedColorArray(0.11489672, 0.11489683, 0.1148968, 1, 0.42057598, 0.42057604, 0.42057592, 1, 0.40537852, 0.40537858, 0.40537846, 1, 0.2665752, 0.26657522, 0.26657513, 1, 0.9438587, 0.9438587, 0.9438587, 1, 0.39470983, 0.39470983, 0.39470977, 1, 0.4439776, 0.4439776, 0.44397753, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_10q8q"]
+gradient = SubResource("Gradient_alyhx")
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_nuosf")
+shader = ExtResource("2_jxvy6")
+shader_parameter/color = Color(0.8047426, 0.80474263, 0.8047426, 1)
+shader_parameter/Main_tex = ExtResource("3_ep843")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/diffuse_curve = SubResource("GradientTexture1D_10q8q")
+shader_parameter/drawn_scale = Vector3(0.1, 0.1, 0.1)
+shader_parameter/normal_map = ExtResource("4_pcsoo")
+shader_parameter/normal_scale = 0.7050001759875002
+shader_parameter/specular = Color(0.661545, 0.661545, 0.661545, 0.5019608)
+shader_parameter/specular_texture = ExtResource("3_ep843")
+shader_parameter/specular_smoothness = 0.400000019
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 0.69
+shader_parameter/fresnel = Color(0.288518, 0.28851798, 0.28851798, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

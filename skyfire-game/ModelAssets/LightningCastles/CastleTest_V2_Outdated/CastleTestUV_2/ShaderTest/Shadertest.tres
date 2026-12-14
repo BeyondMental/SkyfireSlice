@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cds2h73oollxa"]
+
+[ext_resource type="Shader" uid="uid://3l4w3edqdyv8" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/OutlineShaderAlpha.gdshader" id="1_2eg2v"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_2eg2v")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 0.96
+shader_parameter/min_dist = 5.0
+shader_parameter/max_dist = 25.0
+shader_parameter/noise_scale = 10.0
+shader_parameter/noise_strength = 0.0

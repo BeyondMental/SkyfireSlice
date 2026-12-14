@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://bd0ipobrdnqw8"]
+
+[ext_resource type="Texture2D" uid="uid://2u2ho5beeq53" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/coin/CoinPile_Albedo.png" id="1_4mx4q"]
+[ext_resource type="Texture2D" uid="uid://du0813olniyjb" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/coin/CoinPile_Metal.png" id="2_fgo1t"]
+[ext_resource type="Texture2D" uid="uid://cdt3d1oy1wvn4" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/coin/CoinPile_Normal.png" id="3_fr8fe"]
+[ext_resource type="Texture2D" uid="uid://cv1uvbr7m6uap" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/coin/CoinPile_Rough.png" id="4_k0oto"]
+
+[resource]
+albedo_texture = ExtResource("1_4mx4q")
+metallic = 1.0
+metallic_texture = ExtResource("2_fgo1t")
+roughness_texture = ExtResource("4_k0oto")
+normal_enabled = true
+normal_texture = ExtResource("3_fr8fe")

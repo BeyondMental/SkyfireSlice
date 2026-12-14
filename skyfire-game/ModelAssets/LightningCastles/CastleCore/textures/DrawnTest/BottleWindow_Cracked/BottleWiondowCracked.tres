@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://d4nygsd8axbix"]
+
+[ext_resource type="Texture2D" uid="uid://ckwed8xa2dcpg" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow_Cracked/Substance_graph_basecolor.png" id="1_pgsur"]
+[ext_resource type="Texture2D" uid="uid://dax00fi44fcc5" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow_Cracked/Substance_graph_ambientocclusion.png" id="2_8w4jf"]
+[ext_resource type="Texture2D" uid="uid://bajd3hlhh8nsu" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow_Cracked/Substance_graph_metallic.png" id="3_8hc3f"]
+[ext_resource type="Texture2D" uid="uid://btux7duxhhat2" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow_Cracked/Substance_graph_normal.png" id="4_c6m4p"]
+[ext_resource type="Texture2D" uid="uid://8xxb3c2jv3l3" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow_Cracked/Substance_graph_roughness.png" id="5_rewgv"]
+
+[resource]
+albedo_texture = ExtResource("1_pgsur")
+metallic = 0.35
+metallic_specular = 0.66
+metallic_texture = ExtResource("3_8hc3f")
+roughness = 0.65
+roughness_texture = ExtResource("5_rewgv")
+normal_enabled = true
+normal_texture = ExtResource("4_c6m4p")
+ao_enabled = true
+ao_texture = ExtResource("2_8w4jf")
+uv1_scale = Vector3(0.3, 0.3, 0.3)

@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://dmglghvbu7wiv"]
+
+[ext_resource type="Shader" uid="uid://bflyaj7okehrg" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Vines_OutlineShaderAlpha.gdshader" id="1_iphh1"]
+[ext_resource type="Texture2D" uid="uid://cg4wjbcu75f5r" path="res://ModelAssets/props/Vines/VineTest3D/Ver1/VineTestAlbedoAlpha.png" id="2_buf17"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_iphh1")
+shader_parameter/base_texture = ExtResource("2_buf17")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 0.12
+shader_parameter/min_dist = 5.0
+shader_parameter/max_dist = 25.0
+shader_parameter/noise_scale = 10.0
+shader_parameter/noise_strength = 0.0

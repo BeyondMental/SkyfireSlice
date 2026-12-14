@@ -1,0 +1,260 @@
+[gd_scene load_steps=4 format=3 uid="uid://cu0j5ig8ripl6"]
+
+[ext_resource type="Texture2D" uid="uid://chyxga0of0gm7" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/VinesTest/VinesLooping/VinePlaneV2_Material.010_base.png" id="1_8mjna"]
+[ext_resource type="Texture2D" uid="uid://bx1fehmedxc6s" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/VinesTest/VinesLooping/VinePlaneV2_Material.010_normal.png" id="2_0ubcr"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_8mjna"]
+
+[node name="Vines1" type="Node3D"]
+
+[node name="Decal3" type="Decal" parent="."]
+transform = Transform3D(1.6832436, 0, 1.1641532e-10, 2.192763e-15, -4.394422e-08, -1, -5.016457e-08, 1, -4.3478558e-08, -0.00054931635, -0.0015869314, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal4" type="Decal" parent="."]
+transform = Transform3D(1.58586, -1.4730319e-08, -0.33520493, -0.5642316, -4.1401837e-08, -0.9421452, -5.016457e-08, 1, -4.3478558e-08, 0.4655894, 1.5548514, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal15" type="Decal" parent="."]
+transform = Transform3D(1.5776432, 1.531988e-08, 0.3486211, 0.5868143, -4.118732e-08, -0.93726367, -5.0164566e-08, 1, -4.3478558e-08, -0.13078153, 2.5511699, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal16" type="Decal" parent="."]
+transform = Transform3D(1.1680107, 3.164277e-08, 0.7200668, 1.2120478, -3.04931e-08, -0.6939046, -5.016457e-08, 1, -4.3478554e-08, -1.1651738, 4.0062633, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal17" type="Decal" parent="."]
+transform = Transform3D(0.5313144, 4.169761e-08, 0.9488759, 1.5971894, -1.3870956e-08, -0.31564894, -5.0164566e-08, 1, -4.347855e-08, -2.5475368, 5.1988754, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal18" type="Decal" parent="."]
+transform = Transform3D(0.5313144, 4.169761e-08, 0.9488759, 1.5971894, -1.3870956e-08, -0.31564894, -5.0164566e-08, 1, -4.347855e-08, -4.1397476, 5.675114, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal19" type="Decal" parent="."]
+transform = Transform3D(1.5172668, -1.9027784e-08, -0.43299836, -0.728842, -3.961108e-08, -0.9013946, -5.0164566e-08, 1, -4.347855e-08, -2.5817518, 6.8613033, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal20" type="Decal" parent="."]
+transform = Transform3D(1.6414984, -9.72606e-09, -0.2213272, -0.3725479, -4.2854385e-08, -0.97519946, -5.016457e-08, 1, -4.347855e-08, -1.8276088, 8.676845, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal21" type="Decal" parent="."]
+transform = Transform3D(1.6414984, -9.72606e-09, -0.2213272, -0.3725479, -4.2854385e-08, -0.97519946, -5.016457e-08, 1, -4.347855e-08, -0.99064064, 9.892878, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal5" type="Decal" parent="."]
+transform = Transform3D(1.2135147, -3.0453315e-08, -0.69299924, -1.1664866, -3.1681072e-08, -0.72093827, -5.0164573e-08, 1, -4.3478558e-08, 1.2486168, 2.8013682, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal8" type="Decal" parent="."]
+transform = Transform3D(1.6508489, -8.5798595e-09, -0.19524431, -0.32864386, -4.30985e-08, -0.9807546, -5.0164573e-08, 1, -4.347856e-08, 1.5458595, 4.485148, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal9" type="Decal" parent="."]
+transform = Transform3D(1.63228, 1.0731506e-08, 0.24420749, 0.41106054, -4.2613724e-08, -0.969723, -5.016457e-08, 1, -4.347856e-08, 1.6414708, 6.1807094, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal10" type="Decal" parent="."]
+transform = Transform3D(1.63228, 1.0731506e-08, 0.24420749, 0.41106054, -4.2613724e-08, -0.969723, -5.016457e-08, 1, -4.347856e-08, 1.1100115, 7.650813, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal11" type="Decal" parent="."]
+transform = Transform3D(1.3977678, 2.4484205e-08, 0.55716556, 0.93784523, -3.6491343e-08, -0.8304014, -5.016457e-08, 1, -4.347856e-08, 0.331267, 9.476699, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal12" type="Decal" parent="."]
+transform = Transform3D(1.235086, -2.9856395e-08, -0.6794157, -1.1436219, -3.224423e-08, -0.7337537, -5.016457e-08, 1, -4.347856e-08, 2.003409, 8.283091, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal13" type="Decal" parent="."]
+transform = Transform3D(0.858686, -3.779611e-08, -0.86009276, -1.4477453, -2.2417598e-08, -0.5101378, -5.0164566e-08, 1, -4.347856e-08, 3.2030723, 9.242747, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal14" type="Decal" parent="."]
+transform = Transform3D(0.858686, -3.779611e-08, -0.86009276, -1.4477453, -2.2417598e-08, -0.5101378, -5.0164566e-08, 1, -4.347856e-08, 4.7403355, 9.9455385, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal6" type="Decal" parent="."]
+transform = Transform3D(0.8099818, -3.852191e-08, -0.8766092, -1.4755468, -2.1146088e-08, -0.48120302, -5.0164573e-08, 1, -4.347856e-08, 2.8240056, 3.5502949, 2.7625747)
+size = Vector3(1.1938477, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal7" type="Decal" parent="."]
+transform = Transform3D(0.2807993, -4.332845e-08, -0.9859873, -1.6596568, -7.330788e-09, -0.1668204, -5.0164576e-08, 1, -4.347857e-08, 4.843209, 3.7536821, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal22" type="Decal" parent="."]
+transform = Transform3D(1.4055433, -2.417893e-08, -0.5502184, -0.92615163, -3.6694342e-08, -0.8350208, -5.016457e-08, 1, -4.3478572e-08, 3.9149418, 5.216637, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal23" type="Decal" parent="."]
+transform = Transform3D(1.1449364, -3.221243e-08, -0.7330298, -1.2338678, -2.9890703e-08, -0.6801965, -5.0164566e-08, 1, -4.3478572e-08, 5.245502, 6.5921626, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal24" type="Decal" parent="."]
+transform = Transform3D(1.1449364, -3.221243e-08, -0.7330298, -1.2338678, -2.9890703e-08, -0.6801965, -5.0164566e-08, 1, -4.3478572e-08, 5.7695765, 11.104955, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal25" type="Decal" parent="."]
+transform = Transform3D(-0.67181146, -4.029246e-08, -0.9169001, -1.5433662, 1.753891e-08, 0.39911723, -5.0164566e-08, 1, -4.3478575e-08, 6.462241, 9.952882, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal26" type="Decal" parent="."]
+transform = Transform3D(-1.1036863, -3.3179212e-08, -0.7550302, -1.2708998, 2.8813812e-08, 0.6556902, -5.0164562e-08, 1, -4.347858e-08, 7.6666555, 8.895972, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal27" type="Decal" parent="."]
+transform = Transform3D(1.4337411, -2.3022912e-08, -0.5239116, -0.8818709, -3.7430492e-08, -0.8517728, -5.016456e-08, 1, -4.347858e-08, 6.9864845, 12.5197, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal28" type="Decal" parent="."]
+transform = Transform3D(1.4337411, -2.3022912e-08, -0.5239116, -0.8818709, -3.7430492e-08, -0.8517728, -5.016456e-08, 1, -4.347858e-08, 0.69358253, 11.63564, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal29" type="Decal" parent="."]
+transform = Transform3D(1.1133914, -3.2957487e-08, -0.7499841, -1.262406, -2.906716e-08, -0.66145587, -5.0164555e-08, 1, -4.347858e-08, 1.9491557, 12.906005, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal30" type="Decal" parent="."]
+transform = Transform3D(1.3680136, 2.5604e-08, 0.5826479, 0.9807384, -3.5714567e-08, -0.81272465, -5.016456e-08, 1, -4.3478575e-08, -1.2674224, 11.757401, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal31" type="Decal" parent="."]
+transform = Transform3D(0.7931906, 3.8759318e-08, 0.8820117, 1.4846406, -2.0707738e-08, -0.47122738, -5.0164562e-08, 1, -4.3478575e-08, -2.4438043, 13.120002, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal32" type="Decal" parent="."]
+transform = Transform3D(0.7931906, 3.8759318e-08, 0.8820117, 1.4846406, -2.0707738e-08, -0.47122738, -5.0164562e-08, 1, -4.3478575e-08, -4.1492567, 13.9235935, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="Decal33" type="Decal" parent="."]
+transform = Transform3D(1.5255865, -1.8568864e-08, -0.42255497, -0.7112631, -3.9828286e-08, -0.90633726, -5.0164562e-08, 1, -4.3478575e-08, -1.7804668, 14.5554, 2.7625747)
+size = Vector3(0.967041, 1.4821777, 2.3284912)
+texture_albedo = ExtResource("1_8mjna")
+texture_normal = ExtResource("2_0ubcr")
+emission_energy = 2.97
+upper_fade = 0.22735754
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(27.68234, 0, 0, 0, 34.160275, 0, 0, 0, 1, 0, 0, 2.7169168)
+mesh = SubResource("QuadMesh_8mjna")

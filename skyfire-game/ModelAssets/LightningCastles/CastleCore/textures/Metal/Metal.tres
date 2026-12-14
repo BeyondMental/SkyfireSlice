@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://b07e1336teg2h"]
+
+[ext_resource type="Texture2D" uid="uid://bc3g2vmctext5" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_basecolor.png" id="1_j0rla"]
+[ext_resource type="Texture2D" uid="uid://reqi1e7alapr" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_ambientocclusion.png" id="2_0dm5o"]
+[ext_resource type="Texture2D" uid="uid://bm7ia66ucv33j" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_metallic.png" id="3_gbop6"]
+[ext_resource type="Texture2D" uid="uid://bnl32vmgl7nr8" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_normal.png" id="4_06nqd"]
+[ext_resource type="Texture2D" uid="uid://8p5ukufjptow" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_roughness.png" id="5_gca3n"]
+
+[resource]
+albedo_texture = ExtResource("1_j0rla")
+metallic = 1.0
+metallic_texture = ExtResource("3_gbop6")
+roughness_texture = ExtResource("5_gca3n")
+normal_enabled = true
+normal_scale = 1.27
+normal_texture = ExtResource("4_06nqd")
+ao_enabled = true
+ao_light_affect = 0.39
+ao_texture = ExtResource("2_0dm5o")

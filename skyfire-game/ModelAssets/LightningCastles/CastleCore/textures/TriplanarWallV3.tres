@@ -1,0 +1,32 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://dpu8ywix2sr6e"]
+
+[ext_resource type="Shader" uid="uid://bwp11w2117t16" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/shaderTest.gdshader" id="1_dedtf"]
+[ext_resource type="Shader" uid="uid://dr8xfjld4j3ym" path="res://ModelAssets/LightningCastles/CastleCore/textures/TriplanarWallV3.gdshader" id="2_imvvg"]
+[ext_resource type="Texture2D" uid="uid://bacpi0ju2d6mm" path="res://ModelAssets/LightningCastles/CastleCore/textures/WallsBricks_1_Albedo.png" id="3_yf70f"]
+[ext_resource type="Texture2D" uid="uid://bb1o1d5miiyop" path="res://ModelAssets/LightningCastles/CastleCore/textures/WallsBricks_2_Albedo.png" id="4_jcx45"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_738o2"]
+render_priority = 0
+shader = ExtResource("1_dedtf")
+shader_parameter/outline_color = Color(0.11119685, 0.11119684, 0.11119684, 1)
+shader_parameter/base_outline_width = 1.95
+shader_parameter/min_dist = 5.0
+shader_parameter/max_dist = 28.485
+shader_parameter/noise_scale = 1.43
+shader_parameter/noise_strength = 0.375
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_738o2")
+shader = ExtResource("2_imvvg")
+shader_parameter/Main_tex = ExtResource("3_yf70f")
+shader_parameter/Main_tex2 = ExtResource("4_jcx45")
+shader_parameter/colorOffset = Color(0.85, 0, 0, 1)
+shader_parameter/colorOffsetAmount = 6.875
+shader_parameter/colorAddingAmount = 2.76
+shader_parameter/normalAmount = 2.225
+shader_parameter/scale = -0.965
+shader_parameter/ambientOffset = -0.5
+shader_parameter/ambientDarkness = 0.0
+shader_parameter/smoothstep1 = 0.3530000167675
+shader_parameter/smoothstep2 = 0.40400001919

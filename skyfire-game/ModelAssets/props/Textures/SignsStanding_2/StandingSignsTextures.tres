@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://bmn3oulyu4wn6"]
+
+[ext_resource type="Texture2D" uid="uid://tkwh3qfmkmn0" path="res://ModelAssets/props/Textures/SignsStanding_2/SignsStanding2_Checkers.011_Albedo.png" id="1_ibloo"]
+[ext_resource type="Texture2D" uid="uid://wxwtr2ltg4ua" path="res://ModelAssets/props/Textures/SignsStanding_2/SignsStanding2_Checkers.011_AO.png" id="2_c4r2j"]
+[ext_resource type="Texture2D" uid="uid://ggghc0vsw6rs" path="res://ModelAssets/props/Textures/SignsStanding_2/SignsStanding2_Checkers.011_Metal.png" id="3_05hu5"]
+[ext_resource type="Texture2D" uid="uid://c1sf4gkbemplg" path="res://ModelAssets/props/Textures/SignsStanding_2/SignsStanding2_Checkers.011_Normal.png" id="4_kvojr"]
+[ext_resource type="Texture2D" uid="uid://b4kxmkx4da6p1" path="res://ModelAssets/props/Textures/SignsStanding_2/SignsStanding2_Checkers.011_Rough.png" id="5_qgc11"]
+
+[resource]
+albedo_texture = ExtResource("1_ibloo")
+metallic = 1.0
+metallic_texture = ExtResource("3_05hu5")
+roughness_texture = ExtResource("5_qgc11")
+normal_enabled = true
+normal_texture = ExtResource("4_kvojr")
+ao_enabled = true
+ao_texture = ExtResource("2_c4r2j")

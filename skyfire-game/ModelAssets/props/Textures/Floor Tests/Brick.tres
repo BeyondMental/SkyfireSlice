@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://pkslqhjvdkw3"]
+
+[ext_resource type="Texture2D" uid="uid://dywrlcu3p7fhi" path="res://ModelAssets/props/Textures/Floor Tests/Brick_basecolor.png" id="1_imohk"]
+[ext_resource type="Texture2D" uid="uid://cpa0k248nmvs" path="res://ModelAssets/props/Textures/Floor Tests/Brick_normal.png" id="2_gotn4"]
+
+[resource]
+albedo_texture = ExtResource("1_imohk")
+normal_enabled = true
+normal_texture = ExtResource("2_gotn4")

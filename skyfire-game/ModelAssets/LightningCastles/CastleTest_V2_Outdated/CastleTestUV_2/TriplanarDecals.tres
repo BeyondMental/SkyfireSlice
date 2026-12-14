@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://dd0jrxu7swkc6"]
+
+[ext_resource type="Shader" uid="uid://lja61cr86mu7" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/TriPlanar/TriplanarDecals.gdshader" id="1_telhe"]
+[ext_resource type="Texture2D" uid="uid://dc5d37k64ncpy" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/BaseColor.png" id="2_1ejrd"]
+[ext_resource type="Texture2D" uid="uid://dat7bv3jcqdfd" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/RGB.png" id="3_rsc8s"]
+[ext_resource type="Texture2D" uid="uid://bqkfwki2gt6cv" path="res://ModelAssets/props/Textures/BannerTests/Substance_graph_basecolor.png" id="4_t0tmx"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_telhe")
+shader_parameter/Main_tex = ExtResource("2_1ejrd")
+shader_parameter/Overlay_tex = ExtResource("3_rsc8s")
+shader_parameter/colorOffset = Color(1, 1, 1, 1)
+shader_parameter/colorOffsetAmount = 1.0
+shader_parameter/texture_x = ExtResource("4_t0tmx")
+shader_parameter/texture_y = ExtResource("4_t0tmx")
+shader_parameter/texture_z = ExtResource("4_t0tmx")
+shader_parameter/overlayAmount = 1.0
+shader_parameter/scale = 0.25
+shader_parameter/roughOffset = 1.35
+shader_parameter/normalAmount = 0.0

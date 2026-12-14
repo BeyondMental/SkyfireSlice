@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://1punwhm8p0f7"]
+
+[ext_resource type="Texture2D" uid="uid://brxpi7pweatdj" path="res://ModelAssets/props/Vendor2Tex/Vendor_2_V1_Checkers.018_Albedo.png" id="1_ndfya"]
+[ext_resource type="Texture2D" uid="uid://brn8hep28qyf0" path="res://ModelAssets/props/Vendor2Tex/Vendor_2_V1_Checkers.018_AO.png" id="2_ma5r8"]
+[ext_resource type="Texture2D" uid="uid://bdxupdar8ek26" path="res://ModelAssets/props/Vendor2Tex/Vendor_2_V1_Checkers.018_Normal.png" id="3_ewt75"]
+[ext_resource type="Texture2D" uid="uid://dnauop6yuo442" path="res://ModelAssets/props/Vendor2Tex/Vendor_2_V1_Checkers.018_Rough.png" id="4_74lcw"]
+
+[resource]
+cull_mode = 2
+albedo_texture = ExtResource("1_ndfya")
+roughness_texture = ExtResource("4_74lcw")
+normal_enabled = true
+normal_texture = ExtResource("3_ewt75")
+ao_enabled = true
+ao_texture = ExtResource("2_ma5r8")

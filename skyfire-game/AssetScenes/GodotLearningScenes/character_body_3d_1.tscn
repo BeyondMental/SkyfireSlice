@@ -1,0 +1,156 @@
+[gd_scene load_steps=28 format=3 uid="uid://cu2pktaab1oig"]
+
+[ext_resource type="Script" uid="uid://cfur0hkw2ump3" path="res://CharacterController.gd" id="1_iwpo4"]
+[ext_resource type="Texture2D" uid="uid://ct2aa2302gf28" path="res://AssetScenes/walkingAround/Characters/Thais/Idle/Back/IdleBack1.png" id="2_r8c86"]
+[ext_resource type="Texture2D" uid="uid://813tga0mab3v" path="res://AssetScenes/walkingAround/Characters/Thais/Idle/Back/IdleBack2.png" id="3_l3e1g"]
+[ext_resource type="Texture2D" uid="uid://cmvsvcalw3iu8" path="res://AssetScenes/walkingAround/Characters/Thais/Idle/Front/idleFront1.png" id="4_7gdxi"]
+[ext_resource type="Texture2D" uid="uid://d2nbjgpkl8lyk" path="res://AssetScenes/walkingAround/Characters/Thais/Idle/Front/IdleFront2.png" id="5_n4ckg"]
+[ext_resource type="Texture2D" uid="uid://bit0mv2cmh2ki" path="res://AssetScenes/walkingAround/Characters/Thais/Idle/Side/IdleSide2.png" id="6_yivxv"]
+[ext_resource type="Texture2D" uid="uid://u2b1kdq38hl2" path="res://AssetScenes/walkingAround/Characters/Thais/Idle/Side/IdleSide1.png" id="7_oh2fw"]
+[ext_resource type="Texture2D" uid="uid://dx482rx0if0h5" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Back/MoveBack1.png" id="8_r8c86"]
+[ext_resource type="Texture2D" uid="uid://dd05srspoc62c" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Back/MoveBack2.png" id="9_l3e1g"]
+[ext_resource type="Texture2D" uid="uid://cmj7ukm0kntjf" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Back/MoveBack3.png" id="10_7gdxi"]
+[ext_resource type="Texture2D" uid="uid://05nfcccus1xo" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Back/MoveBack4.png" id="11_n4ckg"]
+[ext_resource type="Texture2D" uid="uid://c8qh6a1ax1nvs" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Back/MoveBack5.png" id="12_yivxv"]
+[ext_resource type="Texture2D" uid="uid://bf2hlgu7xy122" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Back/MoveBack6.png" id="13_oh2fw"]
+[ext_resource type="Texture2D" uid="uid://cexv0w8k8dlxa" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Front/MoveFront1.png" id="14_tqprt"]
+[ext_resource type="Texture2D" uid="uid://bfcld7p51dp1h" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Front/MoveFront2.png" id="15_o755b"]
+[ext_resource type="Texture2D" uid="uid://ddq4a3grbcnhn" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Front/MoveFront3.png" id="16_3qnvh"]
+[ext_resource type="Texture2D" uid="uid://dkbjghlukqd4n" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Front/MoveFront4.png" id="17_wtdtm"]
+[ext_resource type="Texture2D" uid="uid://mvn2tqbfhehb" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Front/MoveFront5.png" id="18_gpna1"]
+[ext_resource type="Texture2D" uid="uid://c8ounrd5ujcfw" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Front/MoveFront6.png" id="19_6r0ff"]
+[ext_resource type="Texture2D" uid="uid://c8qt4u4qeewry" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Side/MoveSide1.png" id="20_1l36e"]
+[ext_resource type="Texture2D" uid="uid://stialtkjb77m" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Side/MoveSide2.png" id="21_71uyc"]
+[ext_resource type="Texture2D" uid="uid://dlo7cnoxowapq" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Side/MoveSide3.png" id="22_6ongs"]
+[ext_resource type="Texture2D" uid="uid://bam13er45yedv" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Side/MoveSide4.png" id="23_kn4vm"]
+[ext_resource type="Texture2D" uid="uid://c4b8b7wrpecry" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Side/MoveSide5.png" id="24_hvr0b"]
+[ext_resource type="Texture2D" uid="uid://216k6nnp7cy5" path="res://AssetScenes/walkingAround/Characters/Thais/Movement/Side/MoveSide6.png" id="25_etw8k"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_noarx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6j6e4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_r8c86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_l3e1g")
+}],
+"loop": true,
+"name": &"idle_back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_7gdxi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_n4ckg")
+}],
+"loop": true,
+"name": &"idle_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_yivxv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_oh2fw")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_r8c86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_l3e1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7gdxi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_n4ckg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yivxv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_oh2fw")
+}],
+"loop": true,
+"name": &"walk_back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_tqprt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_o755b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_3qnvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wtdtm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_gpna1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6r0ff")
+}],
+"loop": true,
+"name": &"walk_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_1l36e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_71uyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_6ongs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_kn4vm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_hvr0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_etw8k")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 5.0
+}]
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+collision_layer = 3
+script = ExtResource("1_iwpo4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_noarx")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(0.125, 0, 0, 0, 0.125, 0, 0, 0, 0.125, 0, 0, 0)
+billboard = 2
+sprite_frames = SubResource("SpriteFrames_6j6e4")
+animation = &"walk_right"
+
+[node name="CameraPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot"]
+collision_mask = 2
+spring_length = 3.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D"]

@@ -1,0 +1,51 @@
+[gd_scene load_steps=10 format=3 uid="uid://cimyv542fl02b"]
+
+[ext_resource type="Shader" uid="uid://cfafo1agcoxuf" path="res://AssetScenes/Test.gdshader" id="1_42uh8"]
+[ext_resource type="Texture2D" uid="uid://bsrmbdun8y7d3" path="res://icon.svg" id="2_0fiqq"]
+[ext_resource type="Shader" uid="uid://cei2m1gmw44l3" path="res://AssetScenes/DarkModeTest.gdshader" id="3_f3t47"]
+[ext_resource type="Texture2D" uid="uid://ntdoct40wcuq" path="res://ModelAssets/ShaderTests/BlackAndWhite/BTaE5GR5c-1491631263.png" id="4_adh42"]
+[ext_resource type="Texture2D" uid="uid://c6r3e7t7q1e7" path="res://ModelAssets/ShaderTests/BlackAndWhite/82d0ba023537df9c5267c71d38bf6c5e-3408259357.jpg" id="5_1yl0a"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_f3t47"]
+shader = ExtResource("1_42uh8")
+shader_parameter/blue_Amount = 0.0
+shader_parameter/new_color = Color(0.31133166, 0.83733475, 0.69699764, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c42fd"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_adh42"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1yl0a"]
+shader = ExtResource("3_f3t47")
+shader_parameter/dark_mode = false
+shader_parameter/contrast = 0.5
+
+[node name="Shader2d" type="Node2D"]
+
+[node name="Icon" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_f3t47")
+position = Vector2(-127, 145)
+texture = ExtResource("2_0fiqq")
+
+[node name="BTaE5gr5c1491631263" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_c42fd")
+position = Vector2(96.500015, 340)
+scale = Vector2(0.15772994, 0.16252449)
+texture = ExtResource("4_adh42")
+
+[node name="82d0Ba023537Df9c5267c71d38Bf6c5e3408259357" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_adh42")
+position = Vector2(731, 345)
+texture = ExtResource("5_1yl0a")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="DarkSwitch" type="ColorRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_1yl0a")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.52376235, 0.5025946, 0.47181457, 1)

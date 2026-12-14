@@ -1,0 +1,33 @@
+[gd_resource type="ArrayMesh" load_steps=3 format=4 uid="uid://bj2enf2edbqbn"]
+
+[ext_resource type="Material" uid="uid://dquxe33xn0wvw" path="res://ModelAssets/IslandGeneration/GrassSprite3.tres" id="1_3fidb"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2xc5i"]
+_surfaces = [{
+"aabb": AABB(-1, -1.0000002, -1.0000002, 2, 2.0000005, 2.0000005),
+"format": 34359742465,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AACAP///fz+1EJE0AACAv///fz+0ENE0AACAv///f7+1EJG0AACAP///f7+0ENG0Su8utPf/fz8CAIA/sRBRNAIAgL/3/38/Su8uNPf/f78CAIC/sRBRtAIAgD/3/3+/")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Plane_110"
+_surfaces = [{
+"aabb": AABB(-1, -1.0000002, -1.0000002, 2, 2.0000005, 2.0000005),
+"attribute_data": PackedByteArray("AAAAAAAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAAAAAAAAAA=="),
+"format": 34359742487,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"material": ExtResource("1_3fidb"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AACAP///fz+1EJE0AACAv///fz+0ENE0AACAv///f7+1EJG0AACAP///f7+0ENG0Su8utPf/fz8CAIA/sRBRNAIAgL/3/38/Su8uNPf/f78CAIC/sRBRtAIAgD/3/3+/AAD//wAA/78AAP//AAD/vwAA//8AAP+/AAD//wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vw==")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_2xc5i")

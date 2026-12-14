@@ -1,0 +1,33 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://cnxvn1j4wsc6"]
+
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="1_xnity"]
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="2_61hrs"]
+[ext_resource type="Texture2D" uid="uid://du4mnkx33jsf7" path="res://ModelAssets/props/Textures/Barrel/Barrel_Albedo_Flat.png" id="4_va28x"]
+
+[sub_resource type="Gradient" id="Gradient_e8ke7"]
+offsets = PackedFloat32Array(0, 0.06051873, 0.3170029, 0.39193085, 0.775, 1)
+colors = PackedColorArray(0.18359044, 0.18359044, 0.18359044, 1, 0.64270884, 0.64270884, 0.64270884, 1, 1.1146829, 1.1146829, 1.1146829, 1, 0.5931336, 0.59313357, 0.59313357, 1, 1.1223875, 1.1223875, 1.1223875, 1, 1.1400272, 1.1400272, 1.1400272, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_j8nv8"]
+gradient = SubResource("Gradient_e8ke7")
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_xnity")
+shader = ExtResource("2_61hrs")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/base_texture = ExtResource("4_va28x")
+shader_parameter/base_texture2 = ExtResource("4_va28x")
+shader_parameter/base_texture_blend = 0.3150000149625
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = SubResource("GradientTexture1D_j8nv8")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0.13348076, 0.13795024, 0.13795018, 0.5019608)
+shader_parameter/specular_smoothness = 1.0
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.29411766, 0.19215687, 0.19215687, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.6650000315875
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

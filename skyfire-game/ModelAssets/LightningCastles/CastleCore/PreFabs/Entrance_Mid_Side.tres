@@ -1,0 +1,38 @@
+[gd_resource type="ArrayMesh" load_steps=3 format=4 uid="uid://bckfj7mb8bvlt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0yp6c"]
+resource_name = "Material"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mc5xh"]
+_surfaces = [{
+"aabb": AABB(-5.9999995, 0, 7.005579, 12, 6, 1e-05),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "Material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AQDAQAAAwEC0LeBAAQDAQAAAAAC0LeBA//+/wAAAAAC3LeBA//+/wAAAwEC3LeBA")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Cube_550"
+_surfaces = [{
+"aabb": AABB(-5.9999995, 0, 7.005579, 12, 6, 1e-05),
+"attribute_data": PackedByteArray("APOgugyccD4A86C6AADwPlm5fz8AAPA+rNx/PwyccD4="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_0yp6c"),
+"name": "Material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AQDAQAAAwEC0LeBAAQDAQAAAAAC0LeBA//+/wAAAAAC3LeBA//+/wAAAwEC3LeBA/3//fwAA/z//f/9/AAD/P/9//38AAP8//3//fwAA/z8=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_mc5xh")

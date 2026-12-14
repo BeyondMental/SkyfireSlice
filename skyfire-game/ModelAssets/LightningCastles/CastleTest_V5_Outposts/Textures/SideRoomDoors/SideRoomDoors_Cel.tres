@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://nc5scrfkjlx3"]
+
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="1_wscnr"]
+[ext_resource type="Texture2D" uid="uid://3xs0hr1ttalt" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_Albedo.png" id="2_a6s0b"]
+[ext_resource type="Texture2D" uid="uid://c0paldsial1da" path="res://ModelAssets/ShaderTests/CelShaderTests/CubicGradient.tres" id="3_gtogs"]
+[ext_resource type="Texture2D" uid="uid://d2fd4ogp8sjih" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_Normal.png" id="4_7eymr"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wscnr")
+shader_parameter/color = Color(0.94509804, 0.94509804, 0.9411765, 1)
+shader_parameter/base_texture = ExtResource("2_a6s0b")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = ExtResource("3_gtogs")
+shader_parameter/normal_texture = ExtResource("4_7eymr")
+shader_parameter/normal_scale = 0.12200014829500017
+shader_parameter/specular = Color(0.06469653, 0.06469653, 0.06469653, 0.5019608)
+shader_parameter/specular_smoothness = 1.0
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.19434929, 0.19434926, 0.19434926, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

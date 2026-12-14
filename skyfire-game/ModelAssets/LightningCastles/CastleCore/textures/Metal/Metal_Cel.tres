@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://c03mfktcx2xa7"]
+
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="1_xoscs"]
+[ext_resource type="Texture2D" uid="uid://bc3g2vmctext5" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_basecolor.png" id="2_v3c4o"]
+[ext_resource type="Texture2D" uid="uid://cwdc6kg0i37x4" path="res://ModelAssets/ShaderTests/CelShaderTests/BrickWallGradient.tres" id="3_rer4y"]
+[ext_resource type="Texture2D" uid="uid://bnl32vmgl7nr8" path="res://ModelAssets/LightningCastles/CastleCore/textures/Metal/Metal_normal.png" id="4_isbeo"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_xoscs")
+shader_parameter/color = Color(0.89059, 0.89059, 0.8905901, 1)
+shader_parameter/base_texture = ExtResource("2_v3c4o")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 4.98
+shader_parameter/diffuse_curve = ExtResource("3_rer4y")
+shader_parameter/normal_texture = ExtResource("4_isbeo")
+shader_parameter/normal_scale = -0.5469998834825001
+shader_parameter/specular = Color(0.23753911, 0.23753914, 0.23753908, 0.5019608)
+shader_parameter/specular_smoothness = 0.0
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.14767182, 0.14767179, 0.14767179, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.0
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

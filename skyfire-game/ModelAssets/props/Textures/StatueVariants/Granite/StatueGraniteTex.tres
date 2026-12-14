@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://cgxn30elo8ia3"]
+
+[ext_resource type="Texture2D" uid="uid://bdj5lbfp2i3hv" path="res://ModelAssets/props/Textures/StatueVariants/Granite/StatueRetopFull_Low_LegBelts.001_Albedo.png" id="1_i3o8b"]
+[ext_resource type="Texture2D" uid="uid://d0rhpcqenuhf2" path="res://ModelAssets/props/Textures/StatueVariants/Granite/StatueRetopFull_Low_LegBelts.001_AO.png" id="2_n2qyv"]
+[ext_resource type="Texture2D" uid="uid://cfgdg7cxeg0ww" path="res://ModelAssets/props/Textures/StatueVariants/Granite/StatueRetopFull_Low_LegBelts.001_Metal.png" id="3_2tm4d"]
+[ext_resource type="Texture2D" uid="uid://qifiqblltcuf" path="res://ModelAssets/props/Textures/StatueVariants/Granite/StatueRetopFull_Low_LegBelts.001_Normal.png" id="4_0hkli"]
+[ext_resource type="Texture2D" uid="uid://bac66m3ghmip2" path="res://ModelAssets/props/Textures/StatueVariants/Granite/StatueRetopFull_Low_LegBelts.001_Rough.png" id="5_w68m7"]
+
+[resource]
+albedo_texture = ExtResource("1_i3o8b")
+metallic = 1.0
+metallic_texture = ExtResource("3_2tm4d")
+roughness = 0.74
+roughness_texture = ExtResource("5_w68m7")
+normal_enabled = true
+normal_texture = ExtResource("4_0hkli")
+ao_enabled = true
+ao_light_affect = 0.32
+ao_texture = ExtResource("2_n2qyv")

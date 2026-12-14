@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://cbx8n3jnqxnmx"]
+
+[ext_resource type="Texture2D" uid="uid://25e73br1bvqk" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_Albedo.png" id="1_3uuxo"]
+[ext_resource type="Texture2D" uid="uid://bd5cdtop48dcl" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_AO.png" id="2_k364x"]
+[ext_resource type="Texture2D" uid="uid://b80s0yjbh8f5j" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_Metal.png" id="3_ixqbe"]
+[ext_resource type="Texture2D" uid="uid://b2f7bde4a0wbx" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_Normal.png" id="4_6x07y"]
+[ext_resource type="Texture2D" uid="uid://barsdx4aue8gr" path="res://ModelAssets/props/RubbleTest/SquareTextures/RubblePileTest_SQ1_Low_DefaultMaterial_Rough.png" id="5_2lmxo"]
+
+[resource]
+albedo_color = Color(1.825, 1.492, 1.273, 1)
+albedo_texture = ExtResource("1_3uuxo")
+metallic = 1.0
+metallic_texture = ExtResource("3_ixqbe")
+roughness_texture = ExtResource("5_2lmxo")
+normal_enabled = true
+normal_scale = 0.4
+normal_texture = ExtResource("4_6x07y")
+ao_enabled = true
+ao_light_affect = 0.44
+ao_texture = ExtResource("2_k364x")
+uv1_scale = Vector3(4.46, 4.46, 4.46)

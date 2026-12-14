@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3 uid="uid://bilwmlrxjj6dp"]
+
+[ext_resource type="Shader" uid="uid://c4drnwn7axc4y" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/BridgeFixShader.gdshader" id="1_6nbaq"]
+[ext_resource type="Texture2D" uid="uid://cpej6rk6k7qmx" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Mixed_AO.png" id="2_ovjr3"]
+[ext_resource type="Texture2D" uid="uid://bfk17mlwen3rg" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Base_color.png" id="3_f7ip3"]
+[ext_resource type="Texture2D" uid="uid://b0jdiugojht6j" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Metallic.png" id="4_0y7te"]
+[ext_resource type="Texture2D" uid="uid://t38xk0wcu6vb" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Normal.png" id="5_avlv1"]
+[ext_resource type="Texture2D" uid="uid://bj1e503r5fqnr" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Roughness.png" id="6_vl7sn"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_6nbaq")
+shader_parameter/Main_tex = ExtResource("3_f7ip3")
+shader_parameter/Roughness_tex = ExtResource("6_vl7sn")
+shader_parameter/Metallic_tex = ExtResource("4_0y7te")
+shader_parameter/AO_tex = ExtResource("2_ovjr3")
+shader_parameter/Normal_tex = ExtResource("5_avlv1")
+shader_parameter/AOIntensity = 1.0
+shader_parameter/RoughIntensity = 1.0
+shader_parameter/colorOffset = Color(1.5790963, 1.2875375, 1.099239, 1)
+shader_parameter/colorOffsetAmount = 1.0

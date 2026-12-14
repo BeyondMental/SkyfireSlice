@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3 uid="uid://ceyj7fp1x17x8"]
+
+[ext_resource type="Texture2D" uid="uid://cchhkni5gyhii" path="res://ModelAssets/props/Vines/VineTest3D/Ver1/VineTest_Albedo.png" id="1_v6vu4"]
+[ext_resource type="Texture2D" uid="uid://delkqge75c5r1" path="res://ModelAssets/props/Vines/VineTest3D/Ver1/VineTest_Normal.png" id="2_2klw3"]
+[ext_resource type="Texture2D" uid="uid://pl8qi6h6juv0" path="res://ModelAssets/props/Vines/VineTest3D/Ver1/VineTest_Rough.png" id="3_opqnu"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_texture = ExtResource("1_v6vu4")
+roughness_texture = ExtResource("3_opqnu")
+normal_enabled = true
+normal_scale = 0.45
+normal_texture = ExtResource("2_2klw3")

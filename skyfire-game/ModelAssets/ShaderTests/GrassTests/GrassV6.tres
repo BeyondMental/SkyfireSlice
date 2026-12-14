@@ -1,0 +1,33 @@
+[gd_resource type="ArrayMesh" load_steps=3 format=4 uid="uid://dax5hsl7ca51e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tkuv1"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vk5wd"]
+_surfaces = [{
+"aabb": AABB(-1.6754272, -0.5362718, -0.53627175, 1.0725436, 1.0725436, 1.0725435),
+"format": 34359742465,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("ZnTWv1vkrTMbSQm/ZnTWv1vkrTMbSQk/llYav1vkrbMbSQk/llYav1vkrbMbSQm/ZHTWvxxJCT9b5C2zZnTWvxlJCb9b5C0zmFYavxxJCb9b5C0zlFYavxlJCT9b5C2z")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Plane_115"
+_surfaces = [{
+"aabb": AABB(-1.6754272, -0.5362718, -0.53627175, 1.0725436, 1.0725436, 1.0725435),
+"attribute_data": PackedByteArray("AACAPwAAAAAAAIA/AACAPwAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAAAAAAAAAA=="),
+"format": 34359742487,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"material": SubResource("StandardMaterial3D_tkuv1"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("ZnTWv1vkrTMbSQm/ZnTWv1vkrTMbSQk/llYav1vkrbMbSQk/llYav1vkrbMbSQm/ZHTWvxxJCT9b5C2zZnTWvxlJCb9b5C0zmFYavxxJCb9b5C0zlFYavxlJCT9b5C2z/38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/78AAAAAAAD/vwAAAAAAAP+/AAAAAAAA/78AAAAAAAD/vw==")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_vk5wd")

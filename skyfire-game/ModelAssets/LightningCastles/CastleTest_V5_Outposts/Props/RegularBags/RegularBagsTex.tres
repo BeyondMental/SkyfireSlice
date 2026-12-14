@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://bv6rariirqvr6"]
+
+[ext_resource type="Texture2D" uid="uid://7nyqfn5fmsdt" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/BAgs_Albedo.png" id="1_3gvb4"]
+[ext_resource type="Texture2D" uid="uid://45sf6jfyk61o" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/BAgs_AO.png" id="2_bcamx"]
+[ext_resource type="Texture2D" uid="uid://hq4tsqa5xu7f" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/BAgs_Normal.png" id="3_qoveq"]
+[ext_resource type="Texture2D" uid="uid://bateix5s1uuog" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/BAgs_Rough.png" id="4_lbvf5"]
+
+[resource]
+albedo_texture = ExtResource("1_3gvb4")
+roughness_texture = ExtResource("4_lbvf5")
+normal_enabled = true
+normal_scale = -0.01
+normal_texture = ExtResource("3_qoveq")
+ao_enabled = true
+ao_texture = ExtResource("2_bcamx")

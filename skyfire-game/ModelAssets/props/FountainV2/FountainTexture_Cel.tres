@@ -1,0 +1,30 @@
+[gd_resource type="StandardMaterial3D" load_steps=8 format=3 uid="uid://cdwxtdr3xm3s7"]
+
+[ext_resource type="Texture2D" uid="uid://bchn31d04r3tn" path="res://ModelAssets/props/FountainV2/Fountain_Low_Checkers.019_Albedo.png" id="1_tkd13"]
+[ext_resource type="Texture2D" uid="uid://btx7sjny76k8e" path="res://ModelAssets/props/FountainV2/Fountain_Low_Checkers.019_AO.png" id="2_4yxdu"]
+[ext_resource type="Texture2D" uid="uid://6240dm71y2c6" path="res://ModelAssets/props/FountainV2/Fountain_Low_Checkers.019_Metal.png" id="3_hdtue"]
+[ext_resource type="Shader" uid="uid://bwp11w2117t16" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/shaderTest.gdshader" id="4_mtcqb"]
+[ext_resource type="Texture2D" uid="uid://dsnbdbrv6k5o" path="res://ModelAssets/props/FountainV2/Fountain_Low_Checkers.019_Normal.png" id="5_rpqsl"]
+[ext_resource type="Texture2D" uid="uid://cu0mmu6edutkj" path="res://ModelAssets/props/FountainV2/Fountain_Low_Checkers.019_Rough.png" id="6_oyuc8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pcphq"]
+render_priority = 0
+shader = ExtResource("4_mtcqb")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 0.655
+shader_parameter/min_dist = 4.005
+shader_parameter/max_dist = 51.62
+shader_parameter/noise_scale = 9.85
+shader_parameter/noise_strength = 0.2
+
+[resource]
+next_pass = SubResource("ShaderMaterial_pcphq")
+albedo_texture = ExtResource("1_tkd13")
+metallic = 1.0
+metallic_texture = ExtResource("3_hdtue")
+roughness_texture = ExtResource("6_oyuc8")
+normal_enabled = true
+normal_scale = -0.36
+normal_texture = ExtResource("5_rpqsl")
+ao_enabled = true
+ao_texture = ExtResource("2_4yxdu")

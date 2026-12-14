@@ -1,0 +1,42 @@
+[gd_resource type="ArrayMesh" load_steps=3 format=4 uid="uid://hl5e5rtqh0br"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ysaiq"]
+resource_name = "PlantAtlas"
+transparency = 1
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_p21oo"]
+_surfaces = [{
+"aabb": AABB(-0.5303691, -1.8253408e-07, -0.45931277, 0.79555345, 1.0121949, 0.91862553),
+"format": 34359742465,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAgADAAAAAwACAAQABAAFAAMABgAHAAgACAAJAAYA"),
+"name": "PlantAtlas",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 10,
+"vertex_data": PackedByteArray("OsaHPpiPgT8HK+s+PMaHPkblsLMLK+s+/P//sgAAGbTWs12z/v//s5iPgT/Vmoa0QMYHv5b+Q7RKJMeyRcYHv5iPgT+3zJCzPMaHPpiPgT8JK+u+PsaHPjGQA7QLK+u+AAAAswAAGbTas10zAAAAtJiPgT8HMi40")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Grass_1"
+_surfaces = [{
+"aabb": AABB(-0.5303691, -1.8253408e-07, -0.45931277, 0.79555345, 1.0121949, 0.91862553),
+"attribute_data": PackedByteArray("9hqwPv3VUT/3GrA+2wV9P+LYgj7aBX0/4diCPv3VUT/h2II+/dVRP+LYgj7aBX0/mC0rPtoFfT+YLSs+/dVRP/YasD791VE/9xqwPtsFfT/i2II+2gV9P+HYgj791VE/"),
+"format": 34359742487,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgA"),
+"material": SubResource("StandardMaterial3D_ysaiq"),
+"name": "PlantAtlas",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("OsaHPpiPgT8HK+s+PMaHPkblsLMLK+s+/P//sgAAGbTWs12z/v//s5iPgT/Vmoa0/v//s5iPgT/Vmoa0/P//sgAAGbTWs12zQMYHv5b+Q7RKJMeyRcYHv5iPgT+3zJCzPMaHPpiPgT8JK+u+PsaHPjGQA7QLK+u+AAAAswAAGbTas10zAAAAtJiPgT8HMi402S7/f9mu/7/ZLv9/2a7/v9ku/3/Zrv+/2S7/f9mu/7//f/9//v//v/9//3/+//+//3//f/7//7//f/9/////vyXR/3/+/5LoJdH/f/7/kugl0f9//v+S6CXR/3///5Lo")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_p21oo")

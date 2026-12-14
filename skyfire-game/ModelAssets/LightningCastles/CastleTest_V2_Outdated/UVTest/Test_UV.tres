@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://car0bgcc21ijc"]
+
+[ext_resource type="Shader" uid="uid://2n0see0b3mrs" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/UVTest/Test_UV.gdshader" id="1_iffrf"]
+[ext_resource type="Texture2D" uid="uid://psmjm3a5vrip" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/UVTest/TestUV.png" id="2_0wyee"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_iffrf")
+shader_parameter/_MainTex = ExtResource("2_0wyee")

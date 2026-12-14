@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://bl3r7r4k67qr5"]
+
+[ext_resource type="Texture2D" uid="uid://crso3yhjtcibf" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/CenterSpireBottomTextures/CenterCastleFixerMaybe4_door_Albedo.png" id="1_tdhsu"]
+[ext_resource type="Texture2D" uid="uid://bco2xf6bku6rc" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/CenterSpireBottomTextures/CenterCastleFixerMaybe4_door_AO.png" id="2_mgr3w"]
+[ext_resource type="Texture2D" uid="uid://c8ergi2w2f4m4" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/CenterSpireBottomTextures/CenterCastleFixerMaybe4_door_Metal.png" id="3_72btp"]
+[ext_resource type="Texture2D" uid="uid://1wajyustehwk" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/CenterSpireBottomTextures/CenterCastleFixerMaybe4_door_Normal.png" id="4_6er4l"]
+[ext_resource type="Texture2D" uid="uid://c4lx5qyelpa7a" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/CenterSpireBottomTextures/CenterCastleFixerMaybe4_door_Rough.png" id="5_x82qd"]
+
+[resource]
+albedo_texture = ExtResource("1_tdhsu")
+metallic = 1.0
+metallic_texture = ExtResource("3_72btp")
+roughness_texture = ExtResource("5_x82qd")
+normal_enabled = true
+normal_texture = ExtResource("4_6er4l")
+ao_enabled = true
+ao_texture = ExtResource("2_mgr3w")

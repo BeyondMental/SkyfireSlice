@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://cq1rbxecesdig"]
+
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="1_tl2vj"]
+[ext_resource type="Texture2D" uid="uid://bfk17mlwen3rg" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Base_color.png" id="3_3rmpj"]
+[ext_resource type="Texture2D" uid="uid://c0paldsial1da" path="res://ModelAssets/ShaderTests/CelShaderTests/CubicGradient.tres" id="3_rmymx"]
+[ext_resource type="Texture2D" uid="uid://t38xk0wcu6vb" path="res://ModelAssets/LightningCastles/CastleCore/textures/Bridge_NoRoof/TestUV.148_Normal.png" id="5_mf4qq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tl2vj")
+shader_parameter/color = Color(1.032, 0.8898428, 0.7121943, 1)
+shader_parameter/base_texture = ExtResource("3_3rmpj")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = ExtResource("3_rmymx")
+shader_parameter/normal_texture = ExtResource("5_mf4qq")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0.3, 0.3, 0.3, 0.5)
+shader_parameter/specular_smoothness = 0.01
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.2, 0.2, 0.2, 0.3)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

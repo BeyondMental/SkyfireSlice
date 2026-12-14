@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://2gxpw4d0qvo2"]
+
+[ext_resource type="Shader" uid="uid://ck7247eauoaci" path="res://ModelAssets/ShaderTests/Water/Shaders/WaterFlow.gdshader" id="1_g2gdm"]
+[ext_resource type="Texture2D" uid="uid://sb24wj4n0qsb" path="res://ModelAssets/ShaderTests/Water/textures/WaterNoise.png" id="2_2silq"]
+[ext_resource type="Texture2D" uid="uid://c3ht6ampd8tvs" path="res://ModelAssets/ShaderTests/Water/textures/water_diffuse.png" id="2_wdm36"]
+
+[sub_resource type="Gradient" id="Gradient_4tyxc"]
+offsets = PackedFloat32Array(0.459854, 0.48540145, 0.51459855)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_c5spj"]
+gradient = SubResource("Gradient_4tyxc")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_g2gdm")
+shader_parameter/albedo = ExtResource("2_wdm36")
+shader_parameter/experimentRGBA = ExtResource("2_wdm36")
+shader_parameter/waterColor = Color(0.26651394, 0.6946814, 0.8141274, 1)
+shader_parameter/normal_intensity = 0.1
+shader_parameter/noise = ExtResource("2_2silq")
+shader_parameter/distortion_intensity = 0.1
+shader_parameter/tiling = Vector2(3, 3)
+shader_parameter/offset = Vector2(0.4, -0.5)
+shader_parameter/distortion_tiling = Vector2(4, 4)
+shader_parameter/distortion_offset = Vector2(0.355, 1.095)
+shader_parameter/gradientEdges = SubResource("GradientTexture1D_c5spj")

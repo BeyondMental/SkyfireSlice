@@ -1,0 +1,36 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3 uid="uid://ckyy4knfp28kx"]
+
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="1_6npu2"]
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="2_ri863"]
+[ext_resource type="Texture2D" uid="uid://7nyqfn5fmsdt" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/BAgs_Albedo.png" id="3_wqerk"]
+[ext_resource type="Texture2D" uid="uid://dccfd46t6c6p6" path="res://ModelAssets/ShaderTests/CelShaderTests/ShaderGradient_Bags.tres" id="4_u05mn"]
+[ext_resource type="Texture2D" uid="uid://hq4tsqa5xu7f" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/BAgs_Normal.png" id="5_fypps"]
+
+[sub_resource type="Gradient" id="Gradient_y7ltn"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.7254902, 0.4, 0.0627451, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_n0hat"]
+gradient = SubResource("Gradient_y7ltn")
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_6npu2")
+shader = ExtResource("2_ri863")
+shader_parameter/color = Color(1.057, 0.958, 0.495, 1)
+shader_parameter/base_texture = ExtResource("3_wqerk")
+shader_parameter/base_texture2 = SubResource("GradientTexture1D_n0hat")
+shader_parameter/base_texture_blend = 0.270000012825
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = ExtResource("4_u05mn")
+shader_parameter/normal_texture = ExtResource("5_fypps")
+shader_parameter/normal_scale = 0.178000150955
+shader_parameter/specular = Color(0.3, 0.3, 0.3, 0.5)
+shader_parameter/specular_smoothness = 0.01
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.2, 0.2, 0.2, 0.3)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 1.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.9450000448875

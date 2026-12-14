@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://oxjvu48e6iq6"]
+
+[ext_resource type="Texture2D" uid="uid://b41finncsof2v" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Jugg/Jugg_Albedo.png" id="1_3ckkq"]
+[ext_resource type="Texture2D" uid="uid://b5aeby4twryj" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Jugg/Jugg_Metal.png" id="2_nvryw"]
+[ext_resource type="Texture2D" uid="uid://c6awoj84vgyf5" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Jugg/Jugg_Normal.png" id="3_uhrbi"]
+[ext_resource type="Texture2D" uid="uid://c1gr4apxr8lnj" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Jugg/Jugg_Rough.png" id="4_dgcd7"]
+
+[resource]
+albedo_texture = ExtResource("1_3ckkq")
+metallic = 1.0
+metallic_texture = ExtResource("2_nvryw")
+roughness_texture = ExtResource("4_dgcd7")
+normal_enabled = true
+normal_texture = ExtResource("3_uhrbi")

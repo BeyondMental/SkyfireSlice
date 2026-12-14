@@ -1,0 +1,72 @@
+[gd_scene load_steps=13 format=3 uid="uid://cq11htcm5e3x2"]
+
+[ext_resource type="Texture2D" uid="uid://benhskywtamj8" path="res://ModelAssets/ShaderTests/ParticleEffects/Clouds_output.png" id="1_s7kpl"]
+
+[sub_resource type="Curve" id="Curve_jw05v"]
+_data = [Vector2(0, 0), 0.0, 3.9072137, 0, 0, Vector2(0.39090908, 0.8651686), 1.1300168, 1.1300168, 0, 0, Vector2(0.78181815, 0.6741574), -1.6479409, -1.6479409, 0, 0, Vector2(1, 0), -3.5955052, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_yrhkv"]
+texture_mode = 1
+curve = SubResource("Curve_jw05v")
+
+[sub_resource type="Gradient" id="Gradient_s7kpl"]
+colors = PackedColorArray(1.4208146, 1.4208144, 1.4208144, 1, 0.8132577, 0.8132577, 0.81325763, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2nkxa"]
+gradient = SubResource("Gradient_s7kpl")
+
+[sub_resource type="Gradient" id="Gradient_vtoc3"]
+colors = PackedColorArray(0.37036502, 0.37036428, 0.37036443, 1, 0.3779188, 0.37791887, 0.37791884, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_jw05v"]
+gradient = SubResource("Gradient_vtoc3")
+
+[sub_resource type="Curve" id="Curve_vtoc3"]
+_data = [Vector2(0.0045454577, 0.59550565), 0.0, 0.0, 0, 0, Vector2(0.46363637, 0.8764045), 0.33404183, 0.33404183, 0, 0, Vector2(0.7636363, 0.84269667), -0.9757543, -0.9757543, 0, 0, Vector2(1, 0.3146068), -2.8956656, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_t28l1"]
+curve = SubResource("Curve_vtoc3")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_eilr4"]
+angle_min = -195.29999
+angle_max = 396.30002
+angular_velocity_min = -165.33002
+angular_velocity_max = 69.32998
+gravity = Vector3(1.5, 5, 0)
+scale_min = 2.0
+scale_max = 6.0
+scale_curve = SubResource("CurveTexture_t28l1")
+color = Color(1.4687854, 1.4543418, 1.4543418, 1)
+color_ramp = SubResource("GradientTexture1D_jw05v")
+color_initial_ramp = SubResource("GradientTexture1D_2nkxa")
+alpha_curve = SubResource("CurveTexture_yrhkv")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = -2.2351742e-08
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4b453"]
+transparency = 1
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1.4687854, 1.4687854, 1.4687854, 1)
+albedo_texture = ExtResource("1_s7kpl")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_yrhkv"]
+material = SubResource("StandardMaterial3D_4b453")
+
+[node name="Steam" type="Node3D"]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 0, 1.4165745e-16, 0.074139595)
+amount = 50
+lifetime = 3.0
+speed_scale = 0.5
+randomness = 0.13
+process_material = SubResource("ParticleProcessMaterial_eilr4")
+draw_pass_1 = SubResource("QuadMesh_yrhkv")

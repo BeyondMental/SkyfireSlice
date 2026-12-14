@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://dbeeet0kqn4ek"]
+
+[ext_resource type="Texture2D" uid="uid://cm8llqvgtki4h" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/SmallBolt/SmallBolt_Albedo.png" id="1_236e1"]
+[ext_resource type="Texture2D" uid="uid://33xthr4xmc13" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/SmallBolt/SmallBolt_AO.png" id="2_7g3h8"]
+[ext_resource type="Texture2D" uid="uid://dswpc6t43v2a5" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/SmallBolt/SmallBolt_Normal.png" id="3_im71e"]
+[ext_resource type="Texture2D" uid="uid://1w4224r1krvu" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/SmallBolt/SmallBolt_Rough.png" id="4_p136e"]
+
+[resource]
+albedo_texture = ExtResource("1_236e1")
+roughness_texture = ExtResource("4_p136e")
+normal_enabled = true
+normal_texture = ExtResource("3_im71e")
+ao_enabled = true
+ao_texture = ExtResource("2_7g3h8")

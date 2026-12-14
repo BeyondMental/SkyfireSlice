@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://chyi2p13mequo"]
+
+[ext_resource type="Texture2D" uid="uid://ix04rpuvttf6" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Bread/Bread_Albedo.png" id="1_d5oy3"]
+[ext_resource type="Texture2D" uid="uid://brcdr1jop414" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Bread/Bread_AO.png" id="2_mpjex"]
+[ext_resource type="Texture2D" uid="uid://dc51v83tn07jk" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Bread/Bread_Normal.png" id="3_2s30o"]
+[ext_resource type="Texture2D" uid="uid://ddvyrr27a5brk" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Bread/Bread_Rough.png" id="4_cakgy"]
+
+[resource]
+albedo_texture = ExtResource("1_d5oy3")
+roughness_texture = ExtResource("4_cakgy")
+normal_enabled = true
+normal_texture = ExtResource("3_2s30o")
+ao_enabled = true
+ao_texture = ExtResource("2_mpjex")

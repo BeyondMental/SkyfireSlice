@@ -1,0 +1,153 @@
+[gd_scene load_steps=10 format=3 uid="uid://vib6icy44vj4"]
+
+[ext_resource type="PackedScene" uid="uid://2qxlybl48js4" path="res://ModelAssets/RandomEarlyTests/InnGLTF'/scene.gltf" id="1_1svwl"]
+[ext_resource type="PackedScene" uid="uid://c20awp5epmirk" path="res://ModelAssets/RandomEarlyTests/InnGLB/fantasy_game_inn.glb" id="2_8ov43"]
+[ext_resource type="LightmapGIData" uid="uid://bfotn0yrqkxb5" path="res://AssetScenes/LightBAkes/Tavern.lmbake" id="3_akrci"]
+
+[sub_resource type="Gradient" id="Gradient_8ov43"]
+offsets = PackedFloat32Array(0.08056872, 0.3222749, 0.7488152, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.2748815, 0.2748815, 0.2748815, 1, 0.8199371, 0.8199371, 0.8199371, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_akrci"]
+gradient = SubResource("Gradient_8ov43")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_akrci"]
+sky_top_color = Color(0.51270425, 0.5504356, 0.8394945, 1)
+sky_horizon_color = Color(0.63452226, 0.78055644, 0.9237343, 1)
+ground_bottom_color = Color(0.21477625, 0.2585867, 0.56558144, 1)
+
+[sub_resource type="Sky" id="Sky_w0j5r"]
+sky_material = SubResource("ProceduralSkyMaterial_akrci")
+
+[sub_resource type="Environment" id="Environment_w0j5r"]
+background_mode = 1
+sky = SubResource("Sky_w0j5r")
+ambient_light_source = 3
+ambient_light_sky_contribution = 0.73
+tonemap_mode = 4
+tonemap_exposure = 1.36
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_density = 0.136
+fog_sky_affect = 0.0
+fog_depth_begin = 0.0
+fog_depth_end = 4000.0
+volumetric_fog_enabled = true
+adjustment_enabled = true
+adjustment_brightness = 1.1
+adjustment_saturation = 1.1
+adjustment_color_correction = SubResource("GradientTexture2D_akrci")
+
+[sub_resource type="BoxMesh" id="BoxMesh_1svwl"]
+
+[node name="Tavern" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_w0j5r")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_1svwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0555642, 0, -0.56862426)
+visible = false
+
+[node name="Box" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.66602486, -0.52249455, 0.532363, 0, 0.7136907, 0.700461, -0.74592954, -0.46652442, 0.47533575, 29.307762, 11.862633, 2.4576416)
+mesh = SubResource("BoxMesh_1svwl")
+
+[node name="Sketchfab_Scene2" parent="." instance=ExtResource("2_8ov43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.53471, 0, 0.5736742)
+
+[node name="SmallLights" type="Node3D" parent="."]
+
+[node name="Candle1" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.150217, 6.1424556, 4.902701)
+light_color = Color(1, 1, 0.5686275, 1)
+light_energy = 1.117
+light_size = 0.012
+omni_range = 1.0
+
+[node name="Candle2" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.17071, 6.1424556, 2.5795803)
+light_color = Color(1, 1, 0.5686275, 1)
+light_energy = 1.117
+light_size = 0.012
+omni_range = 1.0
+
+[node name="Basement" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.36322, 4.3245425, -3.1090355)
+light_color = Color(1, 0.50296056, 0.3437381, 1)
+light_energy = 4.387
+light_volumetric_fog_energy = 5.555
+light_size = 0.012
+omni_range = 3.926442
+
+[node name="Basement2" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.593796, 7.35952, -0.56264067)
+light_color = Color(0.13836938, 0.5341031, 0.83517, 1)
+light_energy = 1.467
+light_size = 0.012
+omni_range = 3.926
+
+[node name="Basement3" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.432066, 7.35952, 10.326722)
+light_color = Color(0.13836938, 0.5341031, 0.83517, 1)
+light_energy = 1.467
+light_size = 0.012
+omni_range = 3.926
+
+[node name="Candle3" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.828487, 6.633094, 0.07753229)
+light_color = Color(1, 1, 0.5686275, 1)
+light_energy = 1.117
+light_size = 0.012
+omni_range = 1.0
+
+[node name="Candle7" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.106396, 6.2121325, -2.5264168)
+light_color = Color(0.8352941, 0.39607844, 0, 1)
+light_energy = 6.372
+light_size = 0.012
+omni_range = 0.92740417
+
+[node name="Candle4" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.829487, 6.6344895, 0.7270037)
+light_color = Color(1, 1, 0.5686275, 1)
+light_energy = 1.117
+light_size = 0.012
+omni_range = 0.8109859
+
+[node name="Candle5" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.628902, 6.1424556, 7.8225107)
+light_color = Color(1, 1, 0.5686275, 1)
+light_energy = 1.117
+light_size = 0.012
+omni_range = 1.0
+
+[node name="DeskLight" type="OmniLight3D" parent="SmallLights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.10567, 6.9421396, 4.8828235)
+light_color = Color(0.81446964, 0.99999994, 0.8930098, 1)
+light_energy = 3.297
+shadow_enabled = true
+omni_range = 4.923
+
+[node name="SpotLight3D" type="SpotLight3D" parent="SmallLights"]
+transform = Transform3D(-0.9999945, 0, 0.003333687, -0.00026776412, 0.9967691, -0.08032027, -0.003322916, -0.08032071, -0.9967636, 30.235516, 5.9572625, -2.7896936)
+light_color = Color(0.9999996, 0.4324744, 0.13239413, 1)
+light_energy = 0.416
+light_volumetric_fog_energy = 0.0
+light_size = 1.0
+spot_range = 3.934
+spot_attenuation = 4.65
+spot_angle = 55.565548
+spot_angle_attenuation = 0.42044812
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.937317, 0, -6.618408)
+visible = false
+size = Vector3(26.27649, 20, 44.756348)
+interior = true
+enable_shadows = true
+
+[node name="LightmapGI" type="LightmapGI" parent="."]
+visible = false
+light_data = ExtResource("3_akrci")

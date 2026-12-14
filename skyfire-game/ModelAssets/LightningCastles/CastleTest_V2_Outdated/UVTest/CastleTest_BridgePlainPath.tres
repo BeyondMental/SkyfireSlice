@@ -1,0 +1,10 @@
+[gd_resource type="Curve3D" format=3 uid="uid://da424vxjjtc3v"]
+
+[resource]
+bake_interval = 0.01
+_data = {
+"points": PackedVector3Array(6, 0, 0, -6, 0, 0, 10.023651, -0.03594184, 2.613, 6, 0, 0, -6, 0, 0, 0.023651123, -0.03594184, 2.613),
+"tilts": PackedFloat32Array(-1.5707964, -1.5707964)
+}
+point_count = 2
+up_vector_enabled = false

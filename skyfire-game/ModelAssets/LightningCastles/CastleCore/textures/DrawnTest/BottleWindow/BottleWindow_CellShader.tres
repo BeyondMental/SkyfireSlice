@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://d18ptcykfkq83"]
+
+[ext_resource type="Shader" uid="uid://baib3rdu7rubm" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Triplanar.gdshader" id="1_xhb4k"]
+[ext_resource type="Texture2D" uid="uid://ho6e7aru1tbd" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindows.png" id="2_ye676"]
+[ext_resource type="Texture2D" uid="uid://cfr2voea0dpvg" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow/Substance_graph_normal.png" id="3_u7np7"]
+[ext_resource type="Texture2D" uid="uid://c03cvj0dwcm4u" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/BottleWindow/Substance_graph_metallic.png" id="4_ye676"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_xhb4k")
+shader_parameter/color = Color(0.7016299, 0.7016299, 0.7016299, 1)
+shader_parameter/Main_tex = ExtResource("2_ye676")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/drawn_scale = Vector3(0.7, 0.7, 0.7)
+shader_parameter/normal_map = ExtResource("3_u7np7")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0.19675258, 0.20247665, 0.72076595, 0.5019608)
+shader_parameter/specular_texture = ExtResource("4_ye676")
+shader_parameter/specular_smoothness = 0.800000038
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.2520276, 0.25202766, 0.25202763, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

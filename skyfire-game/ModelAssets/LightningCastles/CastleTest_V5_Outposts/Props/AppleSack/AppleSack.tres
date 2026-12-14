@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://cui3ypti5pm4b"]
+
+[ext_resource type="Texture2D" uid="uid://ddxsmpm5t13jm" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/AppleSack/AppleSack_Albedo.png" id="1_owqc7"]
+[ext_resource type="Texture2D" uid="uid://xm6kt4chc8jx" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/AppleSack/AppleSack_AO.png" id="2_8mrn1"]
+[ext_resource type="Texture2D" uid="uid://bj7xgtr0i3p42" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/AppleSack/AppleSack_Metal.png" id="3_8givs"]
+[ext_resource type="Texture2D" uid="uid://ciyr0s2ncu4yf" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/AppleSack/AppleSack_Normal.png" id="4_rvkmo"]
+
+[resource]
+albedo_texture = ExtResource("1_owqc7")
+metallic = 1.0
+metallic_texture = ExtResource("3_8givs")
+normal_enabled = true
+normal_texture = ExtResource("4_rvkmo")
+ao_enabled = true
+ao_texture = ExtResource("2_8mrn1")

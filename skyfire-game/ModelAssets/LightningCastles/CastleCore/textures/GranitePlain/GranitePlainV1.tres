@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://cxahpcr5bolvw"]
+
+[ext_resource type="Texture2D" uid="uid://cagwa2jkg3n76" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_basecolor.png" id="1_7cp34"]
+[ext_resource type="Texture2D" uid="uid://dl2uvi7ynrfh1" path="res://ModelAssets/LightningCastles/CastleCore/textures/GranitePlain/Granite_ambientocclusion.png" id="2_84th2"]
+[ext_resource type="Texture2D" uid="uid://d3ovvanw707ox" path="res://ModelAssets/LightningCastles/CastleCore/textures/GranitePlain/Granite_metallic.png" id="3_sq4l6"]
+[ext_resource type="Texture2D" uid="uid://cjla2tgby441p" path="res://ModelAssets/LightningCastles/CastleCore/textures/GranitePlain/Granite_normal.png" id="4_nse4r"]
+[ext_resource type="Texture2D" uid="uid://cml5nojw2qmo5" path="res://ModelAssets/LightningCastles/CastleCore/textures/GranitePlain/Granite_roughness.png" id="5_yy2ov"]
+
+[resource]
+albedo_color = Color(0.87058824, 0.36078432, 0, 1)
+albedo_texture = ExtResource("1_7cp34")
+metallic = 1.0
+metallic_texture = ExtResource("3_sq4l6")
+roughness_texture = ExtResource("5_yy2ov")
+normal_enabled = true
+normal_scale = -0.93
+normal_texture = ExtResource("4_nse4r")
+ao_enabled = true
+ao_light_affect = 0.39
+ao_texture = ExtResource("2_84th2")
+uv1_scale = Vector3(2.435, 2.435, 2.435)
+uv1_offset = Vector3(0.33, 0, 0)

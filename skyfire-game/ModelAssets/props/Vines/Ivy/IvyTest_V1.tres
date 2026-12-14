@@ -1,0 +1,45 @@
+[gd_resource type="ArrayMesh" load_steps=4 format=4 uid="uid://do3civs3kb8gj"]
+
+[ext_resource type="Texture2D" uid="uid://ycpqodtvv5nb" path="res://ModelAssets/props/Vines/Ivy/IvyTest_V1_IvyTestV1.png" id="1_ycnt6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kx2al"]
+resource_name = "Ivy"
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.41733992, 0.6347801, 0.386029, 1)
+albedo_texture = ExtResource("1_ycnt6")
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_twqlg"]
+_surfaces = [{
+"aabb": AABB(-0.74510384, -1.1920929e-06, -5.075708e-08, 0.73752016, 2, 1e-05),
+"format": 34359742465,
+"index_count": 60,
+"index_data": PackedByteArray("DgACAAYADgABAAIAAAABAA4AAAADAAEABAAAAA4ADwAOAAYABAAOAA8ADwAGAAcABQAEAA8AEAAPAAcABQAPABAAEAAHAAkACAAFABAAEQAQAAkACAAQABEACwAIABEAEQAJAAwACwARAAoACgARAAwACgAMAA0A"),
+"lods": [0.00017263349, PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABQACAAYABQAGAAcACAAFAAcACAAHAAkACgAIAAkACwAIAAoACgAJAAwACgAMAA0A")],
+"name": "Ivy",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("IL8+v8PMzD8AAFqzIbDAvvb//z8AAFqzgID4u/b//z8AAFqzIL8+v/b//z8AAFqzIL8+v5CZmT8AAFqzIL8+v7nMTD8AAFqzgID4u8PMzD8AAFqzgID4u5CZmT8AAFqzIL8+v6XMzD4AAFqzgID4u7nMTD8AAFqzIbDAvgAAoLUAAFqzIL8+vwAAoLUAAFqzgID4u6XMzD4AAFqzgID4uwAAoLUAAFqzIbDAvsPMzD8AAFqzIbDAvpCZmT8AAFqzIbDAvrnMTD8AAFqzIbDAvqXMzD4AAFqz")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "IvyTest_V1_Plane_022"
+_surfaces = [{
+"aabb": AABB(-0.74510384, -1.1920929e-06, -5.075708e-08, 0.73752016, 2, 1e-05),
+"attribute_data": PackedByteArray("AAAAAMzMTD4ezjw+AAAAAB7OvD4AAAAAAAAAAAAAAAAAAAAAzMzMPgAAAACamRk/Hs68PszMTD4ezrw+zMzMPgAAAADNzEw/Hs68PpqZGT8fzjw+AACAPwAAAAAAAIA/H868Ps3MTD8fzrw+AACAPx7OPD7MzEw+Hs48PszMzD4AAAAAmpkZPx7OPD6amRk/Hs68PpqZGT8fzjw+zcxMPwAAAADNzEw/H868Ps3MTD8ezjw+mpkZPx/OPD7NzEw/"),
+"format": 34359742487,
+"index_count": 60,
+"index_data": PackedByteArray("DgACAAYADgABAAIAAAABAA4AAAADAAEABAAAAA4ADwAOAAYABAAOAA8AEAAEAA8ADwAGAAcAEAAPABEAEQAPAAcAEQAHABIACwATAAoACwAUABMACgATABUACgAVAA0ACAAWABcACAAFABYAFwAWAAkAFwAJAAwA"),
+"lods": [0.00017263349, PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABQACAAYABQAGAAcACAAFAAcACAAHAAkACgAIAAkACwAIAAoACgAJAAwACgAMAA0A")],
+"material": SubResource("StandardMaterial3D_kx2al"),
+"name": "Ivy",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("IL8+v8PMzD8AAFqzIbDAvvb//z8AAFqzgID4u/b//z8AAFqzIL8+v/b//z8AAFqzIL8+v5CZmT8AAFqzIL8+v7nMTD8AAFqzgID4u8PMzD8AAFqzgID4u5CZmT8AAFqzIL8+v6XMzD4AAFqzgID4u7nMTD8AAFqzIbDAvgAAoLUAAFqzIL8+vwAAoLUAAFqzgID4u6XMzD4AAFqzgID4uwAAoLUAAFqzIbDAvsPMzD8AAFqzIbDAvpCZmT8AAFqzIL8+v7nMTD8AAFqzIbDAvrnMTD8AAFqzgID4u7nMTD8AAFqzIbDAvqXMzD4AAFqzIL8+v6XMzD4AAFqzgID4u6XMzD4AAFqzIbDAvrnMTD8AAFqzIbDAvqXMzD4AAFqz/3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_twqlg")

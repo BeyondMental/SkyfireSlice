@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3 uid="uid://b7f52ku26o0kt"]
+
+[ext_resource type="Shader" uid="uid://cl5fflxlckwgf" path="res://ModelAssets/LightningCastles/CastleCore/Shaders/BuildingTilesV1.gdshader" id="1_0jm8k"]
+[ext_resource type="Texture2D" uid="uid://cjw078ug57olb" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/OuterWall/LineTestV3.png" id="2_74jpr"]
+[ext_resource type="Texture2D" uid="uid://bk5c5w8vcrnt2" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_ambientocclusion.png" id="3_ue5gl"]
+[ext_resource type="Texture2D" uid="uid://bqkfwki2gt6cv" path="res://ModelAssets/props/Textures/BannerTests/Substance_graph_basecolor.png" id="4_an4ww"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_0jm8k")
+shader_parameter/Main_tex = ExtResource("2_74jpr")
+shader_parameter/Roughness_tex = ExtResource("4_an4ww")
+shader_parameter/Overlay_tex = ExtResource("3_ue5gl")
+shader_parameter/colorOffset = Color(1, 1, 1, 1)
+shader_parameter/colorOffsetAmount = 1.76
+shader_parameter/drawn_scale = Vector3(0.325, 0.265, 1)
+shader_parameter/overlayAmount = 1.0
+shader_parameter/overlayOffset = -0.20000000298023

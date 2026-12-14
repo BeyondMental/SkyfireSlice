@@ -1,0 +1,34 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3 uid="uid://bvjceajgppe4l"]
+
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="1_37bap"]
+[ext_resource type="Texture2D" uid="uid://dfyueyje06igs" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_basecolor_Fix.png" id="2_xhfd5"]
+[ext_resource type="Texture2D" uid="uid://cwdc6kg0i37x4" path="res://ModelAssets/ShaderTests/CelShaderTests/BrickWallGradient.tres" id="3_hnfdt"]
+[ext_resource type="Texture2D" uid="uid://cepjlqr3walpk" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_normal.png" id="4_u7epu"]
+
+[sub_resource type="Gradient" id="Gradient_2ej6w"]
+offsets = PackedFloat32Array(0.03943662, 0.112676054, 0.29014084, 0.54366195)
+colors = PackedColorArray(0.16206548, 0.16206563, 0.16206557, 1, 1, 1, 1, 1, 0.47007585, 0.47007585, 0.47007585, 1, 0.89059, 0.89059, 0.8905901, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_umwaj"]
+gradient = SubResource("Gradient_2ej6w")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_37bap")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/base_texture = ExtResource("2_xhfd5")
+shader_parameter/base_texture2 = ExtResource("3_hnfdt")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = SubResource("GradientTexture1D_umwaj")
+shader_parameter/normal_texture = ExtResource("4_u7epu")
+shader_parameter/normal_scale = 3.0
+shader_parameter/specular = Color(0.07683582, 0.07683582, 0.0768358, 0.5019608)
+shader_parameter/specular_smoothness = 1.0
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.7708395, 0.77083945, 0.77083945, 0.3019608)
+shader_parameter/fresnel_smoothness = 1.0
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

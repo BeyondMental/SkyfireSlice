@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://qe5orxfruj18"]
+
+[ext_resource type="ArrayMesh" uid="uid://drmjrtophwxfu" path="res://ModelAssets/LightningCastles/CastleCore/Models/Outerwallss/OuterWallV4.tres" id="1_x6gho"]
+
+[node name="OuterWallV4" type="Node3D"]
+
+[node name="Plane_074" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, -7.54979e-08, 0, 7.54979e-08, 0.9999999, 0, 0, 2)
+mesh = ExtResource("1_x6gho")
+skeleton = NodePath("")

@@ -1,0 +1,30 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3 uid="uid://b5oq24ox622rw"]
+
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="1_dw10q"]
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="2_10jck"]
+[ext_resource type="Texture2D" uid="uid://dy8qm4fu3xsmm" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_Albedo.png" id="3_6chyf"]
+[ext_resource type="Texture2D" uid="uid://c0paldsial1da" path="res://ModelAssets/ShaderTests/CelShaderTests/CubicGradient.tres" id="4_o8gvy"]
+[ext_resource type="Texture2D" uid="uid://cwne8qvr7w1pv" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_Normal.png" id="5_afbph"]
+[ext_resource type="Texture2D" uid="uid://h6mpp8yaejif" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_AO.png" id="6_tmvj7"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_dw10q")
+shader = ExtResource("2_10jck")
+shader_parameter/color = Color(0.89058965, 0.89059013, 0.8905901, 1)
+shader_parameter/base_texture = ExtResource("3_6chyf")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = ExtResource("4_o8gvy")
+shader_parameter/normal_texture = ExtResource("5_afbph")
+shader_parameter/normal_scale = 0.47300016496749997
+shader_parameter/specular = Color(0.11858138, 0.11858139, 0.11858133, 0.5019608)
+shader_parameter/specular_texture = ExtResource("6_tmvj7")
+shader_parameter/specular_smoothness = 0.30000001425
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.1111969, 0.11119682, 0.11119684, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.0
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

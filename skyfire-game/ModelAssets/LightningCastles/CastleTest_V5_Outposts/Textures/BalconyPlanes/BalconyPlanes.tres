@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" load_steps=7 format=3 uid="uid://d5hgvf3v2f1b"]
+
+[ext_resource type="Texture2D" uid="uid://bu5t8qcjm64ex" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_basecolor.png" id="1_51vc3"]
+[ext_resource type="Texture2D" uid="uid://dcn1s1b5be068" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_ambientocclusion.png" id="2_06v51"]
+[ext_resource type="Texture2D" uid="uid://cte1o6fm4s06j" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_Opacity.png" id="3_li426"]
+[ext_resource type="Texture2D" uid="uid://1rsrpo3j0sh7" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_metallic.png" id="4_r3cgs"]
+[ext_resource type="Texture2D" uid="uid://cepjlqr3walpk" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_normal.png" id="5_7j4sf"]
+[ext_resource type="Texture2D" uid="uid://bmyp7gayve8df" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/BalconyPlanes/Balcony_roughness.png" id="6_jucpc"]
+
+[resource]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(1.4687854, 1.4687854, 1.4687854, 1)
+albedo_texture = ExtResource("1_51vc3")
+metallic = 1.0
+metallic_texture = ExtResource("4_r3cgs")
+roughness_texture = ExtResource("6_jucpc")
+normal_enabled = true
+normal_scale = -2.52
+normal_texture = ExtResource("5_7j4sf")
+ao_enabled = true
+ao_texture = ExtResource("2_06v51")
+detail_mask = ExtResource("3_li426")
+detail_blend_mode = 3
+uv1_scale = Vector3(1.085, 1, 1)
+uv1_offset = Vector3(0, -0.005, 0)

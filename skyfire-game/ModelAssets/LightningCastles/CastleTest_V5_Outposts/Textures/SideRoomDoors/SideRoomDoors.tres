@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://fmusoloiwg3b"]
+
+[ext_resource type="Texture2D" uid="uid://3xs0hr1ttalt" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_Albedo.png" id="1_6rldb"]
+[ext_resource type="Texture2D" uid="uid://cs184gdt3w3uj" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_AO.png" id="2_jytvl"]
+[ext_resource type="Texture2D" uid="uid://qqrgye4uly4x" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_Metal.png" id="3_4ubu4"]
+[ext_resource type="Texture2D" uid="uid://d2fd4ogp8sjih" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_Normal.png" id="4_bl23s"]
+[ext_resource type="Texture2D" uid="uid://d1nl02bvfm2ed" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Textures/SideRoomDoors/SideDoors_Rough.png" id="5_tvstn"]
+
+[resource]
+albedo_texture = ExtResource("1_6rldb")
+metallic = 1.0
+metallic_texture = ExtResource("3_4ubu4")
+roughness_texture = ExtResource("5_tvstn")
+normal_enabled = true
+normal_scale = 0.2
+normal_texture = ExtResource("4_bl23s")
+ao_enabled = true
+ao_texture = ExtResource("2_jytvl")

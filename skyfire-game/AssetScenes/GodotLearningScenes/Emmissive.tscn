@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3 uid="uid://caavspotd0r1k"]
+
+[ext_resource type="Material" uid="uid://gjqtpsqqb3dm" path="res://ModelAssets/Emmissive/EmissiveMat.tres" id="1_ve111"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w2j4r"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_kwcpb"]
+sky_material = SubResource("ProceduralSkyMaterial_w2j4r")
+
+[sub_resource type="Environment" id="Environment_q7qao"]
+background_mode = 1
+sky = SubResource("Sky_kwcpb")
+tonemap_mode = 2
+glow_enabled = true
+glow_levels/2 = 1.0
+glow_levels/4 = 0.5
+glow_levels/5 = 0.2
+glow_intensity = 0.68
+glow_strength = 0.58
+glow_blend_mode = 1
+glow_hdr_threshold = 0.85
+glow_hdr_scale = 1.7
+
+[sub_resource type="BoxMesh" id="BoxMesh_mlesn"]
+
+[node name="Emmissive" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_q7qao")
+
+[node name="Box" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1468928, 2.7584443, -3.625132)
+material_override = ExtResource("1_ve111")
+mesh = SubResource("BoxMesh_mlesn")
+
+[node name="Box2" type="MeshInstance3D" parent="."]
+transform = Transform3D(21.642548, 0, 0, 0, 0.08468616, 0, 0, 0, 21.642548, 1.1468928, 2.206975, -3.625132)
+mesh = SubResource("BoxMesh_mlesn")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27393436, 5.084022, -1.7043657)
+light_energy = 4.794
+light_size = 0.485
+shadow_enabled = true
+omni_range = 6.466
+omni_attenuation = 2.0

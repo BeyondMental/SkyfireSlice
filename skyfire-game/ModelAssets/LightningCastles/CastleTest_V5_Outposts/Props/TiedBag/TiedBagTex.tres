@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://dkyp3lr11ye6f"]
+
+[ext_resource type="Texture2D" uid="uid://drcqclkims1a6" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/TiedBag/TiedBAg_Albedo.png" id="1_vl5a3"]
+[ext_resource type="Texture2D" uid="uid://3u1ufm1gyxwu" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/TiedBag/TiedBAg_AO.png" id="2_p130c"]
+[ext_resource type="Texture2D" path="res://Assets/CastleTest_V5_Outposts/CommunityBuildings/textures/PropTextures/TiedBag/TiedBAg_Normal.png" id="3_grm52"]
+[ext_resource type="Texture2D" uid="uid://bbeuvurbuhcx5" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/TiedBag/TiedBAg_Rough.png" id="4_f4xmd"]
+
+[resource]
+cull_mode = 2
+albedo_texture = ExtResource("1_vl5a3")
+roughness_texture = ExtResource("4_f4xmd")
+normal_enabled = true
+normal_scale = 0.4
+normal_texture = ExtResource("3_grm52")
+ao_enabled = true
+ao_texture = ExtResource("2_p130c")

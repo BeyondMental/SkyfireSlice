@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://7kr06j6f4w3c"]
+
+[ext_resource type="Texture2D" uid="uid://gt7bulnmrhs6" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/FoldedCloth/Cloth_Albedo.png" id="1_pjr2s"]
+[ext_resource type="Texture2D" uid="uid://beppmibqcbqrl" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/FoldedCloth/Cloth_AO.png" id="2_u3vq4"]
+[ext_resource type="Texture2D" uid="uid://bxl1rdw3s2o0t" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/FoldedCloth/Cloth_Normal.png" id="3_47d4k"]
+[ext_resource type="Texture2D" uid="uid://bh4v3t3y1ra8i" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/FoldedCloth/Cloth_Rough.png" id="4_45aav"]
+
+[resource]
+albedo_texture = ExtResource("1_pjr2s")
+roughness_texture = ExtResource("4_45aav")
+normal_enabled = true
+normal_texture = ExtResource("3_47d4k")
+ao_enabled = true
+ao_texture = ExtResource("2_u3vq4")

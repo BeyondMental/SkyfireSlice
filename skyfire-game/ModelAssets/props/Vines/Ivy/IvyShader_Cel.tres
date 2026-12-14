@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://d12t4643ljudh"]
+
+[ext_resource type="Material" uid="uid://dmglghvbu7wiv" path="res://ModelAssets/props/Vines/Ivy/IvyShaderShadow.tres" id="1_8503k"]
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="2_rsa12"]
+[ext_resource type="Texture2D" uid="uid://cchhkni5gyhii" path="res://ModelAssets/props/Vines/VineTest3D/Ver1/VineTest_Albedo.png" id="3_0ao7x"]
+
+[sub_resource type="Gradient" id="Gradient_xvc46"]
+offsets = PackedFloat32Array(0.22596154, 0.40865386)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2msc5"]
+gradient = SubResource("Gradient_xvc46")
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_8503k")
+shader = ExtResource("2_rsa12")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/base_texture = ExtResource("3_0ao7x")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = SubResource("GradientTexture1D_2msc5")
+shader_parameter/normal_scale = 0.1090001476775
+shader_parameter/specular = Color(0.3, 0.3, 0.3, 0.5)
+shader_parameter/specular_smoothness = 0.01
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.05142571, 0.47917348, 0, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.3850000182875
+shader_parameter/anisotropy_ratio = 0.00800000038
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.630000029925

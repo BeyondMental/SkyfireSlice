@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://bmlc7g1j6bbmt"]
+
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="1_oy0yk"]
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="1_pd2p1"]
+[ext_resource type="Texture2D" uid="uid://djng2v02fr0sr" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_basecolor.png" id="2_pd2p1"]
+[ext_resource type="Texture2D" uid="uid://cwdc6kg0i37x4" path="res://ModelAssets/ShaderTests/CelShaderTests/BrickWallGradient.tres" id="3_5edy1"]
+[ext_resource type="Texture2D" uid="uid://c22q5v2cygx81" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_normal.png" id="4_4f3tn"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_pd2p1")
+shader = ExtResource("1_oy0yk")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/base_texture = ExtResource("2_pd2p1")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale = 2.425
+shader_parameter/diffuse_curve = ExtResource("3_5edy1")
+shader_parameter/normal_texture = ExtResource("4_4f3tn")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0.2676482, 0.11812515, 0.03193811, 0.5019608)
+shader_parameter/specular_smoothness = 0.054000002564999997
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.2845396, 0.1364603, 0.08967478, 0.3019608)
+shader_parameter/fresnel_smoothness = 0.400000019
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

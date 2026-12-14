@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://cot7yljxbkh0g"]
+
+[ext_resource type="Texture2D" uid="uid://6im0a5gl250g" path="res://ModelAssets/props/Vendor1Tex/Vendor_1_V1_DefaultMaterial_Albedo.png" id="1_hmhv2"]
+[ext_resource type="Texture2D" uid="uid://bkadbwawdoh6s" path="res://ModelAssets/props/Vendor1Tex/Vendor_1_V1_DefaultMaterial_AO.png" id="2_pydk7"]
+[ext_resource type="Texture2D" uid="uid://bbexpxpnbn8w4" path="res://ModelAssets/props/Vendor1Tex/Vendor_1_V1_DefaultMaterial_Metal.png" id="3_gg1rt"]
+[ext_resource type="Texture2D" uid="uid://b28htuf2alo5x" path="res://ModelAssets/props/Vendor1Tex/Vendor_1_V1_DefaultMaterial_Normal.png" id="4_0374h"]
+[ext_resource type="Texture2D" uid="uid://breobfjmt02r6" path="res://ModelAssets/props/Vendor1Tex/Vendor_1_V1_DefaultMaterial_Rough.png" id="5_e563q"]
+
+[resource]
+cull_mode = 2
+albedo_texture = ExtResource("1_hmhv2")
+metallic = 1.0
+metallic_texture = ExtResource("3_gg1rt")
+roughness_texture = ExtResource("5_e563q")
+normal_enabled = true
+normal_texture = ExtResource("4_0374h")
+ao_enabled = true
+ao_texture = ExtResource("2_pydk7")

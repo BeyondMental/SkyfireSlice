@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://d34yml18sx7k2"]
+
+[ext_resource type="Texture2D" uid="uid://cagwa2jkg3n76" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_basecolor.png" id="1_1kax6"]
+[ext_resource type="Texture2D" uid="uid://bk5c5w8vcrnt2" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_ambientocclusion.png" id="2_c4tem"]
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="3_no05h"]
+[ext_resource type="Texture2D" uid="uid://cpycetl0foil7" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_normal.png" id="4_jc1g5"]
+[ext_resource type="Texture2D" uid="uid://dvamxtlrpld60" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_roughness.png" id="5_j8h1y"]
+
+[resource]
+next_pass = ExtResource("3_no05h")
+albedo_color = Color(1.4160296, 1.1566821, 0.98378396, 1)
+albedo_texture = ExtResource("1_1kax6")
+roughness_texture = ExtResource("5_j8h1y")
+normal_enabled = true
+normal_texture = ExtResource("4_jc1g5")
+ao_enabled = true
+ao_texture = ExtResource("2_c4tem")
+uv1_scale = Vector3(2.1, 2.1, 2.1)

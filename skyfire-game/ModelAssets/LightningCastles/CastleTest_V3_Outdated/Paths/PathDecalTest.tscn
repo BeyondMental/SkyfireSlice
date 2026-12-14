@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://vdrp75imvew0"]
+
+[ext_resource type="Texture2D" uid="uid://dw0t7ood4gsvi" path="res://ModelAssets/props/Textures/Floor Tests/Stone_basecolor.png" id="1_66wsd"]
+[ext_resource type="Texture2D" uid="uid://c82025mw2recn" path="res://ModelAssets/props/Textures/Floor Tests/Stone_normal.png" id="2_frfg7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_66wsd"]
+
+[node name="PathDecalTest" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(2.0236664, 0, 0, 0, 1, 0, 0, 0, 2.0236664, 0, -0.98153603, 0)
+mesh = SubResource("BoxMesh_66wsd")
+
+[node name="Decal" type="Decal" parent="."]
+texture_albedo = ExtResource("1_66wsd")
+texture_normal = ExtResource("2_frfg7")

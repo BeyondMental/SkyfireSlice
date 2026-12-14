@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://dkj576h5daypk"]
+
+[ext_resource type="Shader" uid="uid://cd08jf3ojx1ic" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/Shaders/angleTest.gdshader" id="1_nydro"]
+
+[sub_resource type="Gradient" id="Gradient_nydro"]
+offsets = PackedFloat32Array(0.5489362, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_cq4hy"]
+gradient = SubResource("Gradient_nydro")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_nydro")
+shader_parameter/colorGrad = SubResource("GradientTexture1D_cq4hy")

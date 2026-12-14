@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://bif6ju7fmwwex"]
+
+[ext_resource type="PackedScene" uid="uid://g4cr3aohmikp" path="res://ModelAssets/RandomEarlyTests/Medieval/modular_lowpoly_medieval_environment.glb" id="1_tpj66"]
+
+[node name="Sketchfab_Scene" instance=ExtResource("1_tpj66")]

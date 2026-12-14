@@ -1,0 +1,42 @@
+[gd_resource type="ShaderMaterial" load_steps=9 format=3 uid="uid://dhildd86ga6oc"]
+
+[ext_resource type="Shader" uid="uid://bwp11w2117t16" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/shaderTest.gdshader" id="1_mudv6"]
+[ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="2_d6c4y"]
+[ext_resource type="Texture2D" uid="uid://cf0we2dsrovs7" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/BigBolt/BiggerBolt_Albedo.png" id="3_1xyuw"]
+[ext_resource type="Texture2D" uid="uid://drmimlpxtg17r" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/BigBolt/TiedBAg_CoreColor.png" id="4_fygjc"]
+[ext_resource type="Texture2D" uid="uid://c0paldsial1da" path="res://ModelAssets/ShaderTests/CelShaderTests/CubicGradient.tres" id="5_52avo"]
+[ext_resource type="Texture2D" uid="uid://dw1aj0pxcbxs7" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/BigBolt/BiggerBolt_AO.png" id="6_rodqk"]
+[ext_resource type="Texture2D" uid="uid://celm006lylrg5" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/BigBolt/BiggerBolt_Normal.png" id="7_qtv0s"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wnr8e"]
+render_priority = 0
+shader = ExtResource("1_mudv6")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 0.55
+shader_parameter/min_dist = 3.945
+shader_parameter/max_dist = 51.62
+shader_parameter/noise_scale = 12.125
+shader_parameter/noise_strength = 0.2
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_wnr8e")
+shader = ExtResource("2_d6c4y")
+shader_parameter/color = Color(1, 1, 0.94509804, 1)
+shader_parameter/base_texture = ExtResource("3_1xyuw")
+shader_parameter/base_texture2 = ExtResource("4_fygjc")
+shader_parameter/base_texture_blend = 0.45600002166
+shader_parameter/texture_scale = 1.0
+shader_parameter/diffuse_curve = ExtResource("5_52avo")
+shader_parameter/normal_texture = ExtResource("7_qtv0s")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0.14406255, 0.14406255, 0.14406249, 0.5019608)
+shader_parameter/specular_smoothness = 1.0
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 2.36
+shader_parameter/fresnel = Color(0.08078333, 0.08078336, 0.08078327, 0.3019608)
+shader_parameter/fresnel_texture = ExtResource("6_rodqk")
+shader_parameter/fresnel_smoothness = 0.0850000040375
+shader_parameter/anisotropy_ratio = 0.650000030875
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

@@ -1,0 +1,55 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3 uid="uid://coi3wwym5ue7n"]
+
+[ext_resource type="Shader" uid="uid://3y1vdmqh8smj" path="res://ModelAssets/ShaderTests/Water/Shaders/FoamEdge.gdshader" id="1_u2pyi"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_u2pyi"]
+noise_type = 3
+fractal_type = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_4ctel"]
+noise = SubResource("FastNoiseLite_u2pyi")
+seamless = true
+as_normal_map = true
+bump_strength = 8.3
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_4ctel"]
+noise_type = 3
+seed = 10
+fractal_type = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uckjh"]
+noise = SubResource("FastNoiseLite_4ctel")
+seamless = true
+as_normal_map = true
+bump_strength = 16.5
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_uckjh"]
+noise_type = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_sonqs"]
+noise = SubResource("FastNoiseLite_uckjh")
+seamless = true
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_u2pyi")
+shader_parameter/albedo = Color(0, 0.31764707, 0.43529412, 1)
+shader_parameter/albedo2 = Color(0.35573998, 0.730284, 0.82793283, 1)
+shader_parameter/metallic = 0.0
+shader_parameter/roughness = 0.02
+shader_parameter/wave = SubResource("NoiseTexture2D_sonqs")
+shader_parameter/noise_scale = 10.0
+shader_parameter/height_scale = 0.15
+shader_parameter/texture_normal = SubResource("NoiseTexture2D_4ctel")
+shader_parameter/texture_normal2 = SubResource("NoiseTexture2D_uckjh")
+shader_parameter/wave_direction = Vector2(2, 0)
+shader_parameter/wave_direction2 = Vector2(2, 0)
+shader_parameter/time_scale = 0.025
+shader_parameter/color_deep = Color(0.0022110424, 0.10510797, 0.28397477, 1)
+shader_parameter/color_shallow = Color(0.46618086, 0.4661808, 0.4661808, 1)
+shader_parameter/beers_law = 2.0
+shader_parameter/depth_offset = -0.75
+shader_parameter/edge_scale = 0.1
+shader_parameter/near = 1.0
+shader_parameter/far = 100.0
+shader_parameter/edge_color = Color(1, 1, 1, 1)

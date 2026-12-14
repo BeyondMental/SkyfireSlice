@@ -1,0 +1,157 @@
+[gd_scene load_steps=18 format=3 uid="uid://4vvn7wt0l71l"]
+
+[ext_resource type="PackedScene" uid="uid://bg8b74u252inj" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/Bridge_V1.glb" id="1_k6rng"]
+[ext_resource type="PackedScene" uid="uid://ilt1klfeulpc" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/GlassWindowLarge_V1.glb" id="2_0sg0m"]
+[ext_resource type="PackedScene" uid="uid://w2n0kic2f81d" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/GlassWindowShort_V1.glb" id="3_gdwnb"]
+[ext_resource type="PackedScene" uid="uid://dtei2737tljr4" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/MainTowerBase.glb" id="4_07vqi"]
+[ext_resource type="PackedScene" uid="uid://td0ycqtp4y73" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/MainTowerMidSection_V1.glb" id="5_orb37"]
+[ext_resource type="PackedScene" uid="uid://bbfxs1x1mug2" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/MainTowerTop_V1.glb" id="6_igjcu"]
+[ext_resource type="PackedScene" uid="uid://cggl05l3u2kd4" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/SecondTowerBottom_V1.glb" id="7_yhdpy"]
+[ext_resource type="PackedScene" uid="uid://dv6kn14ufg1vk" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/SecondTowerMid_V1.glb" id="8_aapt3"]
+[ext_resource type="PackedScene" uid="uid://c46e5pltiurdu" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/SecondTowerSpire_V1.glb" id="9_cw08j"]
+[ext_resource type="PackedScene" uid="uid://s6t6f5n1j40f" path="res://ModelAssets/LightningCastles/CastleTest_V1_Outdated/Hut_V1.glb" id="10_5umxq"]
+[ext_resource type="ArrayMesh" uid="uid://5kyxgqv35ys2" path="res://AssetScenes/Tools/TestModels/WallTest_V1.tres" id="11_gdwnb"]
+[ext_resource type="PackedScene" uid="uid://4x0bhn07tmqg" path="res://AssetScenes/Tools/TestModels/Wall_Vert1.glb" id="12_07vqi"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bju5w"]
+
+[sub_resource type="Sky" id="Sky_iypxh"]
+sky_material = SubResource("PanoramaSkyMaterial_bju5w")
+
+[sub_resource type="Environment" id="Environment_m377m"]
+background_mode = 2
+sky = SubResource("Sky_iypxh")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_k6rng"]
+
+[sub_resource type="Curve3D" id="Curve3D_orb37"]
+closed = true
+_data = {
+"points": PackedVector3Array(-7.343807, 0.20923233, -3.9128323, 7.343807, -0.20923233, 3.9128323, 24.105513, 0, -16.535738, -1.7034073, 0.47719574, -7.4778643, 1.7034073, -0.47719574, 7.4778643, 33.96074, 0, -3.3558514, 1.7829132, 0.4427452, -6.6143055, -1.7829132, -0.4427452, 6.6143055, 35.148125, 0, 15.998391, 3.7134762, 0.3475876, -4.9701366, -3.7134762, -0.3475876, 4.9701366, 29.094147, -0.12966156, 31.965458, 7.6872215, 0.09017944, -0.64188766, -7.6872215, -0.09017944, 0.64188766, 13.537863, 0, 38.67729, 5.712107, -0.15302277, 2.8957825, -5.712107, 0.15302277, -2.8957825, -4.747743, 0, 35.708847, 3.527421, -0.27531433, 4.55937, -3.527421, 0.27531433, -4.55937, -19.115004, 0, 25.497408, -0.07050705, -0.43473816, 6.6556616, 0.07050705, 0.43473816, -6.6556616, -23.249763, -0.045619965, 4.692373, -6.1055994, -0.37540436, 5.1662416, 6.1055994, 0.37540436, -5.1662416, -14.3654995, 0, -13.2110815, -8.878769, -0.079898834, 0.36875916, 8.878769, 0.079898834, -0.36875916, 5.7011704, 0, -20.335342),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[node name="CastleTestV1" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_m377m")
+
+[node name="Bridge_V1" parent="." instance=ExtResource("1_k6rng")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 7.3757553)
+
+[node name="Bridge_V3" parent="." instance=ExtResource("1_k6rng")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.809216, -7.974043, 7.3757553)
+
+[node name="Bridge_V2" parent="." instance=ExtResource("1_k6rng")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.226121, 0, 7.312971)
+
+[node name="GlassWindowLarge_V1" parent="." instance=ExtResource("2_0sg0m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 8.180956)
+
+[node name="GlassWindowShort_V1" parent="." instance=ExtResource("3_gdwnb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 8.973)
+
+[node name="GlassWindowShort_V2" parent="." instance=ExtResource("3_gdwnb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 8.973)
+
+[node name="MainTowerBase" parent="." instance=ExtResource("4_07vqi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 7.3757553)
+
+[node name="MainTowerMidSection_V1" parent="." instance=ExtResource("5_orb37")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 7.3757553)
+
+[node name="MainTowerTop_V1" parent="." instance=ExtResource("6_igjcu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 7.3757553)
+
+[node name="SecondTowerBottom_V1" parent="." instance=ExtResource("7_yhdpy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 7.3757553)
+
+[node name="SecondTowerBottom_V2" parent="." instance=ExtResource("7_yhdpy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.226121, 0, 7.3140583)
+
+[node name="SecondTowerMid_V1" parent="." instance=ExtResource("8_aapt3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.226121, 0, 7.3757553)
+
+[node name="SecondTowerSpire_V4" parent="." instance=ExtResource("9_cw08j")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -4.8105273, 19.911905, 7.618412)
+
+[node name="SecondTowerMid_V2" parent="." instance=ExtResource("8_aapt3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.062225, 0, 7.3593655)
+
+[node name="SecondTowerSpire_V8" parent="." instance=ExtResource("9_cw08j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.304883, 20.090433, 21.396015)
+
+[node name="SecondTowerBottom_V3" parent="." instance=ExtResource("7_yhdpy")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.514442, 0, 6.4369316)
+
+[node name="SecondTowerMid_V3" parent="." instance=ExtResource("8_aapt3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.55975, 0, 6.6008263)
+
+[node name="SecondTowerSpire_V12" parent="." instance=ExtResource("9_cw08j")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23.5964, 19.979855, 6.3581676)
+
+[node name="Hut_V1" parent="." instance=ExtResource("10_5umxq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.036362, 4.1766167, 4.5883217)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.9745299, -0.06066688, 0.21589544, 0.082916886, 0.7970151, 0.5982405, -0.20836532, 0.60090464, -0.7716847, 0, 0, 0)
+light_color = Color(0.7919991, 0.79199916, 0.7919991, 1)
+light_volumetric_fog_energy = 1.365
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="."]
+transform = Transform3D(41.9733, 0, 0, 0, 0.62639564, 0, 0, 0, 41.9733, 6.89093, -0.44544458, 8.942003)
+mesh = SubResource("CylinderMesh_k6rng")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="."]
+transform = Transform3D(52.425877, 0, 0, 0, 0.88856715, 0, 0, 0, 52.425877, 6.89093, -1.8401613, 8.942003)
+mesh = SubResource("CylinderMesh_k6rng")
+
+[node name="PathMesh3D" type="PathMesh3D" parent="." node_paths=PackedStringArray("path_3d")]
+path_3d = NodePath("../Path3D")
+mesh_transform = 1
+mesh = ExtResource("11_gdwnb")
+surface_0/tile_rotation = Vector3(4.712389, 4.712389, 0)
+surface_0/tile_rotation_order = 2
+surface_0/distribution = 0
+surface_0/alignment = 0
+surface_0/warp_along_curve = true
+surface_0/mesh_length_offset = 0.0
+surface_0/sample_cubic = false
+surface_0/tilt = true
+surface_0/offset = Vector2(0, 0)
+surface_0/triangle_count = 2248
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6829987, 0, 0)
+
+[node name="PathMesh3D" type="PathMesh3D" parent="PathMesh3D" node_paths=PackedStringArray("path_3d")]
+path_3d = NodePath("../../Path3D/Path3D")
+mesh_transform = 1
+mesh = ExtResource("11_gdwnb")
+surface_0/tile_rotation = Vector3(4.712389, 4.712389, 0)
+surface_0/tile_rotation_order = 2
+surface_0/distribution = 0
+surface_0/alignment = 0
+surface_0/warp_along_curve = true
+surface_0/mesh_length_offset = 0.0
+surface_0/sample_cubic = false
+surface_0/tilt = true
+surface_0/offset = Vector2(0, 0)
+surface_0/triangle_count = 2248
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6829987, 0, 0)
+
+[node name="Path3D" type="Path3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.1109562, 0)
+curve = SubResource("Curve3D_orb37")
+
+[node name="Path3D" type="Path3D" parent="Path3D"]
+transform = Transform3D(1.3215582, 0, 0, 0, 1, 0, 0, 0, 1.3215582, -2.8006554, -3.289874, 0)
+curve = SubResource("Curve3D_orb37")
+
+[node name="Wall_Vert1" parent="." instance=ExtResource("12_07vqi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 93.99556, 1.9073486e-06, 20.050478)
+
+[node name="WallTestV1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.8598, 0, 21.627602)
+mesh = ExtResource("11_gdwnb")

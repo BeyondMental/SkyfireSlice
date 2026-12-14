@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bppo7s3ehucw4"]
+
+[ext_resource type="ArrayMesh" uid="uid://bj2enf2edbqbn" path="res://ModelAssets/IslandGeneration/GrassyIslandTest.tres" id="1_iah5e"]
+
+[node name="Grass" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.9106855e-15, 1, 0, 0, -8.3518724e-23, -1, -1, 1.9106855e-15, 0, 0, 0, 0)
+mesh = ExtResource("1_iah5e")

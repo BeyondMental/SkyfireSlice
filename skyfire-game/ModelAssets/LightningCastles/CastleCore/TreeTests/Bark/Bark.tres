@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://bd01uyndmu83c"]
+
+[ext_resource type="Texture2D" uid="uid://cgjl2hmuh0cjc" path="res://ModelAssets/LightningCastles/CastleCore/TreeTests/Bark/Bark_basecolor.png" id="1_rf77l"]
+[ext_resource type="Texture2D" uid="uid://c1gcxk68tkngl" path="res://ModelAssets/LightningCastles/CastleCore/TreeTests/Bark/Bark_ambientocclusion.png" id="2_mnplc"]
+[ext_resource type="Texture2D" uid="uid://c10y6og75qgm0" path="res://ModelAssets/LightningCastles/CastleCore/TreeTests/Bark/Bark_normal.png" id="3_ikvl0"]
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="3_mnplc"]
+[ext_resource type="Texture2D" uid="uid://cifr4fqf1y41" path="res://ModelAssets/LightningCastles/CastleCore/TreeTests/Bark/Bark_roughness.png" id="4_mwdv8"]
+
+[resource]
+next_pass = ExtResource("3_mnplc")
+albedo_texture = ExtResource("1_rf77l")
+roughness = 0.88
+roughness_texture = ExtResource("4_mwdv8")
+normal_enabled = true
+normal_texture = ExtResource("3_ikvl0")
+ao_enabled = true
+ao_texture = ExtResource("2_mnplc")

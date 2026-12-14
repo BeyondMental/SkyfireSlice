@@ -1,0 +1,32 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://br3wvvier5vw5"]
+
+[ext_resource type="Shader" uid="uid://cdocnayekgu83" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/Shaders/PlasmaBalls.gdshader" id="1_1tqro"]
+[ext_resource type="Shader" uid="uid://bswxk4we4yxk0" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/Shaders/Glass.gdshader" id="1_ng4ok"]
+[ext_resource type="Texture2D" uid="uid://6fg435i2ke5r" path="res://ModelAssets/props/Textures/BannerTests/Substance_graph_normal.png" id="3_h1xip"]
+[ext_resource type="Texture2D" uid="uid://bqkfwki2gt6cv" path="res://ModelAssets/props/Textures/BannerTests/Substance_graph_basecolor.png" id="4_d3754"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ng4ok"]
+render_priority = 0
+shader = ExtResource("1_1tqro")
+shader_parameter/color_background = Color(0, 0, 0, 1)
+shader_parameter/color_tendril = Color(0, 0.33083844, 0.60848737, 1)
+shader_parameter/color_core = Color(0.45036942, 0.6391526, 0.9212905, 1)
+shader_parameter/time_speed = 0.6670000316825
+shader_parameter/tendril_frequency = 18.838000894805
+shader_parameter/tendril_width = 13.4110006370225
+shader_parameter/background_opacity = 0.19200000912
+shader_parameter/core_size = 15.0
+shader_parameter/core_brightness = 1.110000052725
+shader_parameter/rim_power = 4.2150002002125
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_ng4ok")
+shader = ExtResource("1_ng4ok")
+shader_parameter/albedo = Color(1, 1, 1, 0)
+shader_parameter/roughness = 0.7150000339625
+shader_parameter/roughness_texture = ExtResource("4_d3754")
+shader_parameter/normal_strength = 1.4070008268325012
+shader_parameter/normal_map = ExtResource("3_h1xip")
+shader_parameter/edge_color = Color(0.8110006, 0.8699996, 0.9999972, 1)
+shader_parameter/glass_thickness = 0.0370000017575

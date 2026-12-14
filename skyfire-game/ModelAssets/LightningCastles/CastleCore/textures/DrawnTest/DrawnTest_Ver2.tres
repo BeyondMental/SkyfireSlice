@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3 uid="uid://caei2xqflv380"]
+
+[ext_resource type="Material" uid="uid://cds2h73oollxa" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/Shadertest.tres" id="1_p0vpa"]
+[ext_resource type="Shader" uid="uid://b0ww5yjuq5x7u" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/DrawnTest_Ver2.gdshader" id="2_f22mg"]
+[ext_resource type="Texture2D" uid="uid://cagwa2jkg3n76" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_basecolor.png" id="3_f22mg"]
+[ext_resource type="Texture2D" uid="uid://bk5c5w8vcrnt2" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_ambientocclusion.png" id="3_p0vpa"]
+[ext_resource type="Texture2D" uid="uid://dvamxtlrpld60" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_roughness.png" id="5_ofbnb"]
+[ext_resource type="Texture2D" uid="uid://cpycetl0foil7" path="res://ModelAssets/LightningCastles/CastleCore/textures/DrawnTest/WallBricks/WallBricks_normal.png" id="5_p0vpa"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_p0vpa")
+shader = ExtResource("2_f22mg")
+shader_parameter/Main_tex = ExtResource("3_f22mg")
+shader_parameter/Roughness_tex = ExtResource("5_ofbnb")
+shader_parameter/AO_tex = ExtResource("3_p0vpa")
+shader_parameter/colorOffset = Color(0.9459776, 0.7301734, 0.5850639, 1)
+shader_parameter/colorOffsetAmount = 1.0
+shader_parameter/Normal_Tex = ExtResource("5_p0vpa")
+shader_parameter/scale = 1.0
+shader_parameter/drawn_scale = Vector3(0.2, 0.165, 0.2)
+shader_parameter/overlayAmount = 2.055
+shader_parameter/overlayOffset = 0.07200000993976999

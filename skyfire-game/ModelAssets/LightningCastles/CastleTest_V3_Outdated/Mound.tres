@@ -1,0 +1,33 @@
+[gd_resource type="ArrayMesh" load_steps=3 format=4 uid="uid://bfdp4bcxuhb04"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4cxl1"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_q3usb"]
+_surfaces = [{
+"aabb": AABB(-0.42095405, -1.2455508e-05, -0.4209425, 0.84189653, 0.15747073, 0.84189653),
+"format": 34359742465,
+"index_count": 48,
+"index_data": PackedByteArray("AAABAAIAAwABAAAAAQAEAAIABAAFAAIABAAGAAUAAQAHAAQABAAIAAYABAAHAAgACAAJAAYACAAKAAkACwABAAMACwAHAAEACAAHAAsACAALAAoADAALAAMADAAKAAsA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 13,
+"vertex_data": PackedByteArray("SofXvgD4ULfGhde+XZ9Ivgh7Az5dn0i+O4HXvgC6HDgAAMI2AADCtgD4ULfGhde+XZ9Ivgh7Az5dn0g+SofXvgD4ULdKh9c+AADCtgC6HDg7gdc+AAAAAL48IT4AAAAAXZ9IPgh7Az5dn0g+xoXXPgD4ULdKh9c+xoXXPgD4ULcAAMI2XZ9IPgh7Az5dn0i+xoXXPgD4ULfGhde+")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Plane_014"
+_surfaces = [{
+"aabb": AABB(-0.42095405, -1.2455508e-05, -0.4209425, 0.84189653, 0.15747073, 0.84189653),
+"attribute_data": PackedByteArray("AAAAAAAAAABqmIQ+bJiEPmM2ZjgAAAA/AAAAPwAAAADKsz0/bJiEPgAAgD8AAAAAAACAPwAAAD8AAAA/AAAAP2uYhD7Ksz0/AEBmOAAAAD/Ksz0/y7M9P2f8fz8AAAA/AACAPwAAgD8AAAA/AACAPwAAAD9n/H8/AAAAAAAAgD8AAAAAAAAAPw=="),
+"format": 34359742487,
+"index_count": 48,
+"index_data": PackedByteArray("AAABAAIAAwABAAAABAABAAMABQAEAAMABQAGAAQABAAHAAEAAQAHAAgAAQAIAAkACgAHAAQACAAHAAoACgAEAAsACgALAAwACgAMAA0ACAAKAA4ACAAOAA8ACAAPABAA"),
+"material": SubResource("StandardMaterial3D_4cxl1"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 17,
+"vertex_data": PackedByteArray("SofXvgD4ULfGhde+XZ9Ivgh7Az5dn0i+O4HXvgC6HDgAAMI2AADCtgD4ULfGhde+XZ9IPgh7Az5dn0i+xoXXPgD4ULfGhde+xoXXPgD4ULcAAMI2AAAAAL48IT4AAAAAXZ9Ivgh7Az5dn0g+O4HXvgC6HDgAAMI2XZ9IPgh7Az5dn0g+xoXXPgD4ULcAAMI2xoXXPgD4ULdKh9c+AADCtgC6HDg7gdc+AADCtgC6HDg7gdc+SofXvgD4ULdKh9c+O4HXvgC6HDgAAMI2flG/6MniM84yWBnsA+jHy39Rf9Hqz8vWgK7//////7/MpxjsbugBtICuvuiU42SxgK590WTS9Kf/f///////vxlsMthu6P3Lf1F/0X/RP9fmkzLYAeg2tICufdHS0O+oQZd90cXiybH/f3/R+P/+v/9/f9H+//+/v2h+0ZXjms5/UX/RZtIJ2A==")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_q3usb")

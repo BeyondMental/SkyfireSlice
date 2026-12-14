@@ -1,0 +1,39 @@
+[gd_resource type="ArrayMesh" load_steps=4 format=4 uid="uid://c146gi52ay583"]
+
+[ext_resource type="Texture2D" uid="uid://clhfl43nlxoi0" path="res://ModelAssets/ShaderTests/GrassTests/GrassSprite1.png" id="1_hoh8h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hoh8h"]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.97, 0.97, 0.97, 1)
+albedo_texture = ExtResource("1_hoh8h")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2xc5i"]
+_surfaces = [{
+"aabb": AABB(-1, -1.0000002, -1.0000002, 2, 2.0000005, 2.0000005),
+"format": 34359742465,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AACAP///fz+1EJE0AACAv///fz+0ENE0AACAv///f7+1EJG0AACAP///f7+0ENG0Su8utPf/fz8CAIA/sRBRNAIAgL/3/38/Su8uNPf/f78CAIC/sRBRtAIAgD/3/3+/")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Plane_110"
+_surfaces = [{
+"aabb": AABB(-1, -1.0000002, -1.0000002, 2, 2.0000005, 2.0000005),
+"attribute_data": PackedByteArray("AAAAAAAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAAAAAAAAAA=="),
+"format": 34359742487,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"material": SubResource("StandardMaterial3D_hoh8h"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AACAP///fz+1EJE0AACAv///fz+0ENE0AACAv///f7+1EJG0AACAP///f7+0ENG0Su8utPf/fz8CAIA/sRBRNAIAgL/3/38/Su8uNPf/f78CAIC/sRBRtAIAgD/3/3+/AAD//wAA/78AAP//AAD/vwAA//8AAP+/AAD//wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vw==")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_2xc5i")

@@ -1,0 +1,81 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://cxsjnfrnugsa2"]
+
+[ext_resource type="Shader" uid="uid://bwp11w2117t16" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/shaderTest.gdshader" id="1_23exr"]
+[ext_resource type="Texture2D" uid="uid://cqkgkk6fya6mn" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/TestUV_Base_color.png" id="2_t4cfk"]
+[ext_resource type="Texture2D" uid="uid://bei3jwri3i6eq" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/TriPlanar/Textures/BluePrinceOverlays_basecolor.png" id="3_t1hxm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u7f6f"]
+render_priority = 0
+shader = ExtResource("1_23exr")
+shader_parameter/outline_color = Color(0.0023966106, 4.2114408e-08, 0.16866902, 1)
+shader_parameter/base_outline_width = 1.33
+shader_parameter/min_dist = 5.0
+shader_parameter/max_dist = 29.225
+shader_parameter/noise_scale = 1.43
+shader_parameter/noise_strength = 0.255
+
+[sub_resource type="Shader" id="Shader_3x6sn"]
+code = "shader_type spatial;
+
+uniform sampler2D Main_tex: source_color, repeat_enable;
+uniform sampler2D Overlay_tex: source_color, repeat_enable;
+
+uniform vec4 colorOffset : source_color;
+uniform float colorOffsetAmount = 1.0;
+
+uniform sampler2D texture_x: source_color, repeat_enable;
+uniform sampler2D texture_y: source_color, repeat_enable;
+uniform sampler2D texture_z: source_color, repeat_enable;
+uniform float overlayAmount = 1.0;
+uniform float scale = 1.0;
+uniform float roughOffset= .1;
+
+void fragment() {
+	vec4 vertex = INV_VIEW_MATRIX * vec4(VERTEX, 1.0);
+	vec3 normal = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
+	vec3 adjusted_normal = pow(abs(normal), vec3(1.0));//decreases the blur
+	vec3 weights = adjusted_normal / (adjusted_normal.x + adjusted_normal.y + adjusted_normal.z) * 3.0;
+
+	vec2 uv_x = vertex.zy * scale;
+	vec2 uv_y = vertex.xz * scale;
+	vec2 uv_z = vertex.xy * scale;
+
+	vec3 rough_x = texture(texture_x, uv_x).rgb * weights.x;
+	vec3 rough_y = texture(texture_y, uv_y).rgb * weights.y;
+	vec3 rough_z = texture(texture_z, uv_z).rgb * weights.z;
+
+	vec3 overlay_x = texture(Overlay_tex, uv_x).rgb;
+	vec3 overlay_y = texture(Overlay_tex, uv_y).rgb;
+	vec3 overlay_z = texture(Overlay_tex, uv_z).rgb;
+
+	vec3 rough = (rough_x + rough_y + rough_z)/3.0;
+	//vec3 overlay_tex = (overlay_x + overlay_y + overlay_z)/3.0;
+	vec3 overlay_tex = texture(Overlay_tex, UV).rgb;
+
+	vec3 main_tex = texture(Main_tex, UV).rgb;
+
+	main_tex = main_tex * (colorOffset.rgb * colorOffsetAmount);
+	//vec3 overlay_tex = texture(Overlay_tex, UV).rgb * 1.1;
+
+	ALBEDO = main_tex * clamp((rough + .5), 0.6, .9) * overlay_tex;
+	//ALBEDO = main_tex * clamp((rough * 7.0 + .9), 0.0, 1.0);
+	//ALBEDO = clamp(main_tex + (rough * .15), 0.0, 1.0);
+	//rough *= (overlayAmount + roughOffset) *.5;
+	//ROUGHNESS = clamp(rough.x, .4, 1.0 );
+	ROUGHNESS = 1.0;
+}
+"
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_u7f6f")
+shader = SubResource("Shader_3x6sn")
+shader_parameter/Main_tex = ExtResource("2_t4cfk")
+shader_parameter/colorOffset = Color(1.2095779, 1.1756294, 1.224127, 1)
+shader_parameter/colorOffsetAmount = 4.655
+shader_parameter/texture_x = ExtResource("3_t1hxm")
+shader_parameter/texture_y = ExtResource("3_t1hxm")
+shader_parameter/texture_z = ExtResource("3_t1hxm")
+shader_parameter/overlayAmount = 2.61
+shader_parameter/scale = -0.085
+shader_parameter/roughOffset = 3.635

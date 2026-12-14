@@ -1,0 +1,155 @@
+[gd_resource type="ShaderMaterial" load_steps=13 format=3 uid="uid://cup2g7txbdchd"]
+
+[ext_resource type="Shader" uid="uid://bwp11w2117t16" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/shaderTest.gdshader" id="1_6xnxu"]
+[ext_resource type="Texture2D" uid="uid://cqkgkk6fya6mn" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/TestUV_Base_color.png" id="2_3xv8h"]
+[ext_resource type="Texture2D" uid="uid://dma5h8c7cxf5k" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/WallTests/Bricked_AO.png" id="2_eukfj"]
+[ext_resource type="Texture2D" uid="uid://bcsult3lafg1v" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/WallTests/Plastered_AO.png" id="3_136xx"]
+[ext_resource type="Texture2D" uid="uid://dyvtuole221nw" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/WallTests/Plastered_normal.png" id="3_eukfj"]
+[ext_resource type="Texture2D" uid="uid://bjr0womlk8dqf" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/WallTests/Bricked_normal.png" id="3_rynxh"]
+[ext_resource type="Texture2D" uid="uid://dqki4t6qu77nj" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/WallTests/Bricked_basecolor.png" id="4_eukfj"]
+[ext_resource type="Texture2D" uid="uid://ck1lnms2fqijj" path="res://ModelAssets/LightningCastles/CastleTest_V3_Outdated/textures/WallTests/Plastered_basecolor.png" id="8_x1i0x"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_s12st"]
+render_priority = 0
+shader = ExtResource("1_6xnxu")
+shader_parameter/outline_color = Color(0, 0, 0, 1)
+shader_parameter/base_outline_width = 1.33
+shader_parameter/min_dist = 5.0
+shader_parameter/max_dist = 29.225
+shader_parameter/noise_scale = 1.43
+shader_parameter/noise_strength = 0.255
+
+[sub_resource type="Shader" id="Shader_bxhcl"]
+code = "shader_type spatial;
+
+uniform sampler2D Main_tex: source_color, repeat_enable;
+uniform sampler2D rough_1: source_color, repeat_enable;
+uniform sampler2D normal_tex_1: source_color, repeat_enable;
+uniform sampler2D AO_tex_1: source_color, repeat_enable;
+uniform sampler2D rough_2: source_color, repeat_enable;
+uniform sampler2D normal_tex_2: source_color, repeat_enable;
+uniform sampler2D AO_tex_2: source_color, repeat_enable;
+
+uniform sampler2D mask: source_color, repeat_enable;
+
+uniform vec4 colorOffset : source_color;
+uniform float colorOffsetAmount = 1.0;
+uniform float colorAddingAmount = 1.0;
+
+uniform float normalAmount = 1.0;
+uniform float scale = 1.0;
+uniform float mask_scale = 1.0;
+uniform float ambientOffset : hint_range(-0.5, 1.0) = 0.0;
+uniform float ambientDarkness : hint_range(0.0, 0.8) = .1;
+uniform float smoothstep1 : hint_range(0.0, 1.0) = .5;
+uniform float smoothstep2 : hint_range(0.0, 1.0) = .5;
+
+void fragment() {
+	vec4 vertex = INV_VIEW_MATRIX * vec4(VERTEX, 1.0);
+	vec3 normal = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
+	vec3 adjusted_normal = pow(abs(normal), vec3(1.0));//decreases the blur
+	vec3 weights = adjusted_normal / (adjusted_normal.x + adjusted_normal.y + adjusted_normal.z) * 3.0;
+
+	vec2 uv_x = vertex.zy * scale;
+	vec2 uv_y = vertex.xz * scale;
+	vec2 uv_z = vertex.xy * scale;
+
+	vec3 rough_x_1 = texture(rough_1, uv_x).rgb * weights.x;
+	vec3 rough_y_1 = texture(rough_1, uv_y).rgb * weights.y;
+	vec3 rough_z_1 = texture(rough_1, uv_z).rgb * weights.z;
+	
+	vec3 rough_x_2 = texture(rough_2, uv_x).rgb * weights.x;
+	vec3 rough_y_2 = texture(rough_2, uv_y).rgb * weights.y;
+	vec3 rough_z_2 = texture(rough_2, uv_z).rgb * weights.z;
+
+	vec3 normal_x_1 = texture(normal_tex_1, uv_x).rgb * weights.x;
+	vec3 normal_y_1 = texture(normal_tex_1, uv_y).rgb * weights.y;
+	vec3 normal_z_1 = texture(normal_tex_1, uv_z).rgb * weights.z;
+	
+	vec3 normal_x_2 = texture(normal_tex_2, uv_x).rgb * weights.x;
+	vec3 normal_y_2 = texture(normal_tex_2, uv_y).rgb * weights.y;
+	vec3 normal_z_2 = texture(normal_tex_2, uv_z).rgb * weights.z;
+	
+	vec3 AO_x_1 = texture(AO_tex_1, uv_x).rgb * weights.x;
+	vec3 AO_y_1 = texture(AO_tex_1, uv_y).rgb * weights.y;
+	vec3 AO_z_1 = texture(AO_tex_1, uv_z).rgb * weights.z;
+	
+	vec3 AO_x_2 = texture(AO_tex_2, uv_x).rgb * weights.x;
+	vec3 AO_y_2 = texture(AO_tex_2, uv_y).rgb * weights.y;
+	vec3 AO_z_2 = texture(AO_tex_2, uv_z).rgb * weights.z;
+	
+	vec3 rough_total_1 = (rough_x_1 + rough_y_1 + rough_z_1)/3.0;
+	vec3 normals_1 = (normal_x_1 + normal_y_1 + normal_z_1) / 3.0;
+	vec3 ambientOcclusion_1 = (AO_x_1 + AO_y_1 + AO_z_1) / 3.0;
+	
+	vec3 rough_total_2 = (rough_x_2 + rough_y_2 + rough_z_2)/3.0;
+	vec3 normals_2 = (normal_x_2 + normal_y_2 + normal_z_2) / 3.0;
+	vec3 ambientOcclusion_2 = (AO_x_2 + AO_y_2 + AO_z_2) / 3.0;
+	
+	ambientOcclusion_1 = clamp(ambientOcclusion_1  + ambientOffset, ambientDarkness , .8);
+	ambientOcclusion_2 = clamp(ambientOcclusion_2  + ambientOffset, ambientDarkness , .8);
+	
+	//vec3 overlay_tex = (overlay_x + overlay_y + overlay_z)/3.0;
+
+	vec3 main_tex = texture(Main_tex, UV).rgb;
+	float maskTexture = texture(mask, UV * mask_scale).r;
+	
+	maskTexture = smoothstep(smoothstep1, smoothstep2, maskTexture);
+
+	//main_tex = main_tex * (colorOffset.rgb * colorOffsetAmount);
+	main_tex = main_tex * (vec3(1.0) * colorOffsetAmount);
+	
+	
+	//ALBEDO = mix(rough_total_1, rough_total_2, maskTexture);
+	//ALBEDO = vec3(maskTexture);
+	
+	
+	//OG
+	//vec3 colorShift =  smoothstep(0.2, .5, rough_total_1) * colorOffset.rgb * colorAddingAmount;
+	
+	vec3 generalColor_1 = main_tex * smoothstep( -.8, .7, rough_total_1) * ambientOcclusion_1;
+	vec3 generalColor_2 = main_tex * smoothstep( -.8, .7, rough_total_2) * ambientOcclusion_2;
+	ALBEDO = mix(generalColor_2, generalColor_1, maskTexture);
+	//ALBEDO = 
+	
+	vec3 normalAdjust = vec3(normalAmount, normalAmount, 1.0);
+	
+	//
+	NORMAL = mix(normals_2 * normalAdjust, normals_1 * normalAdjust, maskTexture);;
+	
+	
+	//ALBEDO = main_tex * clamp((rough * 7.0 + .9), 0.0, 1.0);
+	//ALBEDO = clamp(main_tex + (rough * .15), 0.0, 1.0);
+	//rough *= (overlayAmount + roughOffset) *.5;
+	//ROUGHNESS = clamp(rough.x, .4, 1.0 );
+	ROUGHNESS = 1.0;
+}
+"
+
+[sub_resource type="Gradient" id="Gradient_136xx"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_x1i0x"]
+gradient = SubResource("Gradient_136xx")
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_s12st")
+shader = SubResource("Shader_bxhcl")
+shader_parameter/Main_tex = ExtResource("2_3xv8h")
+shader_parameter/rough_1 = ExtResource("4_eukfj")
+shader_parameter/normal_tex_1 = ExtResource("3_rynxh")
+shader_parameter/AO_tex_1 = ExtResource("2_eukfj")
+shader_parameter/rough_2 = ExtResource("8_x1i0x")
+shader_parameter/normal_tex_2 = ExtResource("3_eukfj")
+shader_parameter/AO_tex_2 = ExtResource("3_136xx")
+shader_parameter/mask = SubResource("GradientTexture2D_x1i0x")
+shader_parameter/colorOffset = Color(0.85, 0, 0, 1)
+shader_parameter/colorOffsetAmount = 6.285
+shader_parameter/colorAddingAmount = 2.76
+shader_parameter/normalAmount = 2.14
+shader_parameter/scale = 0.455
+shader_parameter/mask_scale = 1.0
+shader_parameter/ambientOffset = -0.4799999753000001
+shader_parameter/ambientDarkness = 0.0
+shader_parameter/smoothstep1 = 0.3530000167675
+shader_parameter/smoothstep2 = 0.40400001919

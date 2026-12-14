@@ -1,0 +1,66 @@
+[gd_resource type="ArrayMesh" load_steps=4 format=4 uid="uid://tbjr5rbh8op1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h6w13"]
+resource_name = "Glass"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+emission_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0yp6c"]
+resource_name = "Material"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_j81bd"]
+_surfaces = [{
+"aabb": AABB(6.787337, 0, -7.005579, 0.2182436, 6, 0.21824265),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "Glass",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("3THZQAAAAAC0LeDAty3gQAAAAADcMdnAty3gQAAAwEDcMdnA3THZQAAAwEC0LeDA")
+}, {
+"aabb": AABB(6.0000005, 0, -7.005579, 1.00558, 6, 1.005579),
+"format": 34359742465,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"name": "Material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AQDAQAAAwEC0LeDAAQDAQAAAAAC0LeDA3THZQAAAAAC0LeDA3THZQAAAwEC0LeDAty3gQAAAwEDcMdnAty3gQAAAAADcMdnAti3gQAAAAAAAAMDAti3gQAAAwEAAAMDA")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Cube_545"
+_surfaces = [{
+"aabb": AABB(6.787337, 0, -7.005579, 0.2182436, 6, 0.21824265),
+"attribute_data": PackedByteArray("AAAAAAAAgD8AAAAAAACAPwAAAAAAAIA/AAAAAAAAgD8="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_h6w13"),
+"name": "Glass",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("3THZQAAAAAC0LeDAty3gQAAAAADcMdnAty3gQAAAwEDcMdnA3THZQAAAwEC0LeDA////v////7////+/////v////7////+/////v////78=")
+}, {
+"aabb": AABB(6.0000005, 0, -7.005579, 1.00558, 6, 1.005579),
+"attribute_data": PackedByteArray("AAAAAAAAgD8AAAAAAACAPwAAAAAAAIA/AAAAAAAAgD8AAAAAAACAPwAAAAAAAIA/AAAAAAAAgD8AAAAAAACAPw=="),
+"format": 34359742487,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQA"),
+"material": SubResource("StandardMaterial3D_0yp6c"),
+"name": "Material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AQDAQAAAwEC0LeDAAQDAQAAAAAC0LeDA3THZQAAAAAC0LeDA3THZQAAAwEC0LeDAty3gQAAAwEDcMdnAty3gQAAAAADcMdnAti3gQAAAAAAAAMDAti3gQAAAwEAAAMDA/////////7//////////v/////////+//////////7/+//9/////P/7//3////8//v//f////z/+//9/////Pw==")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_j81bd")

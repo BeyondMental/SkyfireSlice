@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://c3afih2baglm8"]
+
+[ext_resource type="Texture2D" uid="uid://djng2v02fr0sr" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_basecolor.png" id="1_i1cxq"]
+[ext_resource type="Texture2D" uid="uid://boes4lvv04par" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_ambientocclusion.png" id="2_f5ctg"]
+[ext_resource type="Texture2D" uid="uid://b4tjy38b75b38" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_metallic.png" id="3_xmyak"]
+[ext_resource type="Texture2D" uid="uid://c22q5v2cygx81" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_normal.png" id="4_62f13"]
+[ext_resource type="Texture2D" uid="uid://dgrf4im3cgxwm" path="res://ModelAssets/LightningCastles/CastleCore/textures/CopperTile/CopperTile_roughness.png" id="5_r2or0"]
+
+[resource]
+albedo_texture = ExtResource("1_i1cxq")
+metallic = 0.64
+metallic_texture = ExtResource("3_xmyak")
+roughness_texture = ExtResource("5_r2or0")
+normal_enabled = true
+normal_scale = 1.27
+normal_texture = ExtResource("4_62f13")
+ao_enabled = true
+ao_light_affect = 0.39
+ao_texture = ExtResource("2_f5ctg")
+uv1_scale = Vector3(2.86, 4.05, 1)

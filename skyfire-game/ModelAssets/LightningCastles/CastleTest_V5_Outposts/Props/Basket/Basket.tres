@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://ctjeuq15gbcci"]
+
+[ext_resource type="Texture2D" uid="uid://b3rvwste53a03" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Basket/Basket_Albedo.png" id="1_n73ul"]
+[ext_resource type="Texture2D" uid="uid://b67rop4lh5unl" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Basket/Basket_AO.png" id="2_hb2mq"]
+[ext_resource type="Texture2D" uid="uid://wqtbrjso5cfw" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Basket/Basket_Metal.png" id="3_7pdf5"]
+[ext_resource type="Texture2D" uid="uid://wdan6kssafwm" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Basket/Basket_Normal.png" id="4_okptt"]
+[ext_resource type="Texture2D" uid="uid://drul4yuu26sfe" path="res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/Basket/Basket_Rough.png" id="5_lmpg6"]
+
+[resource]
+albedo_texture = ExtResource("1_n73ul")
+metallic = 1.0
+metallic_texture = ExtResource("3_7pdf5")
+roughness_texture = ExtResource("5_lmpg6")
+normal_enabled = true
+normal_scale = 2.01
+normal_texture = ExtResource("4_okptt")
+ao_enabled = true
+ao_light_affect = 0.65
+ao_texture = ExtResource("2_hb2mq")

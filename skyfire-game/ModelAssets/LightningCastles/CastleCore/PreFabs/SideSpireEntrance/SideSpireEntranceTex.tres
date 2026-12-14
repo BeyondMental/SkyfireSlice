@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="uid://sxp52nwfwg0u"]
+
+[ext_resource type="Texture2D" uid="uid://dy8qm4fu3xsmm" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_Albedo.png" id="1_4rcdd"]
+[ext_resource type="Texture2D" uid="uid://h6mpp8yaejif" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_AO.png" id="2_cqqgt"]
+[ext_resource type="Texture2D" uid="uid://b4i46cmomjcpg" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_Metal.png" id="3_lbgsr"]
+[ext_resource type="Texture2D" uid="uid://cwne8qvr7w1pv" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_Normal.png" id="4_556ur"]
+[ext_resource type="Texture2D" uid="uid://df6gyw03nf2hr" path="res://ModelAssets/LightningCastles/CastleCore/PreFabs/SideSpireEntrance/SideSpireFront_Glass_Rough.png" id="5_8ci0x"]
+
+[resource]
+albedo_color = Color(1.0569379, 0.85854363, 0.73041403, 1)
+albedo_texture = ExtResource("1_4rcdd")
+metallic = 1.0
+metallic_texture = ExtResource("3_lbgsr")
+roughness_texture = ExtResource("5_8ci0x")
+normal_texture = ExtResource("4_556ur")
+ao_enabled = true
+ao_texture = ExtResource("2_cqqgt")
