@@ -1,0 +1,46 @@
+[gd_resource type="ShaderMaterial" load_steps=9 format=3 uid="uid://byhb18h7b7n42"]
+
+[ext_resource type="Shader" uid="uid://3l4w3edqdyv8" path="res://ModelAssets/LightningCastles/CastleTest_V2_Outdated/CastleTestUV_2/ShaderTest/OutlineShaderAlpha.gdshader" id="1_oj7y3"]
+[ext_resource type="Shader" uid="uid://baib3rdu7rubm" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Triplanar.gdshader" id="2_4ycbb"]
+[ext_resource type="Texture2D" uid="uid://bdgav00aspku6" path="res://AssetScenes/TorrenfallTests/Model Tests/Props/Ladder/Wood_1_basecolor.png" id="3_oj7y3"]
+[ext_resource type="Texture2D" uid="uid://duxbgdjr57ctg" path="res://ModelAssets/ShaderTests/CelShaderTests/SpireWalls.tres" id="4_3yh4y"]
+[ext_resource type="Texture2D" uid="uid://cwx0y77xhl84q" path="res://AssetScenes/TorrenfallTests/Model Tests/Props/Ladder/Wood_1_normal.png" id="5_4ycbb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2bcgq"]
+render_priority = 0
+shader = ExtResource("1_oj7y3")
+shader_parameter/outline_color = Color(0.10354368, 5.790731e-08, 1.35367735e-08, 1)
+shader_parameter/base_outline_width = 0.715
+shader_parameter/min_dist = 6.1
+shader_parameter/max_dist = 25.0
+shader_parameter/noise_scale = -6.09
+shader_parameter/noise_strength = -0.25
+
+[sub_resource type="Gradient" id="Gradient_b3odk"]
+offsets = PackedFloat32Array(0.9945652)
+colors = PackedColorArray(1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_sglld"]
+gradient = SubResource("Gradient_b3odk")
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_2bcgq")
+shader = ExtResource("2_4ycbb")
+shader_parameter/color = Color(0.7555328, 0.45956737, 0.21199492, 1)
+shader_parameter/Main_tex = ExtResource("3_oj7y3")
+shader_parameter/Second_tex = SubResource("GradientTexture1D_sglld")
+shader_parameter/base_texture_blend = 0.206000009785
+shader_parameter/diffuse_curve = ExtResource("4_3yh4y")
+shader_parameter/drawn_scale = Vector3(1, 1, 1)
+shader_parameter/normal_map = ExtResource("5_4ycbb")
+shader_parameter/normal_scale = 1.0
+shader_parameter/specular = Color(0.3, 0.3, 0.3, 0.5)
+shader_parameter/specular_smoothness = 0.01
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = 1.0
+shader_parameter/fresnel = Color(0.2, 0.2, 0.2, 0.3)
+shader_parameter/fresnel_smoothness = 0.05
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

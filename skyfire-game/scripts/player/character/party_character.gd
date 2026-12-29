@@ -21,7 +21,6 @@ extends CharacterBody3D
 @onready var sprite: AnimatedSprite3D = $AnimatedSprite3D
 @onready var flight_target: Marker3D = $FlightTarget
 @onready var state_machine: StateMachine = $StateMachine
-@onready var nav_agent: NavigationAgent3D = get_node_or_null("NavigationAgent3D")
 
 @onready var combat_attributes: CombatAttributes = get_node_or_null("CombatAttributes")
 @onready var spells: SpellContainer = get_node_or_null("Spells")
@@ -34,11 +33,6 @@ var active_mount: Mount3D
 var camera_control_enabled: bool = true
 var nearby_landing_zones: Array[LandingZone] = []
 var highlighted_zone: LandingZone
-var formation_slot_index: int = 0
-var is_stowed_for_flight: bool = false
-var _default_collision_layer: int = 1
-var _default_collision_mask: int = 1
-var _cam_transition_tween: Tween
 
 func _ready() -> void:
 	sprite_default_local_pos = sprite.position
@@ -49,11 +43,6 @@ func _ready() -> void:
 
 	if is_party_leader:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-		
-	_default_collision_layer = collision_layer
-	_default_collision_mask = collision_mask
-	if has_node("/root/PartyManager"):
-		get_node("/root/PartyManager").register_character_node(self)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not is_party_leader or not camera_control_enabled:
@@ -97,9 +86,6 @@ func get_camera_forward() -> Vector3:
 		return -spring_arm.global_transform.basis.z.normalized()
 	if camera_pivot != null:
 		return -camera_pivot.global_transform.basis.z.normalized()
-	var active_cam := get_viewport().get_camera_3d()
-	if active_cam != null:
-		return -active_cam.global_transform.basis.z.normalized()
 	return Vector3.FORWARD
 
 func get_camera_position() -> Vector3:
@@ -129,9 +115,8 @@ func update_directional_sprite(action_name: String, fallback_action: String = "i
 		orientation = "left"
 
 	if orientation == "left":
-		if !sprite.sprite_frames.has_animation(action_name + "_left"):
-			sprite.flip_h = true
-			orientation = "right"
+		sprite.flip_h = true
+		orientation = "right"
 	else:
 		sprite.flip_h = false
 
@@ -196,72 +181,3 @@ func clear_landing_zone_highlight() -> void:
 	if is_instance_valid(highlighted_zone):
 		highlighted_zone.set_highlighted(false)
 	highlighted_zone = null
-	
-func is_in_flight_mode() -> bool:
-	if state_machine == null or state_machine.current_state == null:
-		return false
-	var st_name := state_machine.current_state.name.to_lower()
-	return st_name in ["mounting", "flight", "hover", "autolanding"]
-
-func attach_camera_rig(rig_pivot: Node3D, smooth_transition: bool = true) -> void:
-	if rig_pivot == null or camera_rig_socket == null:
-		return
-	if _cam_transition_tween != null and _cam_transition_tween.is_valid():
-		_cam_transition_tween.kill()
-
-	if rig_pivot.get_parent() != camera_rig_socket:
-		if rig_pivot.get_parent() == null:
-			camera_rig_socket.add_child(rig_pivot)
-		else:
-			rig_pivot.reparent(camera_rig_socket, true)
-
-	# Keep world yaw only; pitch remains on SpringArm3D
-	rig_pivot.rotation.x = 0.0
-	rig_pivot.rotation.z = 0.0
-	camera_pivot = rig_pivot
-	spring_arm = rig_pivot.get_node_or_null("SpringArm3D") as SpringArm3D
-
-	var cam := rig_pivot.find_child("*Camera3D*", true, false) as Camera3D
-	if cam == null and spring_arm != null:
-		for child in spring_arm.get_children():
-			if child is Camera3D:
-				cam = child
-				break
-	if cam != null:
-		cam.make_current()
-
-	if smooth_transition and rig_pivot.position.length_squared() > 0.001:
-		_cam_transition_tween = create_tween().set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
-		_cam_transition_tween.tween_property(rig_pivot, "position", Vector3.ZERO, 0.22)
-	else:
-		rig_pivot.position = Vector3.ZERO
-
-func detach_camera_rig() -> Node3D:
-	if _cam_transition_tween != null and _cam_transition_tween.is_valid():
-		_cam_transition_tween.kill()
-	var rig := camera_pivot
-	camera_pivot = null
-	spring_arm = null
-	return rig
-
-func set_stowed_for_flight(stowed: bool) -> void:
-	if is_stowed_for_flight == stowed:
-		return
-	is_stowed_for_flight = stowed
-	visible = not stowed
-	velocity = Vector3.ZERO
-	collision_layer = 0 if stowed else _default_collision_layer
-	collision_mask = 0 if stowed else _default_collision_mask
-
-func apply_party_role(make_leader: bool, slot_idx: int = 0) -> void:
-	is_party_leader = make_leader
-	formation_slot_index = slot_idx
-	set_stowed_for_flight(false)
-
-	if state_machine == null:
-		return
-	if make_leader:
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-		state_machine.force_state(&"Grounded")
-	else:
-		state_machine.force_state(&"FollowNPC")

@@ -3,14 +3,20 @@ res://addons/island_generator/groups/village/group.tres
 res://addons/island_generator/groups/ruins/group.tres
 res://addons/island_generator/groups/outpost/group.tres
 res://materials/shaders/player/sprite_3d_normal.gdshader
+res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader
 res://AssetScenes/TorrenfallTests/Model Tests/Props/SmallProps/SmallProp1Tex.tres
+res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Books.gdshader
 res://AssetScenes/TorrenfallTests/Model Tests/Props/CurtainSemiCircle/CurtainSemiCircle.tres
-res://AssetScenes/TorrenfallTests/Model Tests/Props/CurtainSemiCircle/CurtainSemiCircle_Model.tres
-res://AssetScenes/TorrenfallTests/Model Tests/Props/Curtain_Wide/CurtainWide_Model.tres
+res://ModelAssets/ShaderTests/CelShaderTests/SpireWalls.tres
 res://ModelAssets/ShaderTests/CelShaderTests/ShaderGradient_Bags.tres
 res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/RegularBagsTex2.tres
 res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/RegularBags/FlourSack_Lean.tres
+res://AssetScenes/TorrenfallTests/Model Tests/Props/Ladder/WoodLadder.tres
 res://ModelAssets/LightningCastles/CastleTest_V5_Outposts/Props/AppleSack/AppleBag_Model.tres
 res://ModelAssets/props/Textures/Barrel/BarrelTexture_Cel.tres
 res://ModelAssets/props/Models/Barrel.tres
 res://AssetScenes/TorrenfallTests/Model Tests/Walls/TorrenfallWall.tres
+res://ModelAssets/props/Models/Crate.tres
+res://AssetScenes/TorrenfallTests/Model Tests/Props/SmallPropsVegetables/SmallPropsVegetables.tres
+res://scripts/player/character/states/follow_npc_state.gd
+res://scenes/instances/characters/individual_characters/gunda_character.tscn

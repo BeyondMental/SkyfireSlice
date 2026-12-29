@@ -1,4 +1,3 @@
-@tool
 class_name StatBlock
 extends Resource
 

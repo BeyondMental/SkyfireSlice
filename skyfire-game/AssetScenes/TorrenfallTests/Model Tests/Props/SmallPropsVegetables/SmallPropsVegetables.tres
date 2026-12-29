@@ -1,0 +1,35 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3 uid="uid://dqpho4ck6mhy0"]
+
+[ext_resource type="Shader" uid="uid://c2j01hvqk343a" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Books.gdshader" id="1_l7g7f"]
+[ext_resource type="Texture2D" uid="uid://c7vjolsmgh0dl" path="res://AssetScenes/TorrenfallTests/Model Tests/Props/SmallPropsVegetables/PlaneForTextureRGBAlpha.png" id="2_jd5sc"]
+[ext_resource type="Texture2D" uid="uid://dk6kopisy4djy" path="res://AssetScenes/TorrenfallTests/Model Tests/Props/SmallPropsVegetables/PlaneForTextureRGB.png" id="3_w7h5a"]
+
+[sub_resource type="Gradient" id="Gradient_lnxnd"]
+offsets = PackedFloat32Array(0, 0.29483283, 0.47720364, 0.83282673, 1)
+colors = PackedColorArray(1.1146829, 1.1146829, 1.1146829, 1, 0.5931336, 0.59313357, 0.59313357, 1, 0.18359044, 0.18359044, 0.18359044, 1, 1.1223875, 1.1223875, 1.1223875, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_fuauc"]
+gradient = SubResource("Gradient_lnxnd")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_l7g7f")
+shader_parameter/color = Color(0.87, 0.87, 0.79169995, 1)
+shader_parameter/base_texture = ExtResource("2_jd5sc")
+shader_parameter/base_texture_blend = 0.0
+shader_parameter/texture_scale_x = 1.0
+shader_parameter/texture_scale_y = 1.0
+shader_parameter/texture_move_x = 0.0
+shader_parameter/texture_move_y = 0.0
+shader_parameter/diffuse_curve = SubResource("GradientTexture1D_fuauc")
+shader_parameter/normal_texture = ExtResource("3_w7h5a")
+shader_parameter/normal_scale = -0.05899986030249993
+shader_parameter/specular = Color(0.3, 0.3, 0.3, 0.5)
+shader_parameter/specular_smoothness = 1.0
+shader_parameter/Fresnel_Scale = 1.0
+shader_parameter/Fresnel_MapIntensity = -13.485
+shader_parameter/fresnel = Color(0.2, 0.2, 0.2, 0.3)
+shader_parameter/fresnel_smoothness = 0.0
+shader_parameter/anisotropy_ratio = 0.0
+shader_parameter/anisotropy_direction = Vector3(0, -1, 0)
+shader_parameter/aniso_map_dir_ratio = 0.0

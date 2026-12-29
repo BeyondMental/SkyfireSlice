@@ -109,7 +109,7 @@ func _compute_formation_slot(leader: PartyCharacter) -> Vector3:
 	return leader.global_position + offset
 
 func _get_navigation_direction(target_pos: Vector3, direct_flat_vec: Vector3, delta: float) -> Vector3:
-	var nav := character.nav_agent
+	var nav :NavigationAgent3D= character.nav_agent
 	if nav != null:
 		var nav_map := nav.get_navigation_map()
 		if nav_map.is_valid() and NavigationServer3D.map_get_iteration_id(nav_map) > 0:

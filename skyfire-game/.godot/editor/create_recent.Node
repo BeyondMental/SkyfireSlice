@@ -1,6 +1,5 @@
-Node
-NavigationAgent3D
 OmniLight3D
+Node
 WorldEnvironment
 MeshInstance3D
 Marker3D

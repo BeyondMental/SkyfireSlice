@@ -4,12 +4,12 @@
 [ext_resource type="Shader" uid="uid://cr15yalhtpvu" path="res://ModelAssets/ShaderTests/CelShaderTests/celshademat_Props.gdshader" id="2_61hrs"]
 [ext_resource type="Texture2D" uid="uid://du4mnkx33jsf7" path="res://ModelAssets/props/Textures/Barrel/Barrel_Albedo_Flat.png" id="4_va28x"]
 
-[sub_resource type="Gradient" id="Gradient_e8ke7"]
+[sub_resource type="Gradient" id="Gradient_rkusn"]
 offsets = PackedFloat32Array(0, 0.06051873, 0.3170029, 0.39193085, 0.775, 1)
 colors = PackedColorArray(0.18359044, 0.18359044, 0.18359044, 1, 0.64270884, 0.64270884, 0.64270884, 1, 1.1146829, 1.1146829, 1.1146829, 1, 0.5931336, 0.59313357, 0.59313357, 1, 1.1223875, 1.1223875, 1.1223875, 1, 1.1400272, 1.1400272, 1.1400272, 1)
 
-[sub_resource type="GradientTexture1D" id="GradientTexture1D_j8nv8"]
-gradient = SubResource("Gradient_e8ke7")
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_rl7un"]
+gradient = SubResource("Gradient_rkusn")
 
 [resource]
 render_priority = 0
@@ -20,7 +20,7 @@ shader_parameter/base_texture = ExtResource("4_va28x")
 shader_parameter/base_texture2 = ExtResource("4_va28x")
 shader_parameter/base_texture_blend = 0.3150000149625
 shader_parameter/texture_scale = 1.0
-shader_parameter/diffuse_curve = SubResource("GradientTexture1D_j8nv8")
+shader_parameter/diffuse_curve = SubResource("GradientTexture1D_rl7un")
 shader_parameter/normal_scale = 1.0
 shader_parameter/specular = Color(0.13348076, 0.13795024, 0.13795018, 0.5019608)
 shader_parameter/specular_smoothness = 1.0
