@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cd5tx0o7qu0tu"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_3om8q"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_3om8q")
+spell_id = &"breath"
+spell_name = "Breath of the Sky"
+description = "Greatly heal and ally from anywhere on the battlefield."
+mana_cost = 26
+base_spell_damage = 1.9
+is_healing = true
+element = 3
+cast_range = 0
+aoe_radius = 1
+target_type = 1

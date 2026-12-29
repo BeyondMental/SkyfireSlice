@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EquipmentItem" load_steps=4 format=3 uid="uid://xc1rnuof7cju"]
+
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="1_gthxi"]
+[ext_resource type="Script" uid="uid://bx25w3heqcbc" path="res://scripts/player/rpg/equipment_item.gd" id="2_0bxtp"]
+
+[sub_resource type="Resource" id="Resource_1ypsd"]
+script = ExtResource("1_gthxi")
+max_hp = 115
+speed = -2
+defense = 28
+magic_defense = 16
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[resource]
+script = ExtResource("2_0bxtp")
+item_id = &"scuirass"
+item_name = "Silver Coat"
+description = "Body armor made of silver. Provides a high increase in HP in exchange for less speed."
+slot_type = 1
+base_stats = SubResource("Resource_1ypsd")
+base_sell_value = 300
+metadata/_custom_type_script = "uid://bx25w3heqcbc"

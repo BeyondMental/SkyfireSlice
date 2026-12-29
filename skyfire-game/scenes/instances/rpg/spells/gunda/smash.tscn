@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bv68rcy82s7e0"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_da2l2"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="2_x1noy"]
+
+[sub_resource type="Resource" id="Resource_pe8xi"]
+script = ExtResource("2_x1noy")
+defense = -10
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_da2l2")
+spell_id = &"smash"
+spell_name = "Rock Smash"
+description = "Deals earth damage to a nearby enemy, decreases their Defense this combat."
+mana_cost = 8
+base_spell_damage = 1.7
+element = 4
+cast_range = 2
+modifies_stats = true
+stat_changes = SubResource("Resource_pe8xi")
+stat_duration = 2

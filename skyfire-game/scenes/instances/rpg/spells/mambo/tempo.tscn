@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://dy4i3agv6ro5k"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_u6oqr"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="2_ytafq"]
+
+[sub_resource type="Resource" id="Resource_dw66e"]
+script = ExtResource("2_ytafq")
+speed = 6
+attack = 6
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_u6oqr")
+spell_id = &"tempo"
+spell_name = "Electric Tempo"
+description = "Buff an ally's speed and attack until end of combat!"
+mana_cost = 10
+base_spell_damage = 0.0
+element = 1
+can_crit = false
+cast_range = 4
+target_type = 1
+modifies_stats = true
+stat_changes = SubResource("Resource_dw66e")
+stat_duration = 2

@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://bgvi1hyqe5ed0"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_agf4n"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="2_qpc4u"]
+
+[sub_resource type="Resource" id="Resource_5hftl"]
+script = ExtResource("2_qpc4u")
+magic_defense = -8
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_agf4n")
+spell_id = &"abyss"
+spell_name = "Abyssal Pressure"
+description = "Send a powerful blast of water forward! Lowers the enemy's magic defense."
+mana_cost = 18
+base_spell_damage = 1.8
+element = 2
+cast_range = 4
+modifies_stats = true
+stat_changes = SubResource("Resource_5hftl")

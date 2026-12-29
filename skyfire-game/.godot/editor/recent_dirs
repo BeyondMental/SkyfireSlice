@@ -1,2 +1,6 @@
+res://scenes/instances/managers
+res://scenes/instances/rpg/leveling
+res://scenes/instances/rpg/Items/armor
+res://scenes/instances/rpg/Items/weapons/thais
 res://scripts/player/rpg/stats/player_stats
 res://scenes/maps

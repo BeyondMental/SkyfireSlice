@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EquipmentItem" load_steps=4 format=3 uid="uid://cbhg6s1apmm6x"]
+
+[ext_resource type="Script" uid="uid://bx25w3heqcbc" path="res://scripts/player/rpg/equipment_item.gd" id="1_b0frk"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="1_tov05"]
+
+[sub_resource type="Resource" id="Resource_ep6a8"]
+script = ExtResource("1_tov05")
+max_mana = 10
+magic_attack = 6
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[resource]
+script = ExtResource("1_b0frk")
+item_id = &"cscepter"
+item_name = "Copper Scepter"
+description = "A basic scepter"
+weapon_member_lock = 1
+base_stats = SubResource("Resource_ep6a8")
+base_sell_value = 50
+metadata/_custom_type_script = "uid://bx25w3heqcbc"

@@ -1,0 +1,212 @@
+[gd_resource type="Resource" script_class="CharacterLevelTable" load_steps=29 format=3 uid="uid://u6pt2nvtwiuc"]
+
+[ext_resource type="Script" uid="uid://baksb2eiho2p0" path="res://scripts/player/rpg/stats/leveling/level_milestone.gd" id="1_h7ahb"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="2_3u482"]
+[ext_resource type="Script" uid="uid://dwkwt46h5ljl0" path="res://scripts/player/rpg/stats/leveling/character_level_table.gd" id="3_jglmv"]
+[ext_resource type="PackedScene" uid="uid://bquddc0mjiwok" path="res://scenes/instances/rpg/spells/leilani/tailwind.tscn" id="3_reiwc"]
+[ext_resource type="PackedScene" uid="uid://dtwerp3emrd5g" path="res://scenes/instances/rpg/spells/leilani/cyclone.tscn" id="4_eqkkh"]
+[ext_resource type="PackedScene" uid="uid://cd5tx0o7qu0tu" path="res://scenes/instances/rpg/spells/leilani/breath.tscn" id="5_1x4dn"]
+
+[sub_resource type="Resource" id="Resource_reiwc"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_eqkkh"]
+script = ExtResource("1_h7ahb")
+stat_buffs = SubResource("Resource_reiwc")
+
+[sub_resource type="Resource" id="Resource_1x4dn"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_2mwt4"]
+script = ExtResource("1_h7ahb")
+level = 3
+xp_required = 273
+stat_buffs = SubResource("Resource_1x4dn")
+
+[sub_resource type="Resource" id="Resource_yw44v"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_0io7i"]
+script = ExtResource("1_h7ahb")
+level = 4
+xp_required = 492
+stat_buffs = SubResource("Resource_yw44v")
+unlocked_spells = Array[PackedScene]([ExtResource("3_reiwc")])
+
+[sub_resource type="Resource" id="Resource_lu2nn"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_4urfp"]
+script = ExtResource("1_h7ahb")
+level = 5
+xp_required = 746
+stat_buffs = SubResource("Resource_lu2nn")
+
+[sub_resource type="Resource" id="Resource_h8u26"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_vm43o"]
+script = ExtResource("1_h7ahb")
+level = 6
+xp_required = 1032
+stat_buffs = SubResource("Resource_h8u26")
+
+[sub_resource type="Resource" id="Resource_30raa"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_tubi3"]
+script = ExtResource("1_h7ahb")
+level = 7
+xp_required = 1344
+stat_buffs = SubResource("Resource_30raa")
+unlocked_spells = Array[PackedScene]([ExtResource("4_eqkkh")])
+
+[sub_resource type="Resource" id="Resource_l2mxl"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_rybmm"]
+script = ExtResource("1_h7ahb")
+level = 8
+xp_required = 1680
+stat_buffs = SubResource("Resource_l2mxl")
+
+[sub_resource type="Resource" id="Resource_iug6d"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_wdh0e"]
+script = ExtResource("1_h7ahb")
+level = 9
+xp_required = 2039
+stat_buffs = SubResource("Resource_iug6d")
+
+[sub_resource type="Resource" id="Resource_tjxv6"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_k53hg"]
+script = ExtResource("1_h7ahb")
+level = 10
+xp_required = 2419
+stat_buffs = SubResource("Resource_tjxv6")
+
+[sub_resource type="Resource" id="Resource_fki31"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_3mbc3"]
+script = ExtResource("1_h7ahb")
+level = 11
+xp_required = 2818
+stat_buffs = SubResource("Resource_fki31")
+unlocked_spells = Array[PackedScene]([ExtResource("5_1x4dn")])
+
+[sub_resource type="Resource" id="Resource_q28da"]
+script = ExtResource("2_3u482")
+max_hp = 14
+max_mana = 11
+speed = 1
+attack = 1
+magic_attack = 4
+crit_rate = 0.004
+crit_damage = 0.01
+defense = 2
+magic_defense = 4
+
+[sub_resource type="Resource" id="Resource_003od"]
+script = ExtResource("1_h7ahb")
+level = 12
+xp_required = 3236
+stat_buffs = SubResource("Resource_q28da")
+
+[resource]
+script = ExtResource("3_jglmv")
+character_id = &"leilani"
+milestones = Array[ExtResource("1_h7ahb")]([SubResource("Resource_eqkkh"), SubResource("Resource_2mwt4"), SubResource("Resource_0io7i"), SubResource("Resource_4urfp"), SubResource("Resource_vm43o"), SubResource("Resource_tubi3"), SubResource("Resource_rybmm"), SubResource("Resource_wdh0e"), SubResource("Resource_k53hg"), SubResource("Resource_3mbc3"), SubResource("Resource_003od")])
+growth_preset = 4
+metadata/_custom_type_script = "uid://dwkwt46h5ljl0"

@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyik4atclyhhp"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_yoi0b"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_yoi0b")
+spell_id = &"arc"
+spell_name = "Arc Snap"
+description = "Sending a small bolt of lightning at enemies from a distance!"
+mana_cost = 6
+base_spell_damage = 1.1
+element = 1
+cast_range = 4

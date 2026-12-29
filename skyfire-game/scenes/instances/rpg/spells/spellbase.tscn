@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3dsd1v60lf8r"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_uh0bx"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_uh0bx")
