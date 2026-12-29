@@ -1,4 +1,4 @@
-[gd_scene load_steps=66 format=3 uid="uid://d3sba3ciexwxx"]
+[gd_scene load_steps=67 format=3 uid="uid://d3sba3ciexwxx"]
 
 [ext_resource type="Script" uid="uid://dq21saswgrkk1" path="res://scripts/player/character/party_character.gd" id="1_y01ih"]
 [ext_resource type="PackedScene" uid="uid://bydwibnx7p3sq" path="res://scenes/instances/mounts/Mount3D.tscn" id="2_wifhn"]
@@ -60,6 +60,7 @@
 [ext_resource type="Texture2D" uid="uid://ckscmattim2tt" path="res://art_assets/2D/characters/thais/normal/Movement/Side/MoveSide1_n_4.png" id="50_5oj0s"]
 [ext_resource type="Texture2D" uid="uid://dc3ytrgcmcah5" path="res://art_assets/2D/characters/thais/normal/Movement/Side/MoveSide1_n_5.png" id="51_j3jsm"]
 [ext_resource type="Script" uid="uid://c31l66oaq3mhb" path="res://scripts/player/rpg/spells/spell_container.gd" id="60_m14vy"]
+[ext_resource type="Script" uid="uid://da18roykhnote" path="res://scripts/player/character/states/follow_npc_state.gd" id="60_qigch"]
 [ext_resource type="Script" uid="uid://dbfg7p6db3dse" path="res://scripts/player/rpg/spells/combat_attributes.gd" id="61_qigch"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y01ih"]
@@ -69,13 +70,13 @@
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d4oeq"]
 render_priority = 0
 shader = ExtResource("3_gvw87")
-shader_parameter/albedo_tex = ExtResource("5_lk8wq")
+shader_parameter/albedo_tex = ExtResource("46_tbkyp")
 shader_parameter/normal_tex = ExtResource("5_ob4kp")
 shader_parameter/detail_normal_tex = SubResource("AnimatedTexture_i1ugu")
 shader_parameter/albedo_uv_rect = Vector4(0, 0, 1, 1)
 shader_parameter/normal_uv_rect = Vector4(0, 0, 1, 1)
 shader_parameter/modulate_color = Color(1, 1, 1, 1)
-shader_parameter/has_normal_map = true
+shader_parameter/has_normal_map = false
 shader_parameter/has_detail_normal = false
 shader_parameter/is_flipped_h = false
 shader_parameter/normal_depth = 1.0
@@ -294,16 +295,7 @@ animations = [{
 
 [node name="PartyCharacter" type="CharacterBody3D"]
 script = ExtResource("1_y01ih")
-character_id = null
-is_party_leader = null
-move_speed = null
-jump_velocity = null
-mouse_sensitivity = null
 mount_scene = ExtResource("2_wifhn")
-auto_mount_fall_time = null
-flight_speed = null
-flight_acceleration = null
-flight_leash_length = null
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("CapsuleShape3D_y01ih")
@@ -352,8 +344,13 @@ script = ExtResource("10_4qmif")
 [node name="AutoLanding" type="Node" parent="StateMachine"]
 script = ExtResource("11_k8n0j")
 
+[node name="FollowNPC" type="Node" parent="StateMachine"]
+script = ExtResource("60_qigch")
+
 [node name="Spells" type="Node" parent="."]
 script = ExtResource("60_m14vy")
 
 [node name="CombatAttributes" type="Node" parent="."]
 script = ExtResource("61_qigch")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]

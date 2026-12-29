@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://crv8euo04gv03"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_iehuo"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_iehuo")
+spell_id = &"riptide"
+spell_name = "Riptide"
+description = "Send a bolt of water forward!"
+mana_cost = 8
+base_spell_damage = 1.4
+element = 2
+cast_range = 4

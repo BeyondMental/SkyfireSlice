@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EquipmentItem" load_steps=4 format=3 uid="uid://y5rpjew7tp2w"]
+
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="1_6r7a8"]
+[ext_resource type="Script" uid="uid://bx25w3heqcbc" path="res://scripts/player/rpg/equipment_item.gd" id="2_15jwl"]
+
+[sub_resource type="Resource" id="Resource_1ypsd"]
+script = ExtResource("1_6r7a8")
+max_hp = 50
+speed = -3
+defense = 13
+magic_defense = -4
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[resource]
+script = ExtResource("2_15jwl")
+item_id = &"cplate"
+item_name = "Copper Platemail"
+description = "Heavyweight platemail armor. High defense, in exchange for less Magic Defense and Speed."
+slot_type = 1
+base_stats = SubResource("Resource_1ypsd")
+base_sell_value = 50
+metadata/_custom_type_script = "uid://bx25w3heqcbc"

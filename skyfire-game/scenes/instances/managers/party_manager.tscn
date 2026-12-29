@@ -1,0 +1,12 @@
+[gd_scene load_steps=7 format=3 uid="uid://b7enfbkdygjb2"]
+
+[ext_resource type="Script" uid="uid://dq8gj6pb87x0j" path="res://scripts/managers/party_manager.gd" id="1_qhgu4"]
+[ext_resource type="Script" uid="uid://dwkwt46h5ljl0" path="res://scripts/player/rpg/stats/leveling/character_level_table.gd" id="2_0blgs"]
+[ext_resource type="Resource" uid="uid://bf07y8qxxqxld" path="res://scenes/instances/rpg/leveling/thais_levels.tres" id="3_ptw5d"]
+[ext_resource type="Resource" uid="uid://d02y2yjkar0lu" path="res://scenes/instances/rpg/leveling/mambo_levels.tres" id="4_g0q3i"]
+[ext_resource type="Resource" uid="uid://bb61o80eqgait" path="res://scenes/instances/rpg/leveling/gunda_levels.tres" id="5_wmewx"]
+[ext_resource type="Resource" uid="uid://u6pt2nvtwiuc" path="res://scenes/instances/rpg/leveling/leilani_levels.tres" id="6_xnot4"]
+
+[node name="PartyManager" type="Node"]
+script = ExtResource("1_qhgu4")
+level_tables = Array[ExtResource("2_0blgs")]([ExtResource("3_ptw5d"), ExtResource("4_g0q3i"), ExtResource("5_wmewx"), ExtResource("6_xnot4")])

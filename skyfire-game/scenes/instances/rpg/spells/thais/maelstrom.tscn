@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cr00ynipforco"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_1nkpk"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_1nkpk")
+spell_id = &"maelstrom"
+spell_name = "Deluge Maelstrom"
+description = "Deal large amounts of damage to enemies close to you!"
+mana_cost = 28
+base_spell_damage = 2.2
+element = 2
+ignores_magic_defense = true
+cast_range = 0
+aoe_radius = 2
+can_target_empty_hex = true

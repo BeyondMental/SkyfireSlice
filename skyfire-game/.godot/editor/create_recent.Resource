@@ -1,3 +1,5 @@
+CharacterLevelTable
+EquipmentItem
 StatBlock
 Shader
 ShaderMaterial

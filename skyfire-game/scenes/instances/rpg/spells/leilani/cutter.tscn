@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cs0hw0dl0s8uq"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_omedg"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_omedg")
+spell_id = &"cutter"
+spell_name = "Wind Cutter"
+description = "Deals wind damage to a far away enemy."
+mana_cost = 6
+base_spell_damage = 1.15
+element = 3
+cast_range = 4

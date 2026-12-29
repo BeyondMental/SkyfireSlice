@@ -1,0 +1,214 @@
+[gd_resource type="Resource" script_class="CharacterLevelTable" load_steps=29 format=3 uid="uid://d02y2yjkar0lu"]
+
+[ext_resource type="Script" uid="uid://baksb2eiho2p0" path="res://scripts/player/rpg/stats/leveling/level_milestone.gd" id="1_7bcg4"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="2_a6ynn"]
+[ext_resource type="Script" uid="uid://dwkwt46h5ljl0" path="res://scripts/player/rpg/stats/leveling/character_level_table.gd" id="2_ym8uq"]
+[ext_resource type="PackedScene" uid="uid://cuukjwygt8p20" path="res://scenes/instances/rpg/spells/mambo/overcharge.tscn" id="3_5esqj"]
+[ext_resource type="PackedScene" uid="uid://dypqbiv4u2lmn" path="res://scenes/instances/rpg/spells/mambo/aegis.tscn" id="4_d5thq"]
+[ext_resource type="PackedScene" uid="uid://ul1182lgfeiu" path="res://scenes/instances/rpg/spells/mambo/choir.tscn" id="5_k0gqf"]
+
+[sub_resource type="Resource" id="Resource_cxltv"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_5esqj"]
+script = ExtResource("1_7bcg4")
+stat_buffs = SubResource("Resource_cxltv")
+
+[sub_resource type="Resource" id="Resource_d5thq"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_k0gqf"]
+script = ExtResource("1_7bcg4")
+level = 3
+xp_required = 273
+stat_buffs = SubResource("Resource_d5thq")
+
+[sub_resource type="Resource" id="Resource_vmeap"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_ngm4y"]
+script = ExtResource("1_7bcg4")
+level = 4
+xp_required = 492
+stat_buffs = SubResource("Resource_vmeap")
+unlocked_spells = Array[PackedScene]([ExtResource("3_5esqj")])
+
+[sub_resource type="Resource" id="Resource_g25dw"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_vuklf"]
+script = ExtResource("1_7bcg4")
+level = 5
+xp_required = 746
+stat_buffs = SubResource("Resource_g25dw")
+
+[sub_resource type="Resource" id="Resource_hs0fa"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_0g687"]
+script = ExtResource("1_7bcg4")
+level = 6
+xp_required = 1032
+stat_buffs = SubResource("Resource_hs0fa")
+
+[sub_resource type="Resource" id="Resource_vx38k"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_5soqj"]
+script = ExtResource("1_7bcg4")
+level = 7
+xp_required = 1344
+stat_buffs = SubResource("Resource_vx38k")
+unlocked_spells = Array[PackedScene]([ExtResource("4_d5thq")])
+
+[sub_resource type="Resource" id="Resource_64b5t"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_c3x0i"]
+script = ExtResource("1_7bcg4")
+level = 8
+xp_required = 1680
+stat_buffs = SubResource("Resource_64b5t")
+
+[sub_resource type="Resource" id="Resource_47dm4"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_en0y0"]
+script = ExtResource("1_7bcg4")
+level = 9
+xp_required = 2039
+stat_buffs = SubResource("Resource_47dm4")
+
+[sub_resource type="Resource" id="Resource_k6us5"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_c6v4d"]
+script = ExtResource("1_7bcg4")
+level = 10
+xp_required = 2419
+stat_buffs = SubResource("Resource_k6us5")
+
+[sub_resource type="Resource" id="Resource_w3gaq"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_j0nti"]
+script = ExtResource("1_7bcg4")
+level = 11
+xp_required = 2818
+stat_buffs = SubResource("Resource_w3gaq")
+unlocked_spells = Array[PackedScene]([ExtResource("5_k0gqf")])
+
+[sub_resource type="Resource" id="Resource_q4jqv"]
+script = ExtResource("2_a6ynn")
+max_hp = 15
+max_mana = 9
+speed = 1
+attack = 1
+magic_attack = 3
+crit_rate = 0.005
+crit_damage = 0.01
+defense = 2
+magic_defense = 2
+
+[sub_resource type="Resource" id="Resource_mu1s1"]
+script = ExtResource("1_7bcg4")
+level = 12
+xp_required = 3236
+stat_buffs = SubResource("Resource_q4jqv")
+
+[resource]
+script = ExtResource("2_ym8uq")
+character_id = &"mambo"
+milestones = Array[ExtResource("1_7bcg4")]([SubResource("Resource_5esqj"), SubResource("Resource_k0gqf"), SubResource("Resource_ngm4y"), SubResource("Resource_vuklf"), SubResource("Resource_0g687"), SubResource("Resource_5soqj"), SubResource("Resource_c3x0i"), SubResource("Resource_en0y0"), SubResource("Resource_c6v4d"), SubResource("Resource_j0nti"), SubResource("Resource_mu1s1")])
+growth_preset = 2
+metadata/_custom_type_script = "uid://dwkwt46h5ljl0"

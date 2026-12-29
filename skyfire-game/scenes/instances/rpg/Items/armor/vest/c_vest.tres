@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EquipmentItem" load_steps=4 format=3 uid="uid://qlw4nqw1klu0"]
+
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="1_wmk0l"]
+[ext_resource type="Script" uid="uid://bx25w3heqcbc" path="res://scripts/player/rpg/equipment_item.gd" id="2_psqw2"]
+
+[sub_resource type="Resource" id="Resource_1ypsd"]
+script = ExtResource("1_wmk0l")
+max_hp = -10
+max_mana = 15
+magic_attack = 3
+defense = -3
+magic_defense = 12
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[resource]
+script = ExtResource("2_psqw2")
+item_id = &"cvest"
+item_name = "Copper Vestament"
+description = "A basic cloak with copper gilding. Increased Mana and Magical states, but offers zero defense"
+slot_type = 1
+base_stats = SubResource("Resource_1ypsd")
+base_sell_value = 50
+metadata/_custom_type_script = "uid://bx25w3heqcbc"

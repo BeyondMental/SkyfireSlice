@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://d4cadfyx1wwk7"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_3b365"]
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_3b365")
+spell_id = &"breeze"
+spell_name = "Soothing Breeze"
+description = "Heal an ally from a distance"
+mana_cost = 8
+base_spell_damage = 1.5
+is_healing = true
+element = 3
+cast_range = 4
+target_type = 1

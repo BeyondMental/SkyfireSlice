@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://bquddc0mjiwok"]
+
+[ext_resource type="Script" uid="uid://5wmpo17c51qe" path="res://scripts/player/rpg/spells/spell.gd" id="1_iobo6"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="2_rucdp"]
+
+[sub_resource type="Resource" id="Resource_cmmv7"]
+script = ExtResource("2_rucdp")
+speed = 5
+magic_defense = 6
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[node name="Spellbase" type="Node"]
+script = ExtResource("1_iobo6")
+spell_id = &"tailwind"
+spell_name = "Tailwind Grace"
+description = "Heal an ally slighty, increase their Speed and Magic Defense until end of turn."
+mana_cost = 12
+is_healing = true
+element = 3
+can_crit = false
+cast_range = 4
+target_type = 1
+modifies_stats = true
+stat_changes = SubResource("Resource_cmmv7")

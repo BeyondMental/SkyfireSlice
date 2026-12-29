@@ -1,0 +1,232 @@
+[gd_scene load_steps=45 format=3 uid="uid://tq6qy55wrjlk"]
+
+[ext_resource type="Script" uid="uid://dq21saswgrkk1" path="res://scripts/player/character/party_character.gd" id="1_6xofq"]
+[ext_resource type="PackedScene" uid="uid://bydwibnx7p3sq" path="res://scenes/instances/mounts/Mount3D.tscn" id="2_ppbbr"]
+[ext_resource type="Texture2D" uid="uid://cx77s7lad3u74" path="res://art_assets/2D/characters/mambo/idle/Mambo_Idle_Back.png" id="3_ppp03"]
+[ext_resource type="Texture2D" uid="uid://3ouiyg6enhc0" path="res://art_assets/2D/characters/mambo/idle/Mambo_Idle_Front.png" id="4_u6w05"]
+[ext_resource type="Texture2D" uid="uid://dpc2c8omb756h" path="res://art_assets/2D/characters/mambo/idle/Mambo_Idle_SideLeft.png" id="5_vd5m2"]
+[ext_resource type="Texture2D" uid="uid://b5j03okeevykg" path="res://art_assets/2D/characters/mambo/idle/Mambo_Idle_SideRight.png" id="6_nj534"]
+[ext_resource type="Texture2D" uid="uid://dceuurgsrsk2g" path="res://art_assets/2D/characters/thais/albedo/Movement/Back/MoveBack1.png" id="16_s10a1"]
+[ext_resource type="Texture2D" uid="uid://bfj015vp85u1d" path="res://art_assets/2D/characters/thais/albedo/Movement/Back/MoveBack2.png" id="17_1p8kj"]
+[ext_resource type="Texture2D" uid="uid://dah6wefaop2a3" path="res://art_assets/2D/characters/thais/albedo/Movement/Back/MoveBack3.png" id="18_puwof"]
+[ext_resource type="Texture2D" uid="uid://co2oybpbkqxef" path="res://art_assets/2D/characters/thais/albedo/Movement/Back/MoveBack4.png" id="19_awq6v"]
+[ext_resource type="Texture2D" uid="uid://c7n3e7r0vnjbd" path="res://art_assets/2D/characters/thais/albedo/Movement/Back/MoveBack5.png" id="20_qcerc"]
+[ext_resource type="Texture2D" uid="uid://dq4ql8bp2tr4" path="res://art_assets/2D/characters/thais/albedo/Movement/Back/MoveBack6.png" id="21_styqn"]
+[ext_resource type="Texture2D" uid="uid://ykkp31njkeb8" path="res://art_assets/2D/characters/thais/albedo/Movement/Front/MoveFront1.png" id="28_xngmb"]
+[ext_resource type="Texture2D" uid="uid://dq3mscvya58on" path="res://art_assets/2D/characters/thais/albedo/Movement/Front/MoveFront2.png" id="29_cvrft"]
+[ext_resource type="Texture2D" uid="uid://cna0lnqfa657g" path="res://art_assets/2D/characters/thais/albedo/Movement/Front/MoveFront3.png" id="30_vkc75"]
+[ext_resource type="Texture2D" uid="uid://bbqlqcknoy64x" path="res://art_assets/2D/characters/thais/albedo/Movement/Front/MoveFront4.png" id="31_mh3y3"]
+[ext_resource type="Texture2D" uid="uid://ksmk3653ogqj" path="res://art_assets/2D/characters/thais/albedo/Movement/Front/MoveFront5.png" id="32_hdl28"]
+[ext_resource type="Texture2D" uid="uid://bq7soari635eo" path="res://art_assets/2D/characters/thais/albedo/Movement/Front/MoveFront6.png" id="33_p0pbm"]
+[ext_resource type="Texture2D" uid="uid://1t3mktshvld3" path="res://art_assets/2D/characters/mambo/albedo/movement/side/01.png" id="40_y7bd1"]
+[ext_resource type="Texture2D" uid="uid://bw6tqutden6jh" path="res://art_assets/2D/characters/mambo/albedo/movement/side/02.png" id="41_jbmad"]
+[ext_resource type="Texture2D" uid="uid://drpx2oai5hm66" path="res://art_assets/2D/characters/mambo/albedo/movement/side/03.png" id="42_x6reb"]
+[ext_resource type="Texture2D" uid="uid://qofqkvvwflip" path="res://art_assets/2D/characters/mambo/albedo/movement/side/04.png" id="43_arqd8"]
+[ext_resource type="Texture2D" uid="uid://b3y0tqjmef3n1" path="res://art_assets/2D/characters/mambo/albedo/movement/side/05.png" id="44_fh366"]
+[ext_resource type="Texture2D" uid="uid://o3ots0kuit63" path="res://art_assets/2D/characters/mambo/albedo/movement/side/06.png" id="45_8ll5l"]
+[ext_resource type="Texture2D" uid="uid://bhlmnfb8wnqvs" path="res://art_assets/2D/characters/mambo/albedo/movement/side/07.png" id="46_q4v2x"]
+[ext_resource type="Texture2D" uid="uid://d0ml6h6dkjrt7" path="res://art_assets/2D/characters/mambo/albedo/movement/side/08.png" id="47_502w2"]
+[ext_resource type="Texture2D" uid="uid://y4ixlbpdjuau" path="res://art_assets/2D/characters/mambo/albedo/movement/side/09.png" id="48_510ye"]
+[ext_resource type="Texture2D" uid="uid://bw3jaocwrm23i" path="res://art_assets/2D/characters/mambo/albedo/movement/side/10.png" id="49_scdt1"]
+[ext_resource type="Script" uid="uid://dpbcyngadsruo" path="res://scripts/player/state_machine/state_machine.gd" id="53_48uvg"]
+[ext_resource type="Script" uid="uid://jfd24gkejj03" path="res://scripts/player/character/states/grounded_state.gd" id="54_8rt4e"]
+[ext_resource type="Script" uid="uid://bdh4fmpnu4vjt" path="res://scripts/player/character/states/falling_state.gd" id="55_larth"]
+[ext_resource type="Script" uid="uid://cqgwnd76jf4pt" path="res://scripts/player/character/states/mounting_state.gd" id="56_quuk5"]
+[ext_resource type="Script" uid="uid://bifwgrsj1vm8" path="res://scripts/player/character/states/flight_state.gd" id="57_l8dym"]
+[ext_resource type="Script" uid="uid://duxxsgbbnoc31" path="res://scripts/player/character/states/hover_state.gd" id="58_0g4r4"]
+[ext_resource type="Script" uid="uid://olj02kqlshbd" path="res://scripts/player/character/states/auto_landing_state.gd" id="59_mxkfi"]
+[ext_resource type="Script" uid="uid://c31l66oaq3mhb" path="res://scripts/player/rpg/spells/spell_container.gd" id="60_jxr1f"]
+[ext_resource type="Script" uid="uid://da18roykhnote" path="res://scripts/player/character/states/follow_npc_state.gd" id="60_smeb2"]
+[ext_resource type="Script" uid="uid://dbfg7p6db3dse" path="res://scripts/player/rpg/spells/combat_attributes.gd" id="61_w2o42"]
+[ext_resource type="PackedScene" uid="uid://dyik4atclyhhp" path="res://scenes/instances/rpg/spells/mambo/arc.tscn" id="62_egx5b"]
+[ext_resource type="Script" uid="uid://cir2pfoxoav0h" path="res://scripts/player/rpg/stats/stat_block.gd" id="62_uy2nl"]
+[ext_resource type="PackedScene" uid="uid://dy4i3agv6ro5k" path="res://scenes/instances/rpg/spells/mambo/tempo.tscn" id="63_gjee2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y01ih"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ob4kp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ppp03")
+}],
+"loop": true,
+"name": &"idle_back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_u6w05")
+}],
+"loop": true,
+"name": &"idle_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_vd5m2")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_nj534")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_s10a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1p8kj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_puwof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_awq6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_qcerc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_styqn")
+}],
+"loop": true,
+"name": &"walk_back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_xngmb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_cvrft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_vkc75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_mh3y3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_hdl28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_p0pbm")
+}],
+"loop": true,
+"name": &"walk_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_y7bd1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_jbmad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_x6reb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_arqd8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_fh366")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_8ll5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_q4v2x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_502w2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_510ye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_scdt1")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 5.0
+}]
+
+[sub_resource type="Resource" id="Resource_smeb2"]
+script = ExtResource("62_uy2nl")
+max_hp = 95
+max_mana = 55
+speed = 16
+attack = 9
+magic_attack = 15
+crit_rate = 0.1
+crit_damage = 1.5
+defense = 10
+magic_defense = 12
+metadata/_custom_type_script = "uid://cir2pfoxoav0h"
+
+[node name="PartyCharacter" type="CharacterBody3D"]
+script = ExtResource("1_6xofq")
+character_id = &"mambo"
+mount_scene = ExtResource("2_ppbbr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_y01ih")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+cast_shadow = 2
+pixel_size = 0.0013
+billboard = 2
+sprite_frames = SubResource("SpriteFrames_ob4kp")
+animation = &"idle_left"
+
+[node name="CameraRigSocket" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49654102, 0)
+
+[node name="FlightTarget" type="Marker3D" parent="."]
+
+[node name="StateMachine" type="Node" parent="." node_paths=PackedStringArray("initial_state")]
+script = ExtResource("53_48uvg")
+initial_state = NodePath("Grounded")
+
+[node name="Grounded" type="Node" parent="StateMachine"]
+script = ExtResource("54_8rt4e")
+
+[node name="Falling" type="Node" parent="StateMachine"]
+script = ExtResource("55_larth")
+
+[node name="Mounting" type="Node" parent="StateMachine"]
+script = ExtResource("56_quuk5")
+
+[node name="Flight" type="Node" parent="StateMachine"]
+script = ExtResource("57_l8dym")
+
+[node name="Hover" type="Node" parent="StateMachine"]
+script = ExtResource("58_0g4r4")
+
+[node name="AutoLanding" type="Node" parent="StateMachine"]
+script = ExtResource("59_mxkfi")
+
+[node name="FollowNPC" type="Node" parent="StateMachine"]
+script = ExtResource("60_smeb2")
+
+[node name="Spells" type="Node" parent="."]
+script = ExtResource("60_jxr1f")
+
+[node name="Spellbase" parent="Spells" instance=ExtResource("62_egx5b")]
+
+[node name="Spellbase2" parent="Spells" instance=ExtResource("63_gjee2")]
+
+[node name="CombatAttributes" type="Node" parent="."]
+script = ExtResource("61_w2o42")
+base_stats = SubResource("Resource_smeb2")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
